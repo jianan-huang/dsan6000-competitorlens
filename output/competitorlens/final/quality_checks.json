@@ -43,5 +43,22 @@
       30
     ]
   },
-  "remaining_risk": "Physical mobile devices, Safari and Firefox were not tested. NLP pilot labels are assistant-authored and need human validation."
+  "remaining_risk": "Physical mobile devices, Safari and Firefox were not tested. NLP pilot labels are assistant-authored and need human validation.",
+  "public_verification": {
+    "report_html": 200,
+    "report_pdf": 200,
+    "demo": 200,
+    "slides_html": 200,
+    "speaker_notes": 200,
+    "static_preset": "Precomputed E5 semantic retrieval, 8 results.",
+    "static_custom": "Offline keyword search, 8 results.",
+    "filter_change": "Cleared stale search rows and requested a new search.",
+    "report_figures": "All four loaded.",
+    "browser_console": "No application errors in the public demo.",
+    "URLs": [
+      "https://jianan-huang.github.io/dsan6000-competitorlens/demo/",
+      "https://jianan-huang.github.io/dsan6000-competitorlens/slides/",
+      "https://jianan-huang.github.io/dsan6000-competitorlens/report/"
+    ]
+  }
 }

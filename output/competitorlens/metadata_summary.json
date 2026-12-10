@@ -1,0 +1,43 @@
+{
+  "metadata_scanned": 1610012,
+  "headphone_product_families": 56048,
+  "unknown_brand_products": 789,
+  "conflicting_brand_products": 2585,
+  "segments": {
+    "Uncertain": 28486,
+    "Wireless in-ear": 13778,
+    "Wired in-ear": 6840,
+    "Wireless over-ear": 3862,
+    "Wired over-ear": 1235,
+    "Wireless on-ear": 1106,
+    "Wired on-ear": 741
+  },
+  "brand_aliases": {
+    "tozo": "TOZO",
+    "sony": "Sony",
+    "jbl": "JBL",
+    "samsung": "Samsung",
+    "bose": "Bose",
+    "apple": "Apple",
+    "beats": "Beats",
+    "beats by dr. dre": "Beats",
+    "skullcandy": "Skullcandy",
+    "sennheiser": "Sennheiser",
+    "panasonic": "Panasonic",
+    "soundpeats": "SoundPEATS",
+    "soundcore": "Soundcore",
+    "anker": "Soundcore",
+    "anker soundcore": "Soundcore",
+    "jlab": "JLab",
+    "jlab audio": "JLab",
+    "tagry": "TAGRY",
+    "occiam": "Occiam",
+    "senso": "Senso",
+    "otium": "Otium",
+    "iluv": "iLuv",
+    "oneodio": "OneOdio",
+    "zihnic": "Zihnic",
+    "ijoy": "iJoy"
+  },
+  "elapsed_seconds": 14.37
+}
