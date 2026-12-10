@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.quarto/
+.DS_Store
+data/
+tmp/
+*.pem
+.env

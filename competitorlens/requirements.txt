@@ -1,0 +1,11 @@
+duckdb==2.0.1
+fastapi==0.166.0
+uvicorn==0.56.0
+numpy
+scikit-learn==1.10.0
+transformers==5.27.0
+torch==2.15.0
+sentencepiece==0.2.3
+protobuf==7.37.0
+pypdf==7.3.1
+reportlab==5.1.3
