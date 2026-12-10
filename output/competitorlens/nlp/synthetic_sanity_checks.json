@@ -1,0 +1,76 @@
+{
+  "description": "Authored diagnostic examples; not real-review accuracy or a human gold test.",
+  "accuracy": 1.0,
+  "examples": [
+    {
+      "text": "The sound quality is excellent.",
+      "target": "sound quality",
+      "expected": "positive",
+      "predicted": "positive",
+      "confidence": 0.997744083404541
+    },
+    {
+      "text": "The sound quality is terrible.",
+      "target": "sound quality",
+      "expected": "negative",
+      "predicted": "negative",
+      "confidence": 0.9965051412582397
+    },
+    {
+      "text": "The battery life is excellent.",
+      "target": "battery life",
+      "expected": "positive",
+      "predicted": "positive",
+      "confidence": 0.9967865943908691
+    },
+    {
+      "text": "The battery life is terrible.",
+      "target": "battery life",
+      "expected": "negative",
+      "predicted": "negative",
+      "confidence": 0.9958328604698181
+    },
+    {
+      "text": "These earbuds are very comfortable.",
+      "target": "comfort",
+      "expected": "positive",
+      "predicted": "positive",
+      "confidence": 0.997426450252533
+    },
+    {
+      "text": "These earbuds hurt my ears.",
+      "target": "comfort",
+      "expected": "negative",
+      "predicted": "negative",
+      "confidence": 0.9923722743988037
+    },
+    {
+      "text": "The sound is great but the battery is terrible.",
+      "target": "sound",
+      "expected": "positive",
+      "predicted": "positive",
+      "confidence": 0.9976497292518616
+    },
+    {
+      "text": "The sound is great but the battery is terrible.",
+      "target": "battery",
+      "expected": "negative",
+      "predicted": "negative",
+      "confidence": 0.9923559427261353
+    },
+    {
+      "text": "The Bluetooth connection is stable.",
+      "target": "Bluetooth connection",
+      "expected": "positive",
+      "predicted": "positive",
+      "confidence": 0.9917612075805664
+    },
+    {
+      "text": "The Bluetooth connection keeps dropping.",
+      "target": "Bluetooth connection",
+      "expected": "negative",
+      "predicted": "negative",
+      "confidence": 0.9968975782394409
+    }
+  ]
+}

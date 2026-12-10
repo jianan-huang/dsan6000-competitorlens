@@ -1,0 +1,806 @@
+{
+  "provenance": "References authored by the coding assistant from the displayed real passages, without retrieval scores. Not independent human annotation. No model or threshold tuning used these labels.",
+  "criteria": "Binary strict passage-level relevance: support the requested experience and stance. Preserve essential compound facets (good sound plus bad connection), long-session duration, left/right relationship, and computer-pairing context. Opposite-polarity, generic fragments and missing essential context score 0. Discomfort or movement-related fit evidence qualifies for the exercise-fit query.",
+  "labels": [
+    {
+      "query_id": 0,
+      "method": "semantic",
+      "rank": 1,
+      "passage_id": "f6e41d0a636aa83c322c-5",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 0,
+      "method": "semantic",
+      "rank": 2,
+      "passage_id": "18628a244fdc6b02af6b-5",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 0,
+      "method": "semantic",
+      "rank": 3,
+      "passage_id": "b40dba225dbb8651749b-0",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 0,
+      "method": "semantic",
+      "rank": 4,
+      "passage_id": "e379bdb47ecfff414c2c-0",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 0,
+      "method": "semantic",
+      "rank": 5,
+      "passage_id": "6bc49d62a8e7341706a1-2",
+      "relevant": 0,
+      "reason": "Physical rubber part detachment, not an audio or connection interruption."
+    },
+    {
+      "query_id": 0,
+      "method": "tfidf",
+      "rank": 1,
+      "passage_id": "1db2a270877c5df8067e-1",
+      "relevant": 0,
+      "reason": "Disconnect refers to an earlier wired headset, not the selected wireless experience."
+    },
+    {
+      "query_id": 0,
+      "method": "tfidf",
+      "rank": 2,
+      "passage_id": "f6ef5e7c549881395abd-0",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 0,
+      "method": "tfidf",
+      "rank": 3,
+      "passage_id": "340e180639b329400a3c-1",
+      "relevant": 0,
+      "reason": "Lose them describes physical retention rather than audio loss."
+    },
+    {
+      "query_id": 0,
+      "method": "tfidf",
+      "rank": 4,
+      "passage_id": "7cc1f854659b57afde4e-0",
+      "relevant": 0,
+      "reason": "Fragment contains no requested issue."
+    },
+    {
+      "query_id": 0,
+      "method": "tfidf",
+      "rank": 5,
+      "passage_id": "790be25deb215afc56de-1",
+      "relevant": 0,
+      "reason": "Losing an item is different from losing audio."
+    },
+    {
+      "query_id": 1,
+      "method": "semantic",
+      "rank": 1,
+      "passage_id": "f215481d36e5b40bc2ae-2",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 1,
+      "method": "semantic",
+      "rank": 2,
+      "passage_id": "bf8fea29d99c286add80-2",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 1,
+      "method": "semantic",
+      "rank": 3,
+      "passage_id": "f5a2e4716fd6e4928d31-1",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 1,
+      "method": "semantic",
+      "rank": 4,
+      "passage_id": "728629be8f35fd164f86-3",
+      "relevant": 0,
+      "reason": "Short charging time is not a stated charging failure or capacity loss."
+    },
+    {
+      "query_id": 1,
+      "method": "semantic",
+      "rank": 5,
+      "passage_id": "c60bb331b9955e362dd7-6",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 1,
+      "method": "tfidf",
+      "rank": 1,
+      "passage_id": "9f7a659e367c9a6642f8-2",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 1,
+      "method": "tfidf",
+      "rank": 2,
+      "passage_id": "cc7da37e1ba09ca72480-2",
+      "relevant": 0,
+      "reason": "Generic stops fragment gives no battery evidence."
+    },
+    {
+      "query_id": 1,
+      "method": "tfidf",
+      "rank": 3,
+      "passage_id": "dc54a8296a2b86397bfc-2",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 1,
+      "method": "tfidf",
+      "rank": 4,
+      "passage_id": "080cee2d9528d8faadb9-4",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 1,
+      "method": "tfidf",
+      "rank": 5,
+      "passage_id": "456b84e0cf6615b11693-1",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 2,
+      "method": "semantic",
+      "rank": 1,
+      "passage_id": "f79fc21bd7da4b773e5a-0",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 2,
+      "method": "semantic",
+      "rank": 2,
+      "passage_id": "dd0f9a0760a3c824a365-4",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 2,
+      "method": "semantic",
+      "rank": 3,
+      "passage_id": "cabdfbf44bfc2bd796cc-3",
+      "relevant": 0,
+      "reason": "Explicitly says they will not fall out; opposite of the requested problem."
+    },
+    {
+      "query_id": 2,
+      "method": "semantic",
+      "rank": 4,
+      "passage_id": "661711a6daea917f83c6-3",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 2,
+      "method": "semantic",
+      "rank": 5,
+      "passage_id": "b7b46c11ae705117f920-0",
+      "relevant": 0,
+      "reason": "Audio failure during exercise, not discomfort or physical fit."
+    },
+    {
+      "query_id": 2,
+      "method": "tfidf",
+      "rank": 1,
+      "passage_id": "7248acf680369edecf6c-0",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 2,
+      "method": "tfidf",
+      "rank": 2,
+      "passage_id": "62849a411a64adc8065f-2",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 2,
+      "method": "tfidf",
+      "rank": 3,
+      "passage_id": "6877b200b033a8cfd4a5-4",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 2,
+      "method": "tfidf",
+      "rank": 4,
+      "passage_id": "1b80d431d0fb6ac5c776-2",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 2,
+      "method": "tfidf",
+      "rank": 5,
+      "passage_id": "0e839aa46a777ced66b8-4",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 3,
+      "method": "semantic",
+      "rank": 1,
+      "passage_id": "6aaf16589a1a6104e1a3-3",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 3,
+      "method": "semantic",
+      "rank": 2,
+      "passage_id": "c525adbbe9424e2f0c39-3",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 3,
+      "method": "semantic",
+      "rank": 3,
+      "passage_id": "c22c157281ccf231b50b-1",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 3,
+      "method": "semantic",
+      "rank": 4,
+      "passage_id": "e90e3efc960a77184648-4",
+      "relevant": 0,
+      "reason": "Incoming listening difficulty does not establish unclear outgoing microphone audio."
+    },
+    {
+      "query_id": 3,
+      "method": "semantic",
+      "rank": 5,
+      "passage_id": "a262fc109df0901a551d-4",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 3,
+      "method": "tfidf",
+      "rank": 1,
+      "passage_id": "a8ce22cd852f665887ea-4",
+      "relevant": 0,
+      "reason": "Question fragment contains no experience judgment."
+    },
+    {
+      "query_id": 3,
+      "method": "tfidf",
+      "rank": 2,
+      "passage_id": "7d80760b499fc9dfe607-3",
+      "relevant": 0,
+      "reason": "Positive microphone evidence contradicts the requested unclear-call experience."
+    },
+    {
+      "query_id": 3,
+      "method": "tfidf",
+      "rank": 3,
+      "passage_id": "0614163de06e8820e08a-1",
+      "relevant": 0,
+      "reason": "Positive microphone evidence after changing a tip contradicts the requested problem."
+    },
+    {
+      "query_id": 3,
+      "method": "tfidf",
+      "rank": 4,
+      "passage_id": "bb3db31ef7c13f8f881f-1",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 3,
+      "method": "tfidf",
+      "rank": 5,
+      "passage_id": "c525adbbe9424e2f0c39-3",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 4,
+      "method": "semantic",
+      "rank": 1,
+      "passage_id": "ffc16225f5142c0e0a98-0",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 4,
+      "method": "semantic",
+      "rank": 2,
+      "passage_id": "a7c6183aefdf5fa0b99e-1",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 4,
+      "method": "semantic",
+      "rank": 3,
+      "passage_id": "00811e72063b155d195d-1",
+      "relevant": 0,
+      "reason": "Connection issue is explicit, but the required good-sound contrast is absent."
+    },
+    {
+      "query_id": 4,
+      "method": "semantic",
+      "rank": 4,
+      "passage_id": "d0a21ffe7c509f2fa350-2",
+      "relevant": 0,
+      "reason": "Sound and Bluetooth are both described as okay; no explicit connection problem."
+    },
+    {
+      "query_id": 4,
+      "method": "semantic",
+      "rank": 5,
+      "passage_id": "3669a91f88a909723539-0",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 4,
+      "method": "tfidf",
+      "rank": 1,
+      "passage_id": "ce1f5d1985e57f8977e2-2",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 4,
+      "method": "tfidf",
+      "rank": 2,
+      "passage_id": "a43c247016f0e931cfc9-1",
+      "relevant": 0,
+      "reason": "Ambiguous hypersensitive connection; no good-sound contrast."
+    },
+    {
+      "query_id": 4,
+      "method": "tfidf",
+      "rank": 3,
+      "passage_id": "8d74a5bf9e9b50b5750c-3",
+      "relevant": 0,
+      "reason": "Both sound and connection are positive."
+    },
+    {
+      "query_id": 4,
+      "method": "tfidf",
+      "rank": 4,
+      "passage_id": "e63d5a35b242cdfb3785-0",
+      "relevant": 0,
+      "reason": "General positive Bluetooth value statement."
+    },
+    {
+      "query_id": 4,
+      "method": "tfidf",
+      "rank": 5,
+      "passage_id": "320e473e59cd814a677b-0",
+      "relevant": 0,
+      "reason": "Connection issue only; no good-sound contrast."
+    },
+    {
+      "query_id": 5,
+      "method": "semantic",
+      "rank": 1,
+      "passage_id": "40b8c62628e6984b4482-3",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 5,
+      "method": "semantic",
+      "rank": 2,
+      "passage_id": "ca7b003fea3e9074ef3d-2",
+      "relevant": 0,
+      "reason": "Comfort is positive, but long-session duration is not established."
+    },
+    {
+      "query_id": 5,
+      "method": "semantic",
+      "rank": 3,
+      "passage_id": "170c60e081418efeac60-1",
+      "relevant": 0,
+      "reason": "Comfort is positive, but long-session duration is not established."
+    },
+    {
+      "query_id": 5,
+      "method": "semantic",
+      "rank": 4,
+      "passage_id": "9d75ad78d78c51dc6b39-7",
+      "relevant": 0,
+      "reason": "Comfort is positive, but long-session duration is not established."
+    },
+    {
+      "query_id": 5,
+      "method": "semantic",
+      "rank": 5,
+      "passage_id": "360223892db6033ecc89-3",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 5,
+      "method": "tfidf",
+      "rank": 1,
+      "passage_id": "2738369582653c292379-2",
+      "relevant": 0,
+      "reason": "Negative long-session experience contradicts requested positive comfort."
+    },
+    {
+      "query_id": 5,
+      "method": "tfidf",
+      "rank": 2,
+      "passage_id": "8ffa003d705238aa8174-2",
+      "relevant": 0,
+      "reason": "Comfort is positive, but long-session duration is absent."
+    },
+    {
+      "query_id": 5,
+      "method": "tfidf",
+      "rank": 3,
+      "passage_id": "58aacd7347bf72c35f99-0",
+      "relevant": 0,
+      "reason": "Explicitly not comfortable."
+    },
+    {
+      "query_id": 5,
+      "method": "tfidf",
+      "rank": 4,
+      "passage_id": "663ee1296355394b65b7-2",
+      "relevant": 0,
+      "reason": "Explicitly not comfortable for long sessions."
+    },
+    {
+      "query_id": 5,
+      "method": "tfidf",
+      "rank": 5,
+      "passage_id": "357ab16657627f7e55cd-3",
+      "relevant": 0,
+      "reason": "Long modifies battery life; it does not establish long-session comfort."
+    },
+    {
+      "query_id": 6,
+      "method": "semantic",
+      "rank": 1,
+      "passage_id": "d3bef3dd726057552369-3",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 6,
+      "method": "semantic",
+      "rank": 2,
+      "passage_id": "b7b46c11ae705117f920-0",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 6,
+      "method": "semantic",
+      "rank": 3,
+      "passage_id": "e379bdb47ecfff414c2c-0",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 6,
+      "method": "semantic",
+      "rank": 4,
+      "passage_id": "90f6f6c0e742f65fbf3b-1",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 6,
+      "method": "semantic",
+      "rank": 5,
+      "passage_id": "0be00f3a38c7bc1cf621-0",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 6,
+      "method": "tfidf",
+      "rank": 1,
+      "passage_id": "839b52dcf447479a0e45-1",
+      "relevant": 0,
+      "reason": "Generic failure; no left/right relationship."
+    },
+    {
+      "query_id": 6,
+      "method": "tfidf",
+      "rank": 2,
+      "passage_id": "4a7d043f6b591cf19b0e-0",
+      "relevant": 0,
+      "reason": "Generic failure; no left/right relationship."
+    },
+    {
+      "query_id": 6,
+      "method": "tfidf",
+      "rank": 3,
+      "passage_id": "3d0a7acdc9f849717111-0",
+      "relevant": 0,
+      "reason": "Generic failure; no left/right relationship."
+    },
+    {
+      "query_id": 6,
+      "method": "tfidf",
+      "rank": 4,
+      "passage_id": "0bd698ac3db5e16039f7-1",
+      "relevant": 0,
+      "reason": "Generic failure; no left/right relationship."
+    },
+    {
+      "query_id": 6,
+      "method": "tfidf",
+      "rank": 5,
+      "passage_id": "cbb114bf46d1fb013bc3-0",
+      "relevant": 0,
+      "reason": "Left-side failure only; the relation to the other earbud is not stated."
+    },
+    {
+      "query_id": 7,
+      "method": "semantic",
+      "rank": 1,
+      "passage_id": "8a98acfed617c9dd1169-1",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 7,
+      "method": "semantic",
+      "rank": 2,
+      "passage_id": "9bd13ab113dbe24dd9f6-0",
+      "relevant": 0,
+      "reason": "Ambiguous lack of wireless case charging; does not establish case-to-earbud failure."
+    },
+    {
+      "query_id": 7,
+      "method": "semantic",
+      "rank": 3,
+      "passage_id": "7a81ef333393e2ed11a5-4",
+      "relevant": 0,
+      "reason": "Unspecified issue; no charging failure is actually described."
+    },
+    {
+      "query_id": 7,
+      "method": "semantic",
+      "rank": 4,
+      "passage_id": "edab1fe119be2140e425-3",
+      "relevant": 0,
+      "reason": "One earbud fails to charge; case involvement is not stated."
+    },
+    {
+      "query_id": 7,
+      "method": "semantic",
+      "rank": 5,
+      "passage_id": "fb5a448bc1b80de33d90-1",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 7,
+      "method": "tfidf",
+      "rank": 1,
+      "passage_id": "5308ca26ea9dbeb51152-0",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 7,
+      "method": "tfidf",
+      "rank": 2,
+      "passage_id": "bef78bca842b00c7ea5f-1",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 7,
+      "method": "tfidf",
+      "rank": 3,
+      "passage_id": "1ddc683db135b13373e4-4",
+      "relevant": 0,
+      "reason": "Unclear removal instruction without explicit charging-case failure."
+    },
+    {
+      "query_id": 7,
+      "method": "tfidf",
+      "rank": 4,
+      "passage_id": "72aee73a51a057e064b3-2",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 7,
+      "method": "tfidf",
+      "rank": 5,
+      "passage_id": "f7ee2038f3a8adc5a234-2",
+      "relevant": 0,
+      "reason": "Positive case preference, not a charging problem."
+    },
+    {
+      "query_id": 8,
+      "method": "semantic",
+      "rank": 1,
+      "passage_id": "7948b0fd93d451fb264c-2",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 8,
+      "method": "semantic",
+      "rank": 2,
+      "passage_id": "d3159ec756e851988800-2",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 8,
+      "method": "semantic",
+      "rank": 3,
+      "passage_id": "5a28681d5888e926cc06-4",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 8,
+      "method": "semantic",
+      "rank": 4,
+      "passage_id": "328d9886f018cf9509aa-0",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 8,
+      "method": "semantic",
+      "rank": 5,
+      "passage_id": "9959f510ab96e716eec8-2",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 8,
+      "method": "tfidf",
+      "rank": 1,
+      "passage_id": "d887cffc1fa35c3d0f42-3",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 8,
+      "method": "tfidf",
+      "rank": 2,
+      "passage_id": "290cee45368dc138f9bf-2",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 8,
+      "method": "tfidf",
+      "rank": 3,
+      "passage_id": "9b80ea31f42042ca7fe9-1",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 8,
+      "method": "tfidf",
+      "rank": 4,
+      "passage_id": "3bc2bb432e942edaf511-2",
+      "relevant": 0,
+      "reason": "No ticking noise is not evidence of ineffective noise cancellation."
+    },
+    {
+      "query_id": 8,
+      "method": "tfidf",
+      "rank": 5,
+      "passage_id": "6dc2e7099024e8518058-3",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 9,
+      "method": "semantic",
+      "rank": 1,
+      "passage_id": "977792cccd4a81c98046-2",
+      "relevant": 0,
+      "reason": "General Bluetooth difficulty without computer pairing context."
+    },
+    {
+      "query_id": 9,
+      "method": "semantic",
+      "rank": 2,
+      "passage_id": "c525adbbe9424e2f0c39-1",
+      "relevant": 0,
+      "reason": "Computer audio is garbled after connection; pairing difficulty is not described."
+    },
+    {
+      "query_id": 9,
+      "method": "semantic",
+      "rank": 3,
+      "passage_id": "0cb46613d3407ce45051-3",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 9,
+      "method": "semantic",
+      "rank": 4,
+      "passage_id": "9732cc12dc307a551a0d-1",
+      "relevant": 0,
+      "reason": "Several unspecified devices; no explicit computer context."
+    },
+    {
+      "query_id": 9,
+      "method": "semantic",
+      "rank": 5,
+      "passage_id": "45076cbf6d39961bd143-2",
+      "relevant": 1,
+      "reason": "Passage directly addresses the requested experience and stance."
+    },
+    {
+      "query_id": 9,
+      "method": "tfidf",
+      "rank": 1,
+      "passage_id": "d4414e37561210e9e418-3",
+      "relevant": 0,
+      "reason": "General pairing complaint without computer context."
+    },
+    {
+      "query_id": 9,
+      "method": "tfidf",
+      "rank": 2,
+      "passage_id": "3c5624cf2d77bdc8be5a-1",
+      "relevant": 0,
+      "reason": "Pairing is easy, opposite of requested difficulty."
+    },
+    {
+      "query_id": 9,
+      "method": "tfidf",
+      "rank": 3,
+      "passage_id": "fc95e1f5db7271d70c8e-3",
+      "relevant": 0,
+      "reason": "Pairing mode is described without a problem."
+    },
+    {
+      "query_id": 9,
+      "method": "tfidf",
+      "rank": 4,
+      "passage_id": "13439ebe52d4ac14e847-1",
+      "relevant": 0,
+      "reason": "Pairing is spotty but computer context is absent."
+    },
+    {
+      "query_id": 9,
+      "method": "tfidf",
+      "rank": 5,
+      "passage_id": "d9d142ca87b614c2cff4-0",
+      "relevant": 0,
+      "reason": "Pairing failed but computer context is absent."
+    }
+  ]
+}

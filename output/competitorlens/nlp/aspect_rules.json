@@ -1,0 +1,22 @@
+{
+  "Sound": {
+    "pattern": "\\b(sound|audio|bass|treble|volume|music|noise cancell\\w*|anc|noise isolat\\w*)\\b",
+    "target": "sound quality"
+  },
+  "Comfort": {
+    "pattern": "\\b(comfort\\w*|fit|fits|fitting|ear tips?|ear canal|pain\\w*|hurt\\w*|fall out|stay in)\\b",
+    "target": "comfort and fit"
+  },
+  "Connection": {
+    "pattern": "\\b(bluetooth|connect\\w*|disconnect\\w*|paired|pairing|sync\\w*|latency|signal|cut\\w* out|drop\\w* out)\\b",
+    "target": "Bluetooth connection"
+  },
+  "Battery": {
+    "pattern": "\\b(batter\\w*|charg(?:e|es|ed|ing|er)|charging case)\\b",
+    "target": "battery life and charging"
+  },
+  "Calls": {
+    "pattern": "\\b(microphone|mic|calls|calling|phone call|voice quality|zoom|meetings?)\\b",
+    "target": "microphone and call quality"
+  }
+}

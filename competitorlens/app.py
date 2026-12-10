@@ -19,9 +19,9 @@ def search(q:str=Query(min_length=2,max_length=300),segment:str='Wireless in-ear
         if _encoder is None:
             import torch
             from transformers import AutoModel,AutoTokenizer
-            from competitorlens.nlp_pipeline import encode,E5
+            from competitorlens.nlp_pipeline import encode,E5,E5_REVISION
             torch.set_num_threads(2)
-            _encoder=(AutoTokenizer.from_pretrained(E5),AutoModel.from_pretrained(E5).eval(),encode)
+            _encoder=(AutoTokenizer.from_pretrained(E5,revision=E5_REVISION),AutoModel.from_pretrained(E5,revision=E5_REVISION).eval(),encode)
         tok,model,encode=_encoder
         query=encode(['query: '+q],tok,model)
     passages=json.loads((FINAL/'data.json').read_text())['passages']

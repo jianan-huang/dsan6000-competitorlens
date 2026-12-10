@@ -1,11 +1,12 @@
 """Use the existing SSH key and instance roles; no cloud credentials on this Mac."""
 import argparse
 import json
+import os
 import subprocess
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
-KEY=Path('/Users/jiananhuang/Desktop/DSAN_fall26/dsan6000/jh2629-dsan6000-f2026.pem')
+KEY=Path(os.environ.get('COMPETITORLENS_SSH_KEY',str(Path.home()/'.ssh/dsan6000.pem')))
 
 def ssh(host, command, script=None, check=True):
     r=subprocess.run(['ssh','-i',str(KEY),'-o','BatchMode=yes','-o','ConnectTimeout=15',

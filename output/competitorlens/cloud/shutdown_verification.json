@@ -1,0 +1,11 @@
+{
+  "observed_utc": "2026-12-10T04:32:55.836Z",
+  "source": "AWS EC2 console instance table",
+  "all_four_stopped": true,
+  "rows": [
+    "\t\t\t\t\t\t\t\t\t\t\t\t818 row Select instance: jh2629-dsan6000-dev jh2629-dsan6000-dev Edit Name i-005ddd46c53ea8795 Stopped Filter table to show stopped instances Filter table to exclude stopped instances t3.large – us-east-1a – – – – disabled launch-wizard-1 jh2629-dsan6000-f2026 2026/12/09 22:52 GMT-5 Linux/UNIX false –",
+    "\t\t\t\t\t\t\t\t\t\t\t\t829 row Select instance: worker-1 worker-1 Edit Name i-00ef05c0c4cb76da7 Stopped Filter table to show stopped instances Filter table to exclude stopped instances t3.large – us-east-1a – – – – disabled launch-wizard-1 jh2629-dsan6000-f2026 2026/12/09 22:52 GMT-5 Linux/UNIX false –",
+    "\t\t\t\t\t\t\t\t\t\t\t\t840 row Select instance: worker-2 worker-2 Edit Name i-070f7f381a6279160 Stopped Filter table to show stopped instances Filter table to exclude stopped instances t3.large – us-east-1a – – – – disabled launch-wizard-1 jh2629-dsan6000-f2026 2026/12/09 22:52 GMT-5 Linux/UNIX false –",
+    "\t\t\t\t\t\t\t\t\t\t\t\t851 row Select instance: worker-3 worker-3 Edit Name i-010f2c1ef1f85f104 Stopped Filter table to show stopped instances Filter table to exclude stopped instances t3.large – us-east-1a – – – – disabled launch-wizard-1 jh2629-dsan6000-f2026 2026/12/09 22:52 GMT-5 Linux/UNIX false –"
+  ]
+}

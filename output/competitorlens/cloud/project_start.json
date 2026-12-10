@@ -1,0 +1,41 @@
+{
+  "started_epoch": 1796874722.0,
+  "started_utc": "2026-12-10T03:52:02+00:00",
+  "guard_pid": 1419,
+  "instances": [
+    {
+      "id": "i-005ddd46c53ea8795",
+      "type": "t3.large"
+    },
+    {
+      "id": "i-00ef05c0c4cb76da7",
+      "type": "t3.large"
+    },
+    {
+      "id": "i-070f7f381a6279160",
+      "type": "t3.large"
+    },
+    {
+      "id": "i-010f2c1ef1f85f104",
+      "type": "t3.large"
+    }
+  ],
+  "volumes": [
+    {
+      "type": "gp3",
+      "size_gib": 20
+    },
+    {
+      "type": "gp3",
+      "size_gib": 20
+    },
+    {
+      "type": "gp3",
+      "size_gib": 20
+    },
+    {
+      "type": "gp3",
+      "size_gib": 100
+    }
+  ]
+}

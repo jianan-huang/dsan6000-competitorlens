@@ -1,0 +1,9 @@
+{"observed_utc": "2026-12-10T04:07:53.846534+00:00", "instances": [{"id": "i-005ddd46c53ea8795", "state": "running", "transition": ""}, {"id": "i-00ef05c0c4cb76da7", "state": "stopped", "transition": "User initiated (2026-12-10 04:05:34 GMT)"}, {"id": "i-070f7f381a6279160", "state": "stopped", "transition": "User initiated (2026-12-10 04:05:34 GMT)"}, {"id": "i-010f2c1ef1f85f104", "state": "stopped", "transition": "User initiated (2026-12-10 04:05:34 GMT)"}]}
+NLP_LOG {"phase": "prepared", "reviews": 4760, "passages": 14432, "aspect_pairs": 9211}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4308.38it/s]
+
+CPU     PID     ELAPSED %CPU   RSS
+   3176       02:18  192 705560

@@ -1,0 +1,802 @@
+[
+  {
+    "query_id": 0,
+    "query": "Earbuds disconnect or lose audio during use",
+    "method": "semantic",
+    "rank": 1,
+    "passage_id": "f6e41d0a636aa83c322c-5",
+    "text": "2) connectivity - other earbuds in this range occasionally drop signal or briefly sputter out for a second while in use."
+  },
+  {
+    "query_id": 0,
+    "query": "Earbuds disconnect or lose audio during use",
+    "method": "semantic",
+    "rank": 2,
+    "passage_id": "18628a244fdc6b02af6b-5",
+    "text": "The earbuds frequently power off and disconnect which is frustrating having to keep reconnecting or powering on."
+  },
+  {
+    "query_id": 0,
+    "query": "Earbuds disconnect or lose audio during use",
+    "method": "semantic",
+    "rank": 3,
+    "passage_id": "b40dba225dbb8651749b-0",
+    "text": "So if you were in the market for some earbuds the absolutely will not stay connected, and sometimes, if you’re lucky the left one will work."
+  },
+  {
+    "query_id": 0,
+    "query": "Earbuds disconnect or lose audio during use",
+    "method": "semantic",
+    "rank": 4,
+    "passage_id": "e379bdb47ecfff414c2c-0",
+    "text": "The right earbud either doesn't turn on or turns off after a few seconds which disconnects both earbuds."
+  },
+  {
+    "query_id": 0,
+    "query": "Earbuds disconnect or lose audio during use",
+    "method": "semantic",
+    "rank": 5,
+    "passage_id": "6bc49d62a8e7341706a1-2",
+    "text": "Also, little rubber circles pop off the earbud piece constantly."
+  },
+  {
+    "query_id": 0,
+    "query": "Earbuds disconnect or lose audio during use",
+    "method": "tfidf",
+    "rank": 1,
+    "passage_id": "1db2a270877c5df8067e-1",
+    "text": "I was using wired stock earbuds that would disconnect whenever I had to squat down or when they got snagged on something."
+  },
+  {
+    "query_id": 0,
+    "query": "Earbuds disconnect or lose audio during use",
+    "method": "tfidf",
+    "rank": 2,
+    "passage_id": "f6ef5e7c549881395abd-0",
+    "text": "Earbuds disconnect constantly if the phone is more than a few inches away from the earbuds."
+  },
+  {
+    "query_id": 0,
+    "query": "Earbuds disconnect or lose audio during use",
+    "method": "tfidf",
+    "rank": 3,
+    "passage_id": "340e180639b329400a3c-1",
+    "text": "You could not move around when using them or you’d lose them."
+  },
+  {
+    "query_id": 0,
+    "query": "Earbuds disconnect or lose audio during use",
+    "method": "tfidf",
+    "rank": 4,
+    "passage_id": "7cc1f854659b57afde4e-0",
+    "text": "The audio...."
+  },
+  {
+    "query_id": 0,
+    "query": "Earbuds disconnect or lose audio during use",
+    "method": "tfidf",
+    "rank": 5,
+    "passage_id": "790be25deb215afc56de-1",
+    "text": "If you lose them you aren’t out much."
+  },
+  {
+    "query_id": 1,
+    "query": "Battery stops charging or loses capacity",
+    "method": "semantic",
+    "rank": 1,
+    "passage_id": "f215481d36e5b40bc2ae-2",
+    "text": "However the charger battery is of poor design or quality, within months of purchase the charger will no longer charge making the whole system useless."
+  },
+  {
+    "query_id": 1,
+    "query": "Battery stops charging or loses capacity",
+    "method": "semantic",
+    "rank": 2,
+    "passage_id": "bf8fea29d99c286add80-2",
+    "text": "As well as my charging case suddenly stopped charging and working all together."
+  },
+  {
+    "query_id": 1,
+    "query": "Battery stops charging or loses capacity",
+    "method": "semantic",
+    "rank": 3,
+    "passage_id": "f5a2e4716fd6e4928d31-1",
+    "text": "now I have found that once they are fully charged and I don't use them at all for a few day, leaving them closed up in the charging case, the batteries run down to nothing."
+  },
+  {
+    "query_id": 1,
+    "query": "Battery stops charging or loses capacity",
+    "method": "semantic",
+    "rank": 4,
+    "passage_id": "728629be8f35fd164f86-3",
+    "text": "(Unfortunately, I learned this at the student library) Battery - Short charging time."
+  },
+  {
+    "query_id": 1,
+    "query": "Battery stops charging or loses capacity",
+    "method": "semantic",
+    "rank": 5,
+    "passage_id": "c60bb331b9955e362dd7-6",
+    "text": "Secondly, they will occasionally be completely discharged when I take them out of the charging case (which is also dead) after an hours use and the charger battery charged."
+  },
+  {
+    "query_id": 1,
+    "query": "Battery stops charging or loses capacity",
+    "method": "tfidf",
+    "rank": 1,
+    "passage_id": "9f7a659e367c9a6642f8-2",
+    "text": "I plug them in, the light is red for 60 sec, then it turns off and stops charging so they can't be used."
+  },
+  {
+    "query_id": 1,
+    "query": "Battery stops charging or loses capacity",
+    "method": "tfidf",
+    "rank": 2,
+    "passage_id": "cc7da37e1ba09ca72480-2",
+    "text": "But that's where everything stops."
+  },
+  {
+    "query_id": 1,
+    "query": "Battery stops charging or loses capacity",
+    "method": "tfidf",
+    "rank": 3,
+    "passage_id": "dc54a8296a2b86397bfc-2",
+    "text": "But once I charge it and close the case it automatically connects to my phone and stops charging."
+  },
+  {
+    "query_id": 1,
+    "query": "Battery stops charging or loses capacity",
+    "method": "tfidf",
+    "rank": 4,
+    "passage_id": "080cee2d9528d8faadb9-4",
+    "text": "One of the buds wont charge unless I press and wiggle the bud in, and even then if I close the lid it stops charging."
+  },
+  {
+    "query_id": 1,
+    "query": "Battery stops charging or loses capacity",
+    "method": "tfidf",
+    "rank": 5,
+    "passage_id": "456b84e0cf6615b11693-1",
+    "text": "Tried using the included charger and others and the battery light turns on for about 3 seconds then it stops charging."
+  },
+  {
+    "query_id": 2,
+    "query": "Earbuds hurt or fall out during exercise",
+    "method": "semantic",
+    "rank": 1,
+    "passage_id": "f79fc21bd7da4b773e5a-0",
+    "text": "Con: Even after using the smallest ear piece available, sometimes they feel like they are falling out during workouts."
+  },
+  {
+    "query_id": 2,
+    "query": "Earbuds hurt or fall out during exercise",
+    "method": "semantic",
+    "rank": 2,
+    "passage_id": "dd0f9a0760a3c824a365-4",
+    "text": "I will say, I haven't had these earbuds fall out while working out but I feel them shifting a little and again when I go to adjust them, the touches annoyingly stop the music."
+  },
+  {
+    "query_id": 2,
+    "query": "Earbuds hurt or fall out during exercise",
+    "method": "semantic",
+    "rank": 3,
+    "passage_id": "cabdfbf44bfc2bd796cc-3",
+    "text": "The over-the-ear style of these earbuds ensures they will not fall out, even with my most vigorous running (and also other workouts, including sprawls, etc.)."
+  },
+  {
+    "query_id": 2,
+    "query": "Earbuds hurt or fall out during exercise",
+    "method": "semantic",
+    "rank": 4,
+    "passage_id": "661711a6daea917f83c6-3",
+    "text": "The earbuds stick straight out from the ear and frequently fall out with even mild movement of the head."
+  },
+  {
+    "query_id": 2,
+    "query": "Earbuds hurt or fall out during exercise",
+    "method": "semantic",
+    "rank": 5,
+    "passage_id": "b7b46c11ae705117f920-0",
+    "text": "I was using them while I was working out and the left earbud stopped working like no sound was coming out then the right one went out"
+  },
+  {
+    "query_id": 2,
+    "query": "Earbuds hurt or fall out during exercise",
+    "method": "tfidf",
+    "rank": 1,
+    "passage_id": "7248acf680369edecf6c-0",
+    "text": "This earbuds hurt my ears."
+  },
+  {
+    "query_id": 2,
+    "query": "Earbuds hurt or fall out during exercise",
+    "method": "tfidf",
+    "rank": 2,
+    "passage_id": "62849a411a64adc8065f-2",
+    "text": "They are heavy for earbuds which can hurt after extended use."
+  },
+  {
+    "query_id": 2,
+    "query": "Earbuds hurt or fall out during exercise",
+    "method": "tfidf",
+    "rank": 3,
+    "passage_id": "6877b200b033a8cfd4a5-4",
+    "text": "I have very small ears and I generally don't enjoy earbuds at all because they hurt."
+  },
+  {
+    "query_id": 2,
+    "query": "Earbuds hurt or fall out during exercise",
+    "method": "tfidf",
+    "rank": 4,
+    "passage_id": "1b80d431d0fb6ac5c776-2",
+    "text": "They will fall out."
+  },
+  {
+    "query_id": 2,
+    "query": "Earbuds hurt or fall out during exercise",
+    "method": "tfidf",
+    "rank": 5,
+    "passage_id": "0e839aa46a777ced66b8-4",
+    "text": "If I so much as move, they fall out."
+  },
+  {
+    "query_id": 3,
+    "query": "Microphone sounds unclear during phone calls",
+    "method": "semantic",
+    "rank": 1,
+    "passage_id": "6aaf16589a1a6104e1a3-3",
+    "text": "But the microphone sounds a little muffled, you sound quiet and soft on the phone to the end user."
+  },
+  {
+    "query_id": 3,
+    "query": "Microphone sounds unclear during phone calls",
+    "method": "semantic",
+    "rank": 2,
+    "passage_id": "c525adbbe9424e2f0c39-3",
+    "text": "2) Phone calls are impossible because the microphone is undirected."
+  },
+  {
+    "query_id": 3,
+    "query": "Microphone sounds unclear during phone calls",
+    "method": "semantic",
+    "rank": 3,
+    "passage_id": "c22c157281ccf231b50b-1",
+    "text": "Mic/Talking: Everyone I called on the phone told me that I sound like I am in the bathroom, somewhat echo-ey and foggy."
+  },
+  {
+    "query_id": 3,
+    "query": "Microphone sounds unclear during phone calls",
+    "method": "semantic",
+    "rank": 4,
+    "passage_id": "e90e3efc960a77184648-4",
+    "text": "There is air that comes through into the ear making the music or phone calls difficult to hear."
+  },
+  {
+    "query_id": 3,
+    "query": "Microphone sounds unclear during phone calls",
+    "method": "semantic",
+    "rank": 5,
+    "passage_id": "a262fc109df0901a551d-4",
+    "text": "But, about 3 out of 4 times that I turn the headphones on and they connect to my phone, the mic delivers garbled audio, and no one can understand me."
+  },
+  {
+    "query_id": 3,
+    "query": "Microphone sounds unclear during phone calls",
+    "method": "tfidf",
+    "rank": 1,
+    "passage_id": "a8ce22cd852f665887ea-4",
+    "text": "As for phone calls?"
+  },
+  {
+    "query_id": 3,
+    "query": "Microphone sounds unclear during phone calls",
+    "method": "tfidf",
+    "rank": 2,
+    "passage_id": "7d80760b499fc9dfe607-3",
+    "text": "Microphone for phone calls works well in my office."
+  },
+  {
+    "query_id": 3,
+    "query": "Microphone sounds unclear during phone calls",
+    "method": "tfidf",
+    "rank": 3,
+    "passage_id": "0614163de06e8820e08a-1",
+    "text": "I changed the earbud to bigger size and microphone sounds good now."
+  },
+  {
+    "query_id": 3,
+    "query": "Microphone sounds unclear during phone calls",
+    "method": "tfidf",
+    "rank": 4,
+    "passage_id": "bb3db31ef7c13f8f881f-1",
+    "text": "The microphone is terrible across multiple meeting platforms and phone calls."
+  },
+  {
+    "query_id": 3,
+    "query": "Microphone sounds unclear during phone calls",
+    "method": "tfidf",
+    "rank": 5,
+    "passage_id": "c525adbbe9424e2f0c39-3",
+    "text": "2) Phone calls are impossible because the microphone is undirected."
+  },
+  {
+    "query_id": 4,
+    "query": "Sound quality is good but Bluetooth connection is unreliable",
+    "method": "semantic",
+    "rank": 1,
+    "passage_id": "ffc16225f5142c0e0a98-0",
+    "text": "Sound quality and fit are decent, however, these repeatedly disconnect from bluetooth which defeats the whole purpose."
+  },
+  {
+    "query_id": 4,
+    "query": "Sound quality is good but Bluetooth connection is unreliable",
+    "method": "semantic",
+    "rank": 2,
+    "passage_id": "a7c6183aefdf5fa0b99e-1",
+    "text": "The sound quality, noise cancellation, and durability have all been great, but the problem comes with the bluetooth aspect."
+  },
+  {
+    "query_id": 4,
+    "query": "Sound quality is good but Bluetooth connection is unreliable",
+    "method": "semantic",
+    "rank": 3,
+    "passage_id": "00811e72063b155d195d-1",
+    "text": "(I've tried several others in the price range.) The problem is, on my setup the bluetooth is very unreliable: skips or glitches several times per song."
+  },
+  {
+    "query_id": 4,
+    "query": "Sound quality is good but Bluetooth connection is unreliable",
+    "method": "semantic",
+    "rank": 4,
+    "passage_id": "d0a21ffe7c509f2fa350-2",
+    "text": "Overall, call quality, sound quality and Bluetooth connection are ok but found many issues which make this unit not suitable for everyday uses."
+  },
+  {
+    "query_id": 4,
+    "query": "Sound quality is good but Bluetooth connection is unreliable",
+    "method": "semantic",
+    "rank": 5,
+    "passage_id": "3669a91f88a909723539-0",
+    "text": "These sound pretty good but unfortunately are VERY BAD with bluetooth connectivity with iphone."
+  },
+  {
+    "query_id": 4,
+    "query": "Sound quality is good but Bluetooth connection is unreliable",
+    "method": "tfidf",
+    "rank": 1,
+    "passage_id": "ce1f5d1985e57f8977e2-2",
+    "text": "sound quality was pretty good but the bluetooth connection is horrible."
+  },
+  {
+    "query_id": 4,
+    "query": "Sound quality is good but Bluetooth connection is unreliable",
+    "method": "tfidf",
+    "rank": 2,
+    "passage_id": "a43c247016f0e931cfc9-1",
+    "text": "Very hypersensitive Bluetooth connection."
+  },
+  {
+    "query_id": 4,
+    "query": "Sound quality is good but Bluetooth connection is unreliable",
+    "method": "tfidf",
+    "rank": 3,
+    "passage_id": "8d74a5bf9e9b50b5750c-3",
+    "text": "Bluetooth connection was good and the sound quality was great."
+  },
+  {
+    "query_id": 4,
+    "query": "Sound quality is good but Bluetooth connection is unreliable",
+    "method": "tfidf",
+    "rank": 4,
+    "passage_id": "e63d5a35b242cdfb3785-0",
+    "text": "Although it's a good bluetooth for the price."
+  },
+  {
+    "query_id": 4,
+    "query": "Sound quality is good but Bluetooth connection is unreliable",
+    "method": "tfidf",
+    "rank": 5,
+    "passage_id": "320e473e59cd814a677b-0",
+    "text": "The Bluetooth connection is not the best."
+  },
+  {
+    "query_id": 5,
+    "query": "Headphones are comfortable for long listening sessions",
+    "method": "semantic",
+    "rank": 1,
+    "passage_id": "40b8c62628e6984b4482-3",
+    "text": "With a variety of ear tips, the earbuds are comfortable for long term wear and the battery life lets me listen for hours."
+  },
+  {
+    "query_id": 5,
+    "query": "Headphones are comfortable for long listening sessions",
+    "method": "semantic",
+    "rank": 2,
+    "passage_id": "ca7b003fea3e9074ef3d-2",
+    "text": "They are very comfortable though and would be good headphones to listen to music with!"
+  },
+  {
+    "query_id": 5,
+    "query": "Headphones are comfortable for long listening sessions",
+    "method": "semantic",
+    "rank": 3,
+    "passage_id": "170c60e081418efeac60-1",
+    "text": "These headphones are very comfortable and do not leak sound but are bass heavy."
+  },
+  {
+    "query_id": 5,
+    "query": "Headphones are comfortable for long listening sessions",
+    "method": "semantic",
+    "rank": 4,
+    "passage_id": "9d75ad78d78c51dc6b39-7",
+    "text": "Over all, these are a very comfortable set of headphones with very good sound quality and bass."
+  },
+  {
+    "query_id": 5,
+    "query": "Headphones are comfortable for long listening sessions",
+    "method": "semantic",
+    "rank": 5,
+    "passage_id": "360223892db6033ecc89-3",
+    "text": "I wear these headphones over 8 hours a day and they are comfortable, and the charge lasts."
+  },
+  {
+    "query_id": 5,
+    "query": "Headphones are comfortable for long listening sessions",
+    "method": "tfidf",
+    "rank": 1,
+    "passage_id": "2738369582653c292379-2",
+    "text": "I bought them for the gym and they get the job done but they aren't they aren't the best for long listening sessions (In my opinion)."
+  },
+  {
+    "query_id": 5,
+    "query": "Headphones are comfortable for long listening sessions",
+    "method": "tfidf",
+    "rank": 2,
+    "passage_id": "8ffa003d705238aa8174-2",
+    "text": "The headphones are very comfortable."
+  },
+  {
+    "query_id": 5,
+    "query": "Headphones are comfortable for long listening sessions",
+    "method": "tfidf",
+    "rank": 3,
+    "passage_id": "58aacd7347bf72c35f99-0",
+    "text": "The headphones were not comfortable."
+  },
+  {
+    "query_id": 5,
+    "query": "Headphones are comfortable for long listening sessions",
+    "method": "tfidf",
+    "rank": 4,
+    "passage_id": "663ee1296355394b65b7-2",
+    "text": "Not comfortable for long sessions, Mud/weak bass response.."
+  },
+  {
+    "query_id": 5,
+    "query": "Headphones are comfortable for long listening sessions",
+    "method": "tfidf",
+    "rank": 5,
+    "passage_id": "357ab16657627f7e55cd-3",
+    "text": "very comfortable and long battery life."
+  },
+  {
+    "query_id": 6,
+    "query": "Left and right earbuds stop working together",
+    "method": "semantic",
+    "rank": 1,
+    "passage_id": "d3bef3dd726057552369-3",
+    "text": "The second pair, after another 2 months or so the right earbud just stops working, it won't connect to the left earbud or any device."
+  },
+  {
+    "query_id": 6,
+    "query": "Left and right earbuds stop working together",
+    "method": "semantic",
+    "rank": 2,
+    "passage_id": "b7b46c11ae705117f920-0",
+    "text": "I was using them while I was working out and the left earbud stopped working like no sound was coming out then the right one went out"
+  },
+  {
+    "query_id": 6,
+    "query": "Left and right earbuds stop working together",
+    "method": "semantic",
+    "rank": 3,
+    "passage_id": "e379bdb47ecfff414c2c-0",
+    "text": "The right earbud either doesn't turn on or turns off after a few seconds which disconnects both earbuds."
+  },
+  {
+    "query_id": 6,
+    "query": "Left and right earbuds stop working together",
+    "method": "semantic",
+    "rank": 4,
+    "passage_id": "90f6f6c0e742f65fbf3b-1",
+    "text": "Now the earbuds will not sync together, only allowing 1 (right or left) to play audio."
+  },
+  {
+    "query_id": 6,
+    "query": "Left and right earbuds stop working together",
+    "method": "semantic",
+    "rank": 5,
+    "passage_id": "0be00f3a38c7bc1cf621-0",
+    "text": "I used the product for a few weeks and I find that the right ear bud has stopped working while the left is still working."
+  },
+  {
+    "query_id": 6,
+    "query": "Left and right earbuds stop working together",
+    "method": "tfidf",
+    "rank": 1,
+    "passage_id": "839b52dcf447479a0e45-1",
+    "text": "Sometimes they will just simply stop working."
+  },
+  {
+    "query_id": 6,
+    "query": "Left and right earbuds stop working together",
+    "method": "tfidf",
+    "rank": 2,
+    "passage_id": "4a7d043f6b591cf19b0e-0",
+    "text": "They stop working of 5 months"
+  },
+  {
+    "query_id": 6,
+    "query": "Left and right earbuds stop working together",
+    "method": "tfidf",
+    "rank": 3,
+    "passage_id": "3d0a7acdc9f849717111-0",
+    "text": "They stop working after 2 months."
+  },
+  {
+    "query_id": 6,
+    "query": "Left and right earbuds stop working together",
+    "method": "tfidf",
+    "rank": 4,
+    "passage_id": "0bd698ac3db5e16039f7-1",
+    "text": "Then they stop working after a few months."
+  },
+  {
+    "query_id": 6,
+    "query": "Left and right earbuds stop working together",
+    "method": "tfidf",
+    "rank": 5,
+    "passage_id": "cbb114bf46d1fb013bc3-0",
+    "text": "I bought this in July and the left side audio headphone stop working in September."
+  },
+  {
+    "query_id": 7,
+    "query": "Charging case does not charge the earbuds",
+    "method": "semantic",
+    "rank": 1,
+    "passage_id": "8a98acfed617c9dd1169-1",
+    "text": "And the case and both ear buds are hit and miss on charging."
+  },
+  {
+    "query_id": 7,
+    "query": "Charging case does not charge the earbuds",
+    "method": "semantic",
+    "rank": 2,
+    "passage_id": "9bd13ab113dbe24dd9f6-0",
+    "text": "case dosn't charge wireless great buds!"
+  },
+  {
+    "query_id": 7,
+    "query": "Charging case does not charge the earbuds",
+    "method": "semantic",
+    "rank": 3,
+    "passage_id": "7a81ef333393e2ed11a5-4",
+    "text": "I'm not sure if this is an issue with the charging case or the earbuds themselves."
+  },
+  {
+    "query_id": 7,
+    "query": "Charging case does not charge the earbuds",
+    "method": "semantic",
+    "rank": 4,
+    "passage_id": "edab1fe119be2140e425-3",
+    "text": "These earbuds arrived quickly, but the left earbud won't charge at all and now won't even turn on."
+  },
+  {
+    "query_id": 7,
+    "query": "Charging case does not charge the earbuds",
+    "method": "semantic",
+    "rank": 5,
+    "passage_id": "fb5a448bc1b80de33d90-1",
+    "text": "The case will charge, and you will put the earbuds in when they need charged, and the case will not charge them:) it’s really great, expecting that a few hours after you put the earbuds into a fully charged case that they would have some life… nope battery still low, case still fully charged."
+  },
+  {
+    "query_id": 7,
+    "query": "Charging case does not charge the earbuds",
+    "method": "tfidf",
+    "rank": 1,
+    "passage_id": "5308ca26ea9dbeb51152-0",
+    "text": "Can't keep them charging in the case."
+  },
+  {
+    "query_id": 7,
+    "query": "Charging case does not charge the earbuds",
+    "method": "tfidf",
+    "rank": 2,
+    "passage_id": "bef78bca842b00c7ea5f-1",
+    "text": "Does not charge well due to poor case design."
+  },
+  {
+    "query_id": 7,
+    "query": "Charging case does not charge the earbuds",
+    "method": "tfidf",
+    "rank": 3,
+    "passage_id": "1ddc683db135b13373e4-4",
+    "text": "Have to removed them to charge the earbuds."
+  },
+  {
+    "query_id": 7,
+    "query": "Charging case does not charge the earbuds",
+    "method": "tfidf",
+    "rank": 4,
+    "passage_id": "72aee73a51a057e064b3-2",
+    "text": "The case struggles to hold a charge or even charge the earbuds at times."
+  },
+  {
+    "query_id": 7,
+    "query": "Charging case does not charge the earbuds",
+    "method": "tfidf",
+    "rank": 5,
+    "passage_id": "f7ee2038f3a8adc5a234-2",
+    "text": "Liked the charging case."
+  },
+  {
+    "query_id": 8,
+    "query": "Noise cancellation does not block background noise",
+    "method": "semantic",
+    "rank": 1,
+    "passage_id": "7948b0fd93d451fb264c-2",
+    "text": "The noise cancellation is a decent feature however if there is very loud background noise this feature only cancels some noise not all sound."
+  },
+  {
+    "query_id": 8,
+    "query": "Noise cancellation does not block background noise",
+    "method": "semantic",
+    "rank": 2,
+    "passage_id": "d3159ec756e851988800-2",
+    "text": "Also, the noise cancelling doesn't cancel."
+  },
+  {
+    "query_id": 8,
+    "query": "Noise cancellation does not block background noise",
+    "method": "semantic",
+    "rank": 3,
+    "passage_id": "5a28681d5888e926cc06-4",
+    "text": "Though the noise cancelling doesn't really happen unless you're playing music."
+  },
+  {
+    "query_id": 8,
+    "query": "Noise cancellation does not block background noise",
+    "method": "semantic",
+    "rank": 4,
+    "passage_id": "328d9886f018cf9509aa-0",
+    "text": "Noise-canceling only blocks wind noise, the sound is ok, but volume is not loud even at max."
+  },
+  {
+    "query_id": 8,
+    "query": "Noise cancellation does not block background noise",
+    "method": "semantic",
+    "rank": 5,
+    "passage_id": "9959f510ab96e716eec8-2",
+    "text": "I have tested these against my heater/air-conditioner fan, clothes dryer, air purifier and vacuum cleaner and there is NO noticeable difference when noise cancelling is engaged."
+  },
+  {
+    "query_id": 8,
+    "query": "Noise cancellation does not block background noise",
+    "method": "tfidf",
+    "rank": 1,
+    "passage_id": "d887cffc1fa35c3d0f42-3",
+    "text": "Noise cancellation does not work now though."
+  },
+  {
+    "query_id": 8,
+    "query": "Noise cancellation does not block background noise",
+    "method": "tfidf",
+    "rank": 2,
+    "passage_id": "290cee45368dc138f9bf-2",
+    "text": "And noise cancellation does not work great."
+  },
+  {
+    "query_id": 8,
+    "query": "Noise cancellation does not block background noise",
+    "method": "tfidf",
+    "rank": 3,
+    "passage_id": "9b80ea31f42042ca7fe9-1",
+    "text": "-Noise Cancellation is only bla...bla."
+  },
+  {
+    "query_id": 8,
+    "query": "Noise cancellation does not block background noise",
+    "method": "tfidf",
+    "rank": 4,
+    "passage_id": "3bc2bb432e942edaf511-2",
+    "text": "There is no ticking or other noise while cancellation."
+  },
+  {
+    "query_id": 8,
+    "query": "Noise cancellation does not block background noise",
+    "method": "tfidf",
+    "rank": 5,
+    "passage_id": "6dc2e7099024e8518058-3",
+    "text": "Noise cancellation is so so."
+  },
+  {
+    "query_id": 9,
+    "query": "Bluetooth pairing with a computer is difficult",
+    "method": "semantic",
+    "rank": 1,
+    "passage_id": "977792cccd4a81c98046-2",
+    "text": "But the Bluetooth of this thing is just so hard to deal with."
+  },
+  {
+    "query_id": 9,
+    "query": "Bluetooth pairing with a computer is difficult",
+    "method": "semantic",
+    "rank": 2,
+    "passage_id": "c525adbbe9424e2f0c39-1",
+    "text": "However, problems arise in two areas: 1) Connecting to Macbook via bluetooth results in garbled sound that is completely unintelligible."
+  },
+  {
+    "query_id": 9,
+    "query": "Bluetooth pairing with a computer is difficult",
+    "method": "semantic",
+    "rank": 3,
+    "passage_id": "0cb46613d3407ce45051-3",
+    "text": "Both pairs disconnect from my Macs at random times—even when fully charged—and I have to switch them off and on again and fiddle with Bluetooth to reconnect."
+  },
+  {
+    "query_id": 9,
+    "query": "Bluetooth pairing with a computer is difficult",
+    "method": "semantic",
+    "rank": 4,
+    "passage_id": "9732cc12dc307a551a0d-1",
+    "text": "Have tried pairing with several devices (taking care to turn off other blue tooth devices) with no luck."
+  },
+  {
+    "query_id": 9,
+    "query": "Bluetooth pairing with a computer is difficult",
+    "method": "semantic",
+    "rank": 5,
+    "passage_id": "45076cbf6d39961bd143-2",
+    "text": "It is a major pain to get it paired with Apple laptops and desktops--with lots of online discussions showing it is not just my computers with this problem."
+  },
+  {
+    "query_id": 9,
+    "query": "Bluetooth pairing with a computer is difficult",
+    "method": "tfidf",
+    "rank": 1,
+    "passage_id": "d4414e37561210e9e418-3",
+    "text": "Bluetooth pairing is STUPID."
+  },
+  {
+    "query_id": 9,
+    "query": "Bluetooth pairing with a computer is difficult",
+    "method": "tfidf",
+    "rank": 2,
+    "passage_id": "3c5624cf2d77bdc8be5a-1",
+    "text": "Great sound, easy Bluetooth pairing, comfortable enough."
+  },
+  {
+    "query_id": 9,
+    "query": "Bluetooth pairing with a computer is difficult",
+    "method": "tfidf",
+    "rank": 3,
+    "passage_id": "fc95e1f5db7271d70c8e-3",
+    "text": "The first oddity I came across is that when you power them up, they enter bluetooth pairing mode."
+  },
+  {
+    "query_id": 9,
+    "query": "Bluetooth pairing with a computer is difficult",
+    "method": "tfidf",
+    "rank": 4,
+    "passage_id": "13439ebe52d4ac14e847-1",
+    "text": "At first the bluetooth pairing was just spotty, but then the device stopped being able to be charged/powered on."
+  },
+  {
+    "query_id": 9,
+    "query": "Bluetooth pairing with a computer is difficult",
+    "method": "tfidf",
+    "rank": 5,
+    "passage_id": "d9d142ca87b614c2cff4-0",
+    "text": "Purchased September 2021; Bluetooth pairing failed December 2022."
+  }
+]

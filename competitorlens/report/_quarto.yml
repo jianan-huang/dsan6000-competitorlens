@@ -1,0 +1,27 @@
+project:
+  type: manuscript
+  output-dir: ../../output/competitorlens/final/report
+manuscript:
+  article: index.qmd
+  code-links:
+    - text: Project code
+      href: https://github.com/jianan-huang/dsan6000-competitorlens
+format:
+  html:
+    toc: true
+    number-sections: true
+    css: style.css
+    embed-resources: true
+  pdf:
+    pdf-engine: tectonic
+    keep-tex: false
+    documentclass: article
+    papersize: letter
+    fontsize: 10pt
+    geometry:
+      - margin=0.85in
+    colorlinks: true
+    toc: false
+    number-sections: true
+execute:
+  enabled: false

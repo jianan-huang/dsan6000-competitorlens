@@ -1,0 +1,1 @@
+{"python": "3.12.14", "model_revisions": {"intfloat/e5-small-v2": "ffb93f3bd4047442299a41ebb6fa998a38507c52", "yangheng/deberta-v3-base-absa-v1.1": "10c9dff335a44073e1352360c3a7bc54dc58eb01"}, "libraries": {"torch": "2.15.0+cpu", "transformers": "5.27.0", "numpy": "2.5.5", "sentencepiece": "0.2.3", "protobuf": "7.37.0"}}

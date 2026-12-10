@@ -1,0 +1,56 @@
+{
+  "method": "Existing instance start to stop request plus 120 seconds per node. Include a worst-case 2 vCPU-hour credit charge per instance-hour. Estimate, not an AWS invoice.",
+  "region": "us-east-1",
+  "currency": "USD",
+  "instances": [
+    {
+      "role": "master",
+      "instance_id": "i-005ddd46c53ea8795",
+      "start_utc": "2026-12-10T03:52:02+00:00",
+      "stop_request_plus_120s_utc": "2026-12-10T04:32:48.830028+00:00",
+      "estimated_billable_hours_upper": 0.6796750077777778
+    },
+    {
+      "role": "worker",
+      "instance_id": "i-00ef05c0c4cb76da7",
+      "start_utc": "2026-12-10T03:52:02+00:00",
+      "stop_request_plus_120s_utc": "2026-12-10T04:07:35.093404+00:00",
+      "estimated_billable_hours_upper": 0.25919261222222223
+    },
+    {
+      "role": "worker",
+      "instance_id": "i-070f7f381a6279160",
+      "start_utc": "2026-12-10T03:52:02+00:00",
+      "stop_request_plus_120s_utc": "2026-12-10T04:07:35.093404+00:00",
+      "estimated_billable_hours_upper": 0.25919261222222223
+    },
+    {
+      "role": "worker",
+      "instance_id": "i-010f2c1ef1f85f104",
+      "start_utc": "2026-12-10T03:52:02+00:00",
+      "stop_request_plus_120s_utc": "2026-12-10T04:07:35.093404+00:00",
+      "estimated_billable_hours_upper": 0.25919261222222223
+    }
+  ],
+  "instance_hours_upper": 1.4572528444444446,
+  "rates": {
+    "t3_large_linux_per_instance_hour": 0.0835,
+    "public_ipv4_per_address_hour": 0.005,
+    "cpu_credit_per_vcpu_hour": 0.05,
+    "cpu_allowance_per_instance_hour": 0.1,
+    "gp3_per_gib_month_assumption": 0.08
+  },
+  "base_ec2_usd": 0.12168061251111113,
+  "ipv4_usd": 0.007286264222222223,
+  "cpu_credit_max_allowance_usd": 0.14572528444444446,
+  "runtime_conservative_usd": 0.2746921611777778,
+  "existing_gp3_gib": 160,
+  "existing_gp3_per_day_30_day_month_usd": 0.4266666666666667,
+  "excluded": "Retained EBS/S3 storage, request charges, data transfer where applicable, and other lab/course spending. Same-region S3-to-EC2 transfer is free; no new GPU, NAT gateway or paid model endpoint was created.",
+  "sources": [
+    "https://aws.amazon.com/ec2/pricing/on-demand/",
+    "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/burstable-performance-instances-unlimited-mode-concepts.html",
+    "https://aws.amazon.com/vpc/pricing/",
+    "https://aws.amazon.com/ebs/pricing/"
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "url": "spark://172.31.37.222:7077",
+  "workers": [
+    {
+      "id": "worker-20261210035702-172.31.47.239-46823",
+      "host": "172.31.47.239",
+      "port": 46823,
+      "webuiaddress": "http://172.31.47.239:8081",
+      "cores": 2,
+      "coresused": 0,
+      "coresfree": 2,
+      "memory": 5120,
+      "memoryused": 0,
+      "memoryfree": 5120,
+      "resources": {},
+      "resourcesused": {},
+      "resourcesfree": {},
+      "state": "ALIVE",
+      "lastheartbeat": 1796875519356
+    },
+    {
+      "id": "worker-20261210035701-172.31.32.224-46461",
+      "host": "172.31.32.224",
+      "port": 46461,
+      "webuiaddress": "http://172.31.32.224:8081",
+      "cores": 2,
+      "coresused": 0,
+      "coresfree": 2,
+      "memory": 5120,
+      "memoryused": 0,
+      "memoryfree": 5120,
+      "resources": {},
+      "resourcesused": {},
+      "resourcesfree": {},
+      "state": "ALIVE",
+      "lastheartbeat": 1796875527336
+    },
+    {
+      "id": "worker-20261210035702-172.31.32.84-40525",
+      "host": "172.31.32.84",
+      "port": 40525,
+      "webuiaddress": "http://172.31.32.84:8081",
+      "cores": 2,
+      "coresused": 0,
+      "coresfree": 2,
+      "memory": 5120,
+      "memoryused": 0,
+      "memoryfree": 5120,
+      "resources": {},
+      "resourcesused": {},
+      "resourcesfree": {},
+      "state": "ALIVE",
+      "lastheartbeat": 1796875534219
+    }
+  ],
+  "aliveworkers": 3,
+  "cores": 6,
+  "coresused": 0,
+  "memory": 15360,
+  "memoryused": 0,
+  "resources": [
+    {},
+    {},
+    {}
+  ],
+  "resourcesused": [
+    {},
+    {},
+    {}
+  ],
+  "activeapps": [],
+  "completedapps": [
+    {
+      "id": "app-20261210035714-0000",
+      "starttime": 1796875034365,
+      "name": "CompetitorLens-brand-comparison",
+      "cores": 6,
+      "user": "ubuntu",
+      "memoryperexecutor": 4096,
+      "memoryperslave": 4096,
+      "resourcesperexecutor": [],
+      "resourcesperslave": [],
+      "submitdate": "Thu Dec 10 03:57:14 UTC 2026",
+      "state": "FINISHED",
+      "duration": 418735
+    }
+  ],
+  "activedrivers": [],
+  "completeddrivers": [],
+  "status": "ALIVE"
+}

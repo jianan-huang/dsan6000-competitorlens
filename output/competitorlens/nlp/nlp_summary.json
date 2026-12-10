@@ -1,0 +1,23 @@
+{
+  "status": "complete",
+  "execution_host": "ip-172-31-37-222",
+  "execution_mode": "ec2_cpu",
+  "completed_utc": "2026-12-10T04:30:26.230971+00:00",
+  "reviews": 4760,
+  "passages": 14432,
+  "aspect_pairs": 9211,
+  "embedding_model": "intfloat/e5-small-v2",
+  "sentiment_model": "yangheng/deberta-v3-base-absa-v1.1",
+  "torch_version": "2.15.0+cpu",
+  "threads": 2,
+  "max_tokens": 192,
+  "max_passages_per_review": 10,
+  "max_passages_per_aspect": 2,
+  "confidence_threshold": 0.6,
+  "embedding_seconds": 337.923,
+  "absa_seconds": 1144.286,
+  "total_seconds": 1487.186,
+  "paid_api_calls": 0,
+  "sample_sha256": "7dc83c64d48e8f51f3113e71c993d724b90c94772bea0613cc371e45a65c55d3",
+  "scope": "Lexicon-based aspect candidates; pretrained aspect sentiment on bounded passages; weighted sample only."
+}

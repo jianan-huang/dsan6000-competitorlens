@@ -122,7 +122,7 @@ def main():
         if len(brands)<2:continue
         title,desc,validation=descriptions[aspect]
         opp.append({'title':title,'description':desc,'validation':validation,'aspect':aspect,'segment':'Wireless in-ear','brands':brands,
-                    'scope':f'Negative model-labeled evidence in {len(brands)} selected brands; inspect source passages'})
+                    'scope':f'Negative model-labeled evidence in {len(brands)} studied brands; inspect source passages'})
         if len(opp)==3:break
     sample_groups=sample.groupby(['brand','segment']).size().reset_index(name='reviews').to_dict('records')
     data={'meta':{'source_reviews':run['source_review_rows'],'raw_headphone_reviews':run['headphone_raw_joined_rows'],

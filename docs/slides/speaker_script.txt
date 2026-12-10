@@ -1,0 +1,34 @@
+1. CompetitorLens
+Hello, I’m Jianan Huang. CompetitorLens is my Industry Track project. It helps a product manager compare headphone brands and inspect customer evidence before choosing a problem to investigate.
+
+中文提示：开场说明：这是 Industry Track 的 AI 产品原型，用户是做竞品研究的产品经理。
+
+2. Which experience deserves investigation?
+An overall rating hides different experiences. A review can praise sound but complain about charging. My question is: which experiences deserve closer investigation, and what evidence supports that choice? The product workflow connects a brand comparison to original passages and a proposed validation task.
+
+中文提示：解释为什么平均星级不够：一条评论对不同体验方面可能态度不同。目标是帮助选择值得调查的问题。
+
+3. Distributed preparation, focused text analysis
+I started with about forty-four million Electronics reviews. A four-node EC2 Spark cluster produced about three million cleaned headphone reviews. The detailed brand study contains about three hundred fifty-three thousand reviews. A stratified sample of 4,760 supports text analysis. Spark ran in about seven minutes, and the models use EC2 CPUs with no paid model API.
+
+中文提示：讲清三个规模：完整输入约 4,389 万、清洗耳机约 301 万、品牌范围约 35.3 万。模型只分析分层样本。四台 EC2 实际参与 Spark。
+
+4. A comparison opens directly to evidence
+Here I choose comparable products and brands, open an experience dimension, and inspect the original review evidence. I can also search for a specific problem and export a brief. The analysis is precomputed, so the demonstration does not require a running cloud cluster.
+
+中文提示：演示约 40 秒：无线入耳式；选择 TOZO、Soundcore、Samsung；点击 Connection 或 Battery；查看原文；点一个预置检索；导出 brief。需要时使用截图备用。
+
+5. Treat model signals as hypotheses
+The aspect matrix surfaces candidate patterns for source inspection. These experimental estimates need human verification. Product mix also matters: a popular item can dominate a brand’s overall rating. I show that sensitivity and let users inspect the evidence instead of collapsing everything into a single ranking.
+
+中文提示：解释图表分母：提到该方面的抽样评论中，包含负面反馈的加权占比。不能说成故障率。产品构成敏感性说明品牌总分并不稳定。
+
+6. Evaluate the models and expose their limits
+In the assistant-reviewed pilot, E5 retrieval scored sixty-eight percent precision, versus forty percent for TF-IDF. Sentiment agreement was only fifty-eight percent, so automated brand scoring needs human verification. The interface exposes this limitation. These exploratory reference judgments still require independent human review.
+
+中文提示：评估必须如实说明标签来自助手辅助审阅，不是假装人工标注。展示真实结果，即使语义检索没有在所有问题上更好。
+
+7. Use the evidence to plan the next experiment
+The result is a working research tool and evidence-linked product hypotheses. A product team can turn a recurring issue into a concrete usability or engineering test. The data are historical and observational, so the tool supports investigation rather than proving current product quality or defect rates. Thank you.
+
+中文提示：收尾强调可落地：让 PM 带着证据决定下一步验证任务。保留历史数据、抽样、模型误判和产品差异的局限。

@@ -1,0 +1,52 @@
+{"phase": "prepared", "reviews": 4760, "passages": 14432, "aspect_pairs": 9211}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4308.38it/s]
+{"phase": "embeddings_complete", "seconds": 337.92}
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 5042.22it/s]
+{"phase": "absa", "completed_pairs": 8, "total_pairs": 9211, "seconds": 0.9}
+{"phase": "absa", "completed_pairs": 408, "total_pairs": 9211, "seconds": 51.2}
+{"phase": "absa", "completed_pairs": 808, "total_pairs": 9211, "seconds": 100.0}
+{"phase": "absa", "completed_pairs": 1208, "total_pairs": 9211, "seconds": 151.7}
+{"phase": "absa", "completed_pairs": 1608, "total_pairs": 9211, "seconds": 203.3}
+{"phase": "absa", "completed_pairs": 2008, "total_pairs": 9211, "seconds": 255.8}
+{"phase": "absa", "completed_pairs": 2408, "total_pairs": 9211, "seconds": 302.5}
+{"phase": "absa", "completed_pairs": 2808, "total_pairs": 9211, "seconds": 353.4}
+{"phase": "absa", "completed_pairs": 3208, "total_pairs": 9211, "seconds": 407.4}
+{"phase": "absa", "completed_pairs": 3608, "total_pairs": 9211, "seconds": 457.3}
+{"phase": "absa", "completed_pairs": 4008, "total_pairs": 9211, "seconds": 505.9}
+{"phase": "absa", "completed_pairs": 4408, "total_pairs": 9211, "seconds": 555.7}
+{"phase": "absa", "completed_pairs": 4808, "total_pairs": 9211, "seconds": 612.7}
+{"phase": "absa", "completed_pairs": 5208, "total_pairs": 9211, "seconds": 662.7}
+{"phase": "absa", "completed_pairs": 5608, "total_pairs": 9211, "seconds": 712.0}
+{"phase": "absa", "completed_pairs": 6008, "total_pairs": 9211, "seconds": 761.0}
+{"phase": "absa", "completed_pairs": 6408, "total_pairs": 9211, "seconds": 811.8}
+{"phase": "absa", "completed_pairs": 6808, "total_pairs": 9211, "seconds": 857.5}
+{"phase": "absa", "completed_pairs": 7208, "total_pairs": 9211, "seconds": 906.7}
+{"phase": "absa", "completed_pairs": 7608, "total_pairs": 9211, "seconds": 953.0}
+{"phase": "absa", "completed_pairs": 8008, "total_pairs": 9211, "seconds": 999.0}
+{"phase": "absa", "completed_pairs": 8408, "total_pairs": 9211, "seconds": 1044.8}
+{"phase": "absa", "completed_pairs": 8808, "total_pairs": 9211, "seconds": 1097.7}
+{"phase": "absa", "completed_pairs": 9208, "total_pairs": 9211, "seconds": 1143.9}
+{
+  "status": "complete",
+  "execution_host": "ip-172-31-37-222",
+  "execution_mode": "ec2_cpu",
+  "completed_utc": "2026-12-10T04:30:26.230971+00:00",
+  "reviews": 4760,
+  "passages": 14432,
+  "aspect_pairs": 9211,
+  "embedding_model": "intfloat/e5-small-v2",
+  "sentiment_model": "yangheng/deberta-v3-base-absa-v1.1",
+  "torch_version": "2.15.0+cpu",
+  "threads": 2,
+  "max_tokens": 192,
+  "max_passages_per_review": 10,
+  "max_passages_per_aspect": 2,
+  "confidence_threshold": 0.6,
+  "embedding_seconds": 337.923,
+  "absa_seconds": 1144.286,
+  "total_seconds": 1487.186,
+  "paid_api_calls": 0,
+  "sample_sha256": "7dc83c64d48e8f51f3113e71c993d724b90c94772bea0613cc371e45a65c55d3",
+  "scope": "Lexicon-based aspect candidates; pretrained aspect sentiment on bounded passages; weighted sample only."
+}

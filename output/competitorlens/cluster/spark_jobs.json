@@ -1,0 +1,1398 @@
+[
+  {
+    "jobId": 50,
+    "name": "collect at /home/ubuntu/dsan6000-final/competitorlens/spark_pipeline.py:21",
+    "submissionTime": "2026-12-10T04:04:12.633GMT",
+    "completionTime": "2026-12-10T04:04:12.729GMT",
+    "stageIds": [
+      124,
+      125,
+      126,
+      127
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-12"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 186,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 1,
+    "numSkippedTasks": 185,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 1,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 3,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 49,
+    "name": "collect at /home/ubuntu/dsan6000-final/competitorlens/spark_pipeline.py:21",
+    "submissionTime": "2026-12-10T04:04:12.402GMT",
+    "completionTime": "2026-12-10T04:04:12.595GMT",
+    "stageIds": [
+      121,
+      122,
+      123
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-12"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 185,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 1,
+    "numSkippedTasks": 184,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 1,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 2,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 48,
+    "name": "collect at /home/ubuntu/dsan6000-final/competitorlens/spark_pipeline.py:21",
+    "submissionTime": "2026-12-10T04:04:12.240GMT",
+    "completionTime": "2026-12-10T04:04:12.396GMT",
+    "stageIds": [
+      118,
+      119,
+      120
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-12"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 185,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 1,
+    "numSkippedTasks": 184,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 1,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 2,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 47,
+    "name": "collect at /home/ubuntu/dsan6000-final/competitorlens/spark_pipeline.py:21",
+    "submissionTime": "2026-12-10T04:04:08.083GMT",
+    "completionTime": "2026-12-10T04:04:12.161GMT",
+    "stageIds": [
+      116,
+      117
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-12"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 184,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 96,
+    "numSkippedTasks": 88,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 96,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 1,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 46,
+    "name": "collect at /home/ubuntu/dsan6000-final/competitorlens/spark_pipeline.py:78",
+    "submissionTime": "2026-12-10T04:04:06.986GMT",
+    "completionTime": "2026-12-10T04:04:07.742GMT",
+    "stageIds": [
+      112,
+      113,
+      114,
+      115
+    ],
+    "jobTags": [],
+    "status": "SUCCEEDED",
+    "numTasks": 193,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 2,
+    "numSkippedTasks": 191,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 2,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 3,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 45,
+    "name": "$anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768",
+    "submissionTime": "2026-12-10T04:04:06.089GMT",
+    "completionTime": "2026-12-10T04:04:06.749GMT",
+    "stageIds": [
+      109,
+      110,
+      111
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-11"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 191,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 7,
+    "numSkippedTasks": 184,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 7,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 2,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 44,
+    "name": "$anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768",
+    "submissionTime": "2026-12-10T04:04:05.320GMT",
+    "completionTime": "2026-12-10T04:04:06.047GMT",
+    "stageIds": [
+      106,
+      107,
+      108
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-11"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 191,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 7,
+    "numSkippedTasks": 184,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 7,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 2,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 43,
+    "name": "$anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768",
+    "submissionTime": "2026-12-10T04:04:04.993GMT",
+    "completionTime": "2026-12-10T04:04:05.139GMT",
+    "stageIds": [
+      103,
+      104,
+      105
+    ],
+    "jobTags": [
+      "broadcast exchange (runId dd3f7774-f563-4fa8-bd3b-659cdc1fdf0e)",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-11"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 185,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 1,
+    "numSkippedTasks": 184,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 1,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 2,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 42,
+    "name": "$anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768",
+    "submissionTime": "2026-12-10T04:03:54.881GMT",
+    "completionTime": "2026-12-10T04:04:04.881GMT",
+    "stageIds": [
+      100,
+      102
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-11"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 184,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 96,
+    "numSkippedTasks": 0,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 96,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 0,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 41,
+    "name": "$anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768",
+    "submissionTime": "2026-12-10T04:03:54.843GMT",
+    "completionTime": "2026-12-10T04:04:01.267GMT",
+    "stageIds": [
+      100,
+      101
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-11"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 184,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 96,
+    "numSkippedTasks": 88,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 96,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 1,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 40,
+    "name": "collect at /home/ubuntu/dsan6000-final/competitorlens/spark_pipeline.py:21",
+    "submissionTime": "2026-12-10T04:03:53.500GMT",
+    "completionTime": "2026-12-10T04:03:53.702GMT",
+    "stageIds": [
+      97,
+      98,
+      99
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-10"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 189,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 5,
+    "numSkippedTasks": 184,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 5,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 2,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 39,
+    "name": "collect at /home/ubuntu/dsan6000-final/competitorlens/spark_pipeline.py:21",
+    "submissionTime": "2026-12-10T04:03:48.464GMT",
+    "completionTime": "2026-12-10T04:03:53.442GMT",
+    "stageIds": [
+      96,
+      95
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-10"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 184,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 96,
+    "numSkippedTasks": 88,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 96,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 1,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 38,
+    "name": "collect at /home/ubuntu/dsan6000-final/competitorlens/spark_pipeline.py:21",
+    "submissionTime": "2026-12-10T04:03:48.101GMT",
+    "completionTime": "2026-12-10T04:03:48.242GMT",
+    "stageIds": [
+      91,
+      92,
+      93,
+      94
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-9"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 186,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 1,
+    "numSkippedTasks": 185,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 1,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 3,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 37,
+    "name": "collect at /home/ubuntu/dsan6000-final/competitorlens/spark_pipeline.py:21",
+    "submissionTime": "2026-12-10T04:03:47.928GMT",
+    "completionTime": "2026-12-10T04:03:48.066GMT",
+    "stageIds": [
+      88,
+      89,
+      90
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-9"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 185,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 1,
+    "numSkippedTasks": 184,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 1,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 2,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 36,
+    "name": "collect at /home/ubuntu/dsan6000-final/competitorlens/spark_pipeline.py:21",
+    "submissionTime": "2026-12-10T04:03:47.812GMT",
+    "completionTime": "2026-12-10T04:03:47.924GMT",
+    "stageIds": [
+      85,
+      86,
+      87
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-9"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 185,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 1,
+    "numSkippedTasks": 184,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 1,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 2,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 35,
+    "name": "collect at /home/ubuntu/dsan6000-final/competitorlens/spark_pipeline.py:21",
+    "submissionTime": "2026-12-10T04:03:43.863GMT",
+    "completionTime": "2026-12-10T04:03:47.737GMT",
+    "stageIds": [
+      83,
+      84
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-9"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 184,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 96,
+    "numSkippedTasks": 88,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 96,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 1,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 34,
+    "name": "collect at /home/ubuntu/dsan6000-final/competitorlens/spark_pipeline.py:21",
+    "submissionTime": "2026-12-10T04:03:43.460GMT",
+    "completionTime": "2026-12-10T04:03:43.618GMT",
+    "stageIds": [
+      80,
+      81,
+      82,
+      78,
+      79
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-8"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 189,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 1,
+    "numSkippedTasks": 188,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 1,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 4,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 33,
+    "name": "collect at /home/ubuntu/dsan6000-final/competitorlens/spark_pipeline.py:21",
+    "submissionTime": "2026-12-10T04:03:43.240GMT",
+    "completionTime": "2026-12-10T04:03:43.409GMT",
+    "stageIds": [
+      74,
+      75,
+      76,
+      77
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-8"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 188,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 1,
+    "numSkippedTasks": 187,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 1,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 3,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 32,
+    "name": "collect at /home/ubuntu/dsan6000-final/competitorlens/spark_pipeline.py:21",
+    "submissionTime": "2026-12-10T04:03:43.014GMT",
+    "completionTime": "2026-12-10T04:03:43.228GMT",
+    "stageIds": [
+      70,
+      71,
+      72,
+      73
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-8"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 188,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 1,
+    "numSkippedTasks": 187,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 1,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 3,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 31,
+    "name": "collect at /home/ubuntu/dsan6000-final/competitorlens/spark_pipeline.py:21",
+    "submissionTime": "2026-12-10T04:03:42.563GMT",
+    "completionTime": "2026-12-10T04:03:42.827GMT",
+    "stageIds": [
+      67,
+      68,
+      69
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-8"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 187,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 3,
+    "numSkippedTasks": 184,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 3,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 2,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 30,
+    "name": "collect at /home/ubuntu/dsan6000-final/competitorlens/spark_pipeline.py:21",
+    "submissionTime": "2026-12-10T04:03:37.826GMT",
+    "completionTime": "2026-12-10T04:03:42.454GMT",
+    "stageIds": [
+      65,
+      66
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-8"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 184,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 96,
+    "numSkippedTasks": 88,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 96,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 1,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 29,
+    "name": "collect at /home/ubuntu/dsan6000-final/competitorlens/spark_pipeline.py:21",
+    "submissionTime": "2026-12-10T04:03:37.432GMT",
+    "completionTime": "2026-12-10T04:03:37.593GMT",
+    "stageIds": [
+      64,
+      60,
+      61,
+      62,
+      63
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-7"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 188,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 1,
+    "numSkippedTasks": 187,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 1,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 4,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 28,
+    "name": "collect at /home/ubuntu/dsan6000-final/competitorlens/spark_pipeline.py:21",
+    "submissionTime": "2026-12-10T04:03:37.235GMT",
+    "completionTime": "2026-12-10T04:03:37.375GMT",
+    "stageIds": [
+      56,
+      57,
+      58,
+      59
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-7"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 187,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 1,
+    "numSkippedTasks": 186,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 1,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 3,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 27,
+    "name": "collect at /home/ubuntu/dsan6000-final/competitorlens/spark_pipeline.py:21",
+    "submissionTime": "2026-12-10T04:03:37.036GMT",
+    "completionTime": "2026-12-10T04:03:37.228GMT",
+    "stageIds": [
+      52,
+      53,
+      54,
+      55
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-7"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 187,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 1,
+    "numSkippedTasks": 186,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 1,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 3,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 26,
+    "name": "collect at /home/ubuntu/dsan6000-final/competitorlens/spark_pipeline.py:21",
+    "submissionTime": "2026-12-10T04:03:36.687GMT",
+    "completionTime": "2026-12-10T04:03:36.941GMT",
+    "stageIds": [
+      49,
+      50,
+      51
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-7"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 186,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 2,
+    "numSkippedTasks": 184,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 2,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 2,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 25,
+    "name": "collect at /home/ubuntu/dsan6000-final/competitorlens/spark_pipeline.py:21",
+    "submissionTime": "2026-12-10T04:03:31.661GMT",
+    "completionTime": "2026-12-10T04:03:36.558GMT",
+    "stageIds": [
+      48,
+      47
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-7"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 184,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 96,
+    "numSkippedTasks": 88,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 96,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 1,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 24,
+    "name": "collect at /home/ubuntu/dsan6000-final/competitorlens/spark_pipeline.py:21",
+    "submissionTime": "2026-12-10T04:03:30.603GMT",
+    "completionTime": "2026-12-10T04:03:30.765GMT",
+    "stageIds": [
+      43,
+      44,
+      45,
+      46
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-6"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 191,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 1,
+    "numSkippedTasks": 190,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 1,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 3,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 23,
+    "name": "collect at /home/ubuntu/dsan6000-final/competitorlens/spark_pipeline.py:21",
+    "submissionTime": "2026-12-10T04:03:29.934GMT",
+    "completionTime": "2026-12-10T04:03:30.535GMT",
+    "stageIds": [
+      40,
+      41,
+      42
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-6"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 190,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 6,
+    "numSkippedTasks": 184,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 6,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 2,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 22,
+    "name": "collect at /home/ubuntu/dsan6000-final/competitorlens/spark_pipeline.py:21",
+    "submissionTime": "2026-12-10T04:03:25.414GMT",
+    "completionTime": "2026-12-10T04:03:29.832GMT",
+    "stageIds": [
+      38,
+      39
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-6"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 184,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 96,
+    "numSkippedTasks": 88,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 96,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 1,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 21,
+    "name": "$anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768",
+    "submissionTime": "2026-12-10T04:03:25.125GMT",
+    "completionTime": "2026-12-10T04:03:25.184GMT",
+    "stageIds": [
+      35,
+      36,
+      37
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-5"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 185,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 1,
+    "numSkippedTasks": 184,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 1,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 2,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 20,
+    "name": "$anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768",
+    "submissionTime": "2026-12-10T04:03:22.826GMT",
+    "completionTime": "2026-12-10T04:03:25.071GMT",
+    "stageIds": [
+      33,
+      34
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-5"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 184,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 96,
+    "numSkippedTasks": 88,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 96,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 1,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 19,
+    "name": "$anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768",
+    "submissionTime": "2026-12-10T04:03:22.308GMT",
+    "completionTime": "2026-12-10T04:03:22.452GMT",
+    "stageIds": [
+      32,
+      30,
+      31
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-4"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 185,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 1,
+    "numSkippedTasks": 184,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 1,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 2,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 18,
+    "name": "$anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768",
+    "submissionTime": "2026-12-10T04:03:19.719GMT",
+    "completionTime": "2026-12-10T04:03:22.180GMT",
+    "stageIds": [
+      28,
+      29
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-4"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 184,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 96,
+    "numSkippedTasks": 88,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 96,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 1,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 17,
+    "name": "count at DirectMethodHandleAccessor.java:103",
+    "submissionTime": "2026-12-10T04:02:02.091GMT",
+    "completionTime": "2026-12-10T04:03:19.625GMT",
+    "stageIds": [
+      26,
+      27
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-4"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 184,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 96,
+    "numSkippedTasks": 88,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 96,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 1,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 16,
+    "name": "$anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768",
+    "submissionTime": "2026-12-10T03:58:38.719GMT",
+    "completionTime": "2026-12-10T04:02:01.927GMT",
+    "stageIds": [
+      25
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-4"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 88,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 88,
+    "numSkippedTasks": 0,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 88,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 0,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 15,
+    "name": "$anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768",
+    "submissionTime": "2026-12-10T03:58:37.208GMT",
+    "completionTime": "2026-12-10T03:58:37.998GMT",
+    "stageIds": [
+      24
+    ],
+    "jobTags": [
+      "broadcast exchange (runId 9c8ac359-fef0-4e8a-9722-e665f54b1402)",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-4"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 2,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 2,
+    "numSkippedTasks": 0,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 2,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 0,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 14,
+    "name": "$anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768",
+    "submissionTime": "2026-12-10T03:58:34.999GMT",
+    "completionTime": "2026-12-10T03:58:35.360GMT",
+    "stageIds": [
+      22,
+      23
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-3"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 89,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 1,
+    "numSkippedTasks": 88,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 1,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 1,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 13,
+    "name": "$anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768",
+    "submissionTime": "2026-12-10T03:58:18.215GMT",
+    "completionTime": "2026-12-10T03:58:34.900GMT",
+    "stageIds": [
+      21
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-3"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 88,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 88,
+    "numSkippedTasks": 0,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 88,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 0,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 12,
+    "name": "$anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768",
+    "submissionTime": "2026-12-10T03:58:17.029GMT",
+    "completionTime": "2026-12-10T03:58:17.325GMT",
+    "stageIds": [
+      20
+    ],
+    "jobTags": [
+      "broadcast exchange (runId d55dc782-0954-4095-a2ef-116a500a06fc)",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-3"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 2,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 2,
+    "numSkippedTasks": 0,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 2,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 0,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 11,
+    "name": "$anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768",
+    "submissionTime": "2026-12-10T03:58:16.337GMT",
+    "completionTime": "2026-12-10T03:58:16.424GMT",
+    "stageIds": [
+      17,
+      18,
+      19
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-2"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 4,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 1,
+    "numSkippedTasks": 3,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 1,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 2,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 10,
+    "name": "$anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768",
+    "submissionTime": "2026-12-10T03:58:15.928GMT",
+    "completionTime": "2026-12-10T03:58:16.268GMT",
+    "stageIds": [
+      16,
+      15
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-2"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 3,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 1,
+    "numSkippedTasks": 2,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 1,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 1,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 9,
+    "name": "$anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768",
+    "submissionTime": "2026-12-10T03:58:15.032GMT",
+    "completionTime": "2026-12-10T03:58:15.748GMT",
+    "stageIds": [
+      14
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-2"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 2,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 2,
+    "numSkippedTasks": 0,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 2,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 0,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 8,
+    "name": "$anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768",
+    "submissionTime": "2026-12-10T03:58:14.490GMT",
+    "completionTime": "2026-12-10T03:58:14.694GMT",
+    "stageIds": [
+      12,
+      13
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-1"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 3,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 1,
+    "numSkippedTasks": 2,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 1,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 1,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 7,
+    "name": "$anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768",
+    "submissionTime": "2026-12-10T03:58:14.161GMT",
+    "completionTime": "2026-12-10T03:58:14.434GMT",
+    "stageIds": [
+      11
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-1"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 2,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 2,
+    "numSkippedTasks": 0,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 2,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 0,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 6,
+    "name": "parquet at DirectMethodHandleAccessor.java:103",
+    "submissionTime": "2026-12-10T03:58:13.770GMT",
+    "completionTime": "2026-12-10T03:58:13.998GMT",
+    "stageIds": [
+      10
+    ],
+    "jobTags": [],
+    "status": "SUCCEEDED",
+    "numTasks": 1,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 1,
+    "numSkippedTasks": 0,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 1,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 0,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 5,
+    "name": "collect at /home/ubuntu/dsan6000-final/competitorlens/spark_pipeline.py:21",
+    "submissionTime": "2026-12-10T03:58:13.203GMT",
+    "completionTime": "2026-12-10T03:58:13.372GMT",
+    "stageIds": [
+      7,
+      8,
+      9
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-0"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 90,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 1,
+    "numSkippedTasks": 89,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 1,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 2,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 4,
+    "name": "collect at /home/ubuntu/dsan6000-final/competitorlens/spark_pipeline.py:21",
+    "submissionTime": "2026-12-10T03:58:12.942GMT",
+    "completionTime": "2026-12-10T03:58:13.104GMT",
+    "stageIds": [
+      5,
+      6
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-0"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 89,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 1,
+    "numSkippedTasks": 88,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 1,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 1,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 3,
+    "name": "collect at /home/ubuntu/dsan6000-final/competitorlens/spark_pipeline.py:21",
+    "submissionTime": "2026-12-10T03:58:12.451GMT",
+    "completionTime": "2026-12-10T03:58:12.929GMT",
+    "stageIds": [
+      3,
+      4
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-0"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 89,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 1,
+    "numSkippedTasks": 88,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 1,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 1,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 2,
+    "name": "collect at /home/ubuntu/dsan6000-final/competitorlens/spark_pipeline.py:21",
+    "submissionTime": "2026-12-10T03:57:52.408GMT",
+    "completionTime": "2026-12-10T03:58:11.934GMT",
+    "stageIds": [
+      2
+    ],
+    "jobTags": [
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338",
+      "spark-session-05b437cd-bb18-4314-aef1-e80b41941338-execution-root-id-0"
+    ],
+    "status": "SUCCEEDED",
+    "numTasks": 88,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 88,
+    "numSkippedTasks": 0,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 88,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 0,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 1,
+    "name": "parquet at DirectMethodHandleAccessor.java:103",
+    "submissionTime": "2026-12-10T03:57:44.171GMT",
+    "completionTime": "2026-12-10T03:57:46.524GMT",
+    "stageIds": [
+      1
+    ],
+    "jobTags": [],
+    "status": "SUCCEEDED",
+    "numTasks": 1,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 1,
+    "numSkippedTasks": 0,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 1,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 0,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  },
+  {
+    "jobId": 0,
+    "name": "parquet at DirectMethodHandleAccessor.java:103",
+    "description": "Listing leaf files and directories for 176 paths:<br/>s3a://dsan6000-jh2629/final-project/amazon-electronics/input/v1/reviews/part-00000.parquet, ...",
+    "submissionTime": "2026-12-10T03:57:29.281GMT",
+    "completionTime": "2026-12-10T03:57:43.582GMT",
+    "stageIds": [
+      0
+    ],
+    "jobTags": [],
+    "status": "SUCCEEDED",
+    "numTasks": 176,
+    "numActiveTasks": 0,
+    "numCompletedTasks": 176,
+    "numSkippedTasks": 0,
+    "numFailedTasks": 0,
+    "numKilledTasks": 0,
+    "numCompletedIndices": 176,
+    "numActiveStages": 0,
+    "numCompletedStages": 1,
+    "numSkippedStages": 0,
+    "numFailedStages": 0,
+    "killedTasksSummary": {}
+  }
+]

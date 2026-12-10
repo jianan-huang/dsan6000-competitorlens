@@ -1,0 +1,452 @@
+[
+  {
+    "query": "Earbuds disconnect or lose audio during use",
+    "hits": [
+      {
+        "passage_id": "f6e41d0a636aa83c322c-5",
+        "score": 0.9139551520347595
+      },
+      {
+        "passage_id": "18628a244fdc6b02af6b-5",
+        "score": 0.9030486345291138
+      },
+      {
+        "passage_id": "b40dba225dbb8651749b-0",
+        "score": 0.9000915288925171
+      },
+      {
+        "passage_id": "e379bdb47ecfff414c2c-0",
+        "score": 0.8986502885818481
+      },
+      {
+        "passage_id": "6bc49d62a8e7341706a1-2",
+        "score": 0.8890935778617859
+      },
+      {
+        "passage_id": "90f6f6c0e742f65fbf3b-1",
+        "score": 0.888973593711853
+      },
+      {
+        "passage_id": "69fd7b3f877e80172e8b-4",
+        "score": 0.8886792063713074
+      },
+      {
+        "passage_id": "d3bef3dd726057552369-3",
+        "score": 0.88844233751297
+      },
+      {
+        "passage_id": "a9de0a425829b8d70e88-1",
+        "score": 0.8873581290245056
+      },
+      {
+        "passage_id": "661711a6daea917f83c6-3",
+        "score": 0.8871415853500366
+      }
+    ]
+  },
+  {
+    "query": "Battery stops charging or loses capacity",
+    "hits": [
+      {
+        "passage_id": "f215481d36e5b40bc2ae-2",
+        "score": 0.8792861700057983
+      },
+      {
+        "passage_id": "bf8fea29d99c286add80-2",
+        "score": 0.8770960569381714
+      },
+      {
+        "passage_id": "f5a2e4716fd6e4928d31-1",
+        "score": 0.8769536018371582
+      },
+      {
+        "passage_id": "728629be8f35fd164f86-3",
+        "score": 0.8756107091903687
+      },
+      {
+        "passage_id": "c60bb331b9955e362dd7-6",
+        "score": 0.8748384118080139
+      },
+      {
+        "passage_id": "29c0ff23a1d5dad2acb5-0",
+        "score": 0.8728692531585693
+      },
+      {
+        "passage_id": "6f650e01a74ff65dfc3d-1",
+        "score": 0.8684256672859192
+      },
+      {
+        "passage_id": "adad84a9fa7df4596344-3",
+        "score": 0.8679484128952026
+      },
+      {
+        "passage_id": "be8e19f1b21bce4ba51d-1",
+        "score": 0.8662293553352356
+      },
+      {
+        "passage_id": "2c6afce1682eb7316fbb-3",
+        "score": 0.8659952282905579
+      }
+    ]
+  },
+  {
+    "query": "Earbuds hurt or fall out during exercise",
+    "hits": [
+      {
+        "passage_id": "f79fc21bd7da4b773e5a-0",
+        "score": 0.9007543325424194
+      },
+      {
+        "passage_id": "dd0f9a0760a3c824a365-4",
+        "score": 0.8917624354362488
+      },
+      {
+        "passage_id": "cabdfbf44bfc2bd796cc-3",
+        "score": 0.8916078805923462
+      },
+      {
+        "passage_id": "661711a6daea917f83c6-3",
+        "score": 0.8848132491111755
+      },
+      {
+        "passage_id": "b7b46c11ae705117f920-0",
+        "score": 0.8817497491836548
+      },
+      {
+        "passage_id": "7c993ea5b4601bd5f844-1",
+        "score": 0.8809756636619568
+      },
+      {
+        "passage_id": "713671415eeb18f0599b-0",
+        "score": 0.8803938031196594
+      },
+      {
+        "passage_id": "c6c9cfb1b8d41ce09917-2",
+        "score": 0.8803668022155762
+      },
+      {
+        "passage_id": "425ae11121da758c3630-3",
+        "score": 0.8800323605537415
+      },
+      {
+        "passage_id": "31ed5e58c0d8e3118751-3",
+        "score": 0.8790101408958435
+      }
+    ]
+  },
+  {
+    "query": "Microphone sounds unclear during phone calls",
+    "hits": [
+      {
+        "passage_id": "6aaf16589a1a6104e1a3-3",
+        "score": 0.8861297965049744
+      },
+      {
+        "passage_id": "c525adbbe9424e2f0c39-3",
+        "score": 0.8856396675109863
+      },
+      {
+        "passage_id": "c22c157281ccf231b50b-1",
+        "score": 0.8790780305862427
+      },
+      {
+        "passage_id": "e90e3efc960a77184648-4",
+        "score": 0.8777816891670227
+      },
+      {
+        "passage_id": "a262fc109df0901a551d-4",
+        "score": 0.8768454790115356
+      },
+      {
+        "passage_id": "9111735a1390da62ad6e-7",
+        "score": 0.8746267557144165
+      },
+      {
+        "passage_id": "be98b3b6f6e699ab4de4-2",
+        "score": 0.8743250370025635
+      },
+      {
+        "passage_id": "eb8731bcb517cbdee9de-0",
+        "score": 0.8731057047843933
+      },
+      {
+        "passage_id": "290cee45368dc138f9bf-1",
+        "score": 0.8730617165565491
+      },
+      {
+        "passage_id": "a2e2f36e6fbd171bfa48-0",
+        "score": 0.8727378845214844
+      }
+    ]
+  },
+  {
+    "query": "Sound quality is good but Bluetooth connection is unreliable",
+    "hits": [
+      {
+        "passage_id": "ffc16225f5142c0e0a98-0",
+        "score": 0.9084944725036621
+      },
+      {
+        "passage_id": "a7c6183aefdf5fa0b99e-1",
+        "score": 0.9057576060295105
+      },
+      {
+        "passage_id": "00811e72063b155d195d-1",
+        "score": 0.9046043157577515
+      },
+      {
+        "passage_id": "d0a21ffe7c509f2fa350-2",
+        "score": 0.9033119082450867
+      },
+      {
+        "passage_id": "3669a91f88a909723539-0",
+        "score": 0.8989772796630859
+      },
+      {
+        "passage_id": "bf07840725b0f9488860-1",
+        "score": 0.898489236831665
+      },
+      {
+        "passage_id": "51fea11e9e7c4ba87351-3",
+        "score": 0.8955210447311401
+      },
+      {
+        "passage_id": "c525adbbe9424e2f0c39-1",
+        "score": 0.8932422399520874
+      },
+      {
+        "passage_id": "ce1f5d1985e57f8977e2-2",
+        "score": 0.8898888826370239
+      },
+      {
+        "passage_id": "74e7787da45f8cd0ae12-0",
+        "score": 0.8859403133392334
+      }
+    ]
+  },
+  {
+    "query": "Headphones are comfortable for long listening sessions",
+    "hits": [
+      {
+        "passage_id": "40b8c62628e6984b4482-3",
+        "score": 0.9030721783638
+      },
+      {
+        "passage_id": "ca7b003fea3e9074ef3d-2",
+        "score": 0.9005294442176819
+      },
+      {
+        "passage_id": "170c60e081418efeac60-1",
+        "score": 0.8982754945755005
+      },
+      {
+        "passage_id": "9d75ad78d78c51dc6b39-7",
+        "score": 0.8965722322463989
+      },
+      {
+        "passage_id": "360223892db6033ecc89-3",
+        "score": 0.89518141746521
+      },
+      {
+        "passage_id": "5082ae90b781af3c30f1-4",
+        "score": 0.8944005966186523
+      },
+      {
+        "passage_id": "d0ed2afc7674fd23cb97-2",
+        "score": 0.8942945599555969
+      },
+      {
+        "passage_id": "3eef49fc3fb4c38d9682-0",
+        "score": 0.8931093811988831
+      },
+      {
+        "passage_id": "b5579ac0c7c713028009-0",
+        "score": 0.8924447298049927
+      },
+      {
+        "passage_id": "af5bcb85bf0fef4d201c-2",
+        "score": 0.8920925259590149
+      }
+    ]
+  },
+  {
+    "query": "Left and right earbuds stop working together",
+    "hits": [
+      {
+        "passage_id": "d3bef3dd726057552369-3",
+        "score": 0.9211041331291199
+      },
+      {
+        "passage_id": "b7b46c11ae705117f920-0",
+        "score": 0.912071168422699
+      },
+      {
+        "passage_id": "e379bdb47ecfff414c2c-0",
+        "score": 0.9097723364830017
+      },
+      {
+        "passage_id": "90f6f6c0e742f65fbf3b-1",
+        "score": 0.9051154255867004
+      },
+      {
+        "passage_id": "0be00f3a38c7bc1cf621-0",
+        "score": 0.9031788110733032
+      },
+      {
+        "passage_id": "52e14976b67888fb3c2c-1",
+        "score": 0.9015942215919495
+      },
+      {
+        "passage_id": "488e418975507a0c0fe1-0",
+        "score": 0.8998553156852722
+      },
+      {
+        "passage_id": "b40dba225dbb8651749b-0",
+        "score": 0.8997276425361633
+      },
+      {
+        "passage_id": "a9de0a425829b8d70e88-1",
+        "score": 0.8993957042694092
+      },
+      {
+        "passage_id": "b9f8b5f73158fff6caaa-0",
+        "score": 0.8988286852836609
+      }
+    ]
+  },
+  {
+    "query": "Charging case does not charge the earbuds",
+    "hits": [
+      {
+        "passage_id": "8a98acfed617c9dd1169-1",
+        "score": 0.9100441336631775
+      },
+      {
+        "passage_id": "9bd13ab113dbe24dd9f6-0",
+        "score": 0.9096148610115051
+      },
+      {
+        "passage_id": "7a81ef333393e2ed11a5-4",
+        "score": 0.9075736403465271
+      },
+      {
+        "passage_id": "edab1fe119be2140e425-3",
+        "score": 0.905146062374115
+      },
+      {
+        "passage_id": "fb5a448bc1b80de33d90-1",
+        "score": 0.903796911239624
+      },
+      {
+        "passage_id": "603f33d7d5c325dcf19a-0",
+        "score": 0.9029322266578674
+      },
+      {
+        "passage_id": "b17feffb026de1a5b3e8-4",
+        "score": 0.902611494064331
+      },
+      {
+        "passage_id": "c8cb35f134cb8bb6baf1-2",
+        "score": 0.8975651264190674
+      },
+      {
+        "passage_id": "aa38bc91cd6bae0a0bed-0",
+        "score": 0.8942092061042786
+      },
+      {
+        "passage_id": "0d29e01af37bca1a60f9-4",
+        "score": 0.89420485496521
+      }
+    ]
+  },
+  {
+    "query": "Noise cancellation does not block background noise",
+    "hits": [
+      {
+        "passage_id": "7948b0fd93d451fb264c-2",
+        "score": 0.8950914144515991
+      },
+      {
+        "passage_id": "d3159ec756e851988800-2",
+        "score": 0.8841325044631958
+      },
+      {
+        "passage_id": "5a28681d5888e926cc06-4",
+        "score": 0.8809953927993774
+      },
+      {
+        "passage_id": "328d9886f018cf9509aa-0",
+        "score": 0.8808499574661255
+      },
+      {
+        "passage_id": "9959f510ab96e716eec8-2",
+        "score": 0.8807690143585205
+      },
+      {
+        "passage_id": "9b80ea31f42042ca7fe9-1",
+        "score": 0.8801636099815369
+      },
+      {
+        "passage_id": "aca7430fe3e28bd0e83b-0",
+        "score": 0.8800516128540039
+      },
+      {
+        "passage_id": "f0d59dd5ff14a5a59fa4-3",
+        "score": 0.876399576663971
+      },
+      {
+        "passage_id": "c25fa907c3f6d3688c37-0",
+        "score": 0.8736535906791687
+      },
+      {
+        "passage_id": "43fb9f0f946993c3846b-2",
+        "score": 0.8731968998908997
+      }
+    ]
+  },
+  {
+    "query": "Bluetooth pairing with a computer is difficult",
+    "hits": [
+      {
+        "passage_id": "977792cccd4a81c98046-2",
+        "score": 0.9069954752922058
+      },
+      {
+        "passage_id": "c525adbbe9424e2f0c39-1",
+        "score": 0.888382613658905
+      },
+      {
+        "passage_id": "0cb46613d3407ce45051-3",
+        "score": 0.8868457078933716
+      },
+      {
+        "passage_id": "9732cc12dc307a551a0d-1",
+        "score": 0.885297417640686
+      },
+      {
+        "passage_id": "45076cbf6d39961bd143-2",
+        "score": 0.8800562620162964
+      },
+      {
+        "passage_id": "b6343805ad71e130c2a4-2",
+        "score": 0.8797428011894226
+      },
+      {
+        "passage_id": "6bb212b57462de9e5d58-1",
+        "score": 0.8794775605201721
+      },
+      {
+        "passage_id": "bfcdbb5a9e76e90ad1e4-3",
+        "score": 0.8783388733863831
+      },
+      {
+        "passage_id": "0d19df365a540b88b1bf-2",
+        "score": 0.874229371547699
+      },
+      {
+        "passage_id": "c4257ae0b938b604b95b-4",
+        "score": 0.8735191822052002
+      }
+    ]
+  }
+]

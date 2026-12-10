@@ -1,0 +1,37 @@
+[
+  {
+    "segment": "Uncertain",
+    "reviews": 798462,
+    "products": 28082
+  },
+  {
+    "segment": "Wireless on-ear",
+    "reviews": 76980,
+    "products": 1100
+  },
+  {
+    "segment": "Wireless in-ear",
+    "reviews": 1287269,
+    "products": 13691
+  },
+  {
+    "segment": "Wired on-ear",
+    "reviews": 63945,
+    "products": 736
+  },
+  {
+    "segment": "Wired in-ear",
+    "reviews": 298336,
+    "products": 6779
+  },
+  {
+    "segment": "Wireless over-ear",
+    "reviews": 394325,
+    "products": 3851
+  },
+  {
+    "segment": "Wired over-ear",
+    "reviews": 90673,
+    "products": 1223
+  }
+]

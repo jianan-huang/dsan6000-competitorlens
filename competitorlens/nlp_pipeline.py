@@ -16,6 +16,9 @@ from transformers import AutoModel, AutoModelForSequenceClassification, AutoToke
 
 E5 = 'intfloat/e5-small-v2'
 ABSA = 'yangheng/deberta-v3-base-absa-v1.1'
+# Revisions observed in the completed cloud cache; retain the exact model assets.
+E5_REVISION = 'ffb93f3bd4047442299a41ebb6fa998a38507c52'
+ABSA_REVISION = '10c9dff335a44073e1352360c3a7bc54dc58eb01'
 ASPECTS = {
     'Sound': (r'\b(sound|audio|bass|treble|volume|music|noise cancell\w*|anc|noise isolat\w*)\b', 'sound quality'),
     'Comfort': (r'\b(comfort\w*|fit|fits|fitting|ear tips?|ear canal|pain\w*|hurt\w*|fall out|stay in)\b', 'comfort and fit'),
@@ -91,8 +94,8 @@ def main(a):
     write_json(output / 'aspect_rules.json', {k: {'pattern':v[0], 'target':v[1]} for k,v in ASPECTS.items()})
     print(json.dumps({'phase': 'prepared', 'reviews': len(rows), 'passages': len(docs), 'aspect_pairs': len(pairs)}), flush=True)
     t = time.monotonic()
-    tok = AutoTokenizer.from_pretrained(E5)
-    model = AutoModel.from_pretrained(E5).eval()
+    tok = AutoTokenizer.from_pretrained(E5, revision=E5_REVISION)
+    model = AutoModel.from_pretrained(E5, revision=E5_REVISION).eval()
     emb = encode(['passage: '+d['text'] for d in docs], tok, model)
     np.save(output / 'passage_embeddings.npy', emb)
     qe = encode(['query: '+q for q in QUERIES], tok, model)
@@ -114,8 +117,8 @@ def main(a):
     del model, tok
     gc.collect()
     print(json.dumps({'phase':'embeddings_complete','seconds':round(embedding_seconds,2)}), flush=True)
-    tok = AutoTokenizer.from_pretrained(ABSA)
-    model = AutoModelForSequenceClassification.from_pretrained(ABSA).eval()
+    tok = AutoTokenizer.from_pretrained(ABSA, revision=ABSA_REVISION)
+    model = AutoModelForSequenceClassification.from_pretrained(ABSA, revision=ABSA_REVISION).eval()
     labels = {int(k):v.lower() for k,v in model.config.id2label.items()}
     checks = [
         ('The sound quality is excellent.', 'sound quality', 'positive'),

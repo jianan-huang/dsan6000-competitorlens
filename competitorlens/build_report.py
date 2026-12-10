@@ -28,7 +28,7 @@ def main():
 
 The data pipeline starts with {source_rows} Amazon Electronics reviews and a product metadata source containing 1,610,012 records. A Spark cluster with one master and three workers joins the review input to recovered headphone metadata, removes duplicate and unusable records, and produces {clean} cleaned headphone reviews. The detailed study includes {core} reviews for six selected brands across wireless in-ear and over-ear segments during 2019–2023. Product identifiers remain available for auditing product mix, while the main interface compares brands within a segment. The distributed pipeline completes in {run['elapsed_seconds']/60:.2f} minutes.
 
-For text analysis, the system uses a reproducible sample of {sample} reviews, stratified by brand, segment, year and rating. Inverse sampling weights restore the eligible stratum proportions. Explicit phrase rules identify candidate experience aspects. A pretrained DeBERTa model estimates sentiment toward those aspects on bounded passages. E5 embeddings support semantic retrieval, with TF-IDF serving as a lexical comparison. Models run on an EC2 CPU instance and make no paid model API calls. Evaluation separates authored compatibility diagnostics from an assistant-reviewed pilot of real review passages.
+For text analysis, the system uses a reproducible sample of {sample} reviews, stratified by brand, segment, year and rating. Inverse sampling weights restore the eligible stratum proportions. Explicit phrase rules identify candidate experience aspects. A pretrained DeBERTa model estimates sentiment toward those aspects on bounded passages. E5 embeddings support semantic retrieval, with TF-IDF serving as a lexical comparison. Models run on an EC2 CPU instance and make no paid model API calls. Evaluation separates authored compatibility diagnostics from an assistant-reviewed pilot of real review passages. Across ten retrieval questions, E5 Precision@5 is 68%, compared with 40% for TF-IDF. Sentiment agreement on 60 real passages is 58.3%, exposing substantial limitations for automated brand comparisons.
 
 The prototype lets a researcher select brands, compare aspect feedback, inspect source text and export an evidence brief. It also presents proposed product experiments linked to observed feedback. Differences in review coverage, product composition and model errors limit the strength of the comparisons. Product-resampling ranges describe sampling variation but do not include classification error or reviewer selection bias. The data are historical, and review feedback does not establish current product quality, market share or hardware failure rates. CompetitorLens therefore supports the selection of questions for further user research and engineering investigation. It demonstrates a reproducible path from distributed data preparation to an evidence-based product research workflow.'''
     words=len(re.findall(r"\b[\w'-]+\b",abstract))
@@ -39,7 +39,7 @@ The prototype lets a researcher select brands, compare aspect feedback, inspect 
         lo=g.loc[g.negative_share.idxmin()];hi=g.loc[g.negative_share.idxmax()]
         results.append((aspect,f'{lo.brand}: {lo.negative_share:.1%}',f'{hi.brand}: {hi.negative_share:.1%}',f'{lo.sample_mentions} / {hi.sample_mentions}'))
     aspects=table(['Aspect','Lowest estimated share','Highest estimated share','Sample mentions, low / high'],results)
-    opportunities='\n\n'.join(f"### {o['title']}\n\n{o['description']} {o['scope']}. This is a proposed investigation, not a validated feature requirement. **Next validation:** {o['validation']}" for o in d['opportunities'])
+    opportunities='\n\n'.join(f"## {o['title']}\n\n{o['description']} {o['scope']}. This is a proposed investigation, not a validated feature requirement. **Next validation:** {o['validation']}" for o in d['opportunities'])
     evidence=[]
     for o in d['opportunities'][:2]:
         e=next(x for x in d['evidence'] if x['aspect']==o['aspect'] and x['segment']==o['segment'] and x['brand'] in o['brands'] and x['sentiment'] in ['negative','mixed'])
@@ -49,13 +49,13 @@ The prototype lets a researcher select brands, compare aspect feedback, inspect 
 
 CompetitorLens is an **Industry Track** project completed individually by Jianan Huang. Its target user is a product manager preparing competitor research or deciding which customer experience deserves further investigation. The research questions are: Which experience aspects differ across selected brands? Which problems appear across several brands? What small product or user-research experiment could test an improvement hypothesis?
 
-The output is a working evidence workbench. A researcher selects a headphone segment and brands, inspects an aspect comparison, opens the supporting passages and exports a brief. Each proposed opportunity retains its scope and source evidence. The prototype is an offline case study of a workflow that could later ingest new reviews. It does not monitor the current market.
+The output is a working evidence workbench. A researcher selects a headphone segment and brands, inspects an aspect comparison, opens the supporting passages and exports a brief. Each proposed opportunity retains its scope and source evidence. Automated sentiment is explicitly experimental; the working product centers on traceable retrieval and human inspection. The prototype is an offline case study of a workflow that could later ingest new reviews. It does not monitor the current market.
 
 # Data and scope
 
 The [Amazon Reviews 2023 dataset](https://amazon-reviews-2023.github.io/) supplies review text, numeric ratings, timestamps and product identifiers, together with product metadata. The complete local Electronics review source contains {source_rows} records. Its decompressed JSONL is 21.06 GiB, compared with 7.6 GiB reported RAM on one EC2 instance. Prepared review Parquet files total approximately 8.25 GiB. These comparisons establish dataset scale; they do not measure the minimum memory of an optimized streaming implementation.
 
-The original metadata file contains 1,610,012 records. Recovery of titles, categories, store names and `details.Brand` identifies 56,048 headphone product families. Cases such as standalone cases, ear pads and adapters are outside the selected headphone branches. Brand names follow an explicit alias dictionary, including a combined Soundcore/Anker label. Conflicting brand fields and unresolved brands are excluded from brand comparisons. The full cleaned headphone cohort retains these exclusions separately so their effect is visible.
+The original metadata file contains 1,610,012 records. Recovery of titles, categories, store names and `details.Brand` identifies 56,048 headphone product families. The category filter narrows scope to nominal headphone branches, but those labels do not perfectly exclude accessories. A non-exhaustive title audit found five explicit standalone charging-case or single-side replacement families, totaling 42 core reviews (0.012%). None appears in the NLP sample. Removing those families changes the affected review-weighted brand means by less than 0.001 stars; their effect on equal-product means is recorded separately. Bundles that include headphones remain in scope. Brand names follow an explicit alias dictionary, including a combined Soundcore/Anker label. Conflicting brand fields and unresolved brands are excluded from brand comparisons. The full cleaned headphone cohort retains these exclusions separately so their effect is visible.
 
 The primary comparison uses six brands: TOZO, Soundcore, Samsung, Skullcandy, Sony and JBL. Coverage checks established that each has usable wireless in-ear data in the study period. Over-ear comparisons appear only when a brand has at least 1,000 valid core reviews. A brand with no eligible product type is not displayed as a competitor in that segment. The classification uses category paths and explicit connection words in titles, so uncertain product types remain separate. In-ear products can still differ in form and intended use, including neckband and true-wireless designs.
 
@@ -93,11 +93,15 @@ The cloud NLP run processes {nlp['passages']:,} passages and {nlp['aspect_pairs'
 
 ## Validation and uncertainty
 
-Ten authored diagnostic examples check loading, label mapping and aspect-sensitive behavior. They are synthetic compatibility checks, not real-review accuracy. A separate pilot checks {ev['sentiment']['n']} real aspect-passage examples with assistant-authored reference labels. The reference file records that provenance and remains available for human review. Against these exploratory labels, the model's accuracy is {ev['sentiment']['accuracy']:.1%} and macro F1 is {ev['sentiment']['macro_f1']:.3f}. These scores do not establish independent human-validated performance.
+Ten authored diagnostic examples check loading, label mapping and aspect-sensitive behavior. They are synthetic compatibility checks, not real-review accuracy. A separate pilot checks {ev['sentiment']['n']} real aspect-passage examples, sampled equally across the five aspects, with assistant-authored reference labels. This pilot score is not weighted to the population aspect frequencies. The reference file records that provenance and remains available for human review. Against these exploratory labels, the model's accuracy is {ev['sentiment']['accuracy']:.1%} and macro F1 is {ev['sentiment']['macro_f1']:.3f}. Macro F1 averages over the three reference classes; uncertain predictions count as accuracy errors. Six of the 60 predictions abstain. These scores do not establish independent human-validated performance. The pilot does not support using the sentiment matrix as an automated brand-ranking decision system.
 
-Retrieval evaluation uses {ev['retrieval']['questions']} predefined research questions with top-five relevance judgments. Semantic Precision@5 is {ev['retrieval']['semantic_precision_at_5']:.1%}, compared with {ev['retrieval']['tfidf_precision_at_5']:.1%} for TF-IDF. Relevance labels also come from an assistant-reviewed pilot. Queries, passages, judgments and disagreement examples are included so a reviewer can inspect the comparison. No tuning uses the evaluation judgments.
+Retrieval evaluation uses {ev['retrieval']['questions']} predefined research questions with top-five relevance judgments. Semantic Precision@5 is {ev['retrieval']['semantic_precision_at_5']:.1%}, compared with {ev['retrieval']['tfidf_precision_at_5']:.1%} for TF-IDF. Relevance labels also come from an assistant-reviewed pilot. A passage must support the requested experience and stance, including essential compound facets or context. Opposite-polarity evidence, generic fragments and missing required context score zero. This strict definition is retained with the annotations. Queries, passages, judgments and disagreement examples are included so a reviewer can inspect the comparison. No tuning uses the evaluation judgments.
+
+Error inspection exposes both candidate-rule and classifier problems. The phrase “fit the case” concerns a charging case, while “Quiet Comfort 45” is a product name; both were labeled positive for wearing comfort despite neutral pilot references. The factual specification “bluetooth 5.0” was labeled positive for connection. Three negative fit statements were also labeled positive. This combination shows that model confidence and surface aspect words are insufficient safeguards. The interface therefore displays a prominent experimental-output notice and keeps source inspection central. A responsible next deployment step would retain retrieval assistance while requiring human verification of sentiment-derived comparisons.
 
 Exploratory intervals resample product families 400 times with a fixed seed and retain the 2.5th and 97.5th percentiles. These intervals describe variation under product resampling of this sample. They do not cover model error, incomplete phrase rules, source selection bias or every feature of the stratified design. Sparse cells are marked limited in the interface.
+
+\\newpage
 
 # Results
 
@@ -107,7 +111,9 @@ Exploratory intervals resample product families 400 times with a fixed seed and 
 
 {aspects}
 
-The table reports the lowest and highest model-derived estimates for each aspect only where at least 30 sampled reviews mention it. It is a description of sampled review feedback. Brand rankings remain conditional on the observed products, time distribution, candidate rules and model judgments. The interface exposes the underlying sample size and product-resampling interval rather than presenting one overall quality score.
+Because pilot agreement is only 58.3%, these numerical outputs are an inspection aid rather than validated evidence that one brand outperforms another. The table reports the lowest and highest model-derived estimates for each aspect only where at least 30 sampled reviews mention it. It is a description of sampled review feedback. Brand rankings remain conditional on the observed products, time distribution, candidate rules and model judgments. The interface exposes the underlying sample size and product-resampling interval rather than presenting one overall quality score.
+
+\\newpage
 
 ## Product mix sensitivity
 
@@ -117,7 +123,7 @@ For {largest.brand}, the review-weighted mean rating is {largest.mean_rating:.2f
 
 ## Inspectable evidence
 
-{chr(10).join(evidence)}
+{(chr(10)*2).join(evidence)}
 
 These excerpts support investigation of specific experiences. They cannot verify a root cause, determine a defect's frequency among all owners or establish that a proposed feature would solve it.
 
@@ -141,7 +147,7 @@ The immediate next step is a human-reviewed annotation set spanning brands, aspe
 
 # Data and code availability
 
-The [project repository]({REPO}) contains the processing code, report source, curated results, Demo and presentation. Full source data remain available from the original dataset publisher. The project does not upload the raw Electronics archive or cloud credentials. Local reproduction instructions distinguish the EC2 Spark run, the EC2 CPU NLP stage, the independent local audit and the local presentation build. An optional local backend provides semantic search without keeping EC2 running.
+A [PDF version](index.pdf) accompanies this manuscript. The [project repository]({REPO}) contains the processing code, report source, curated results, Demo and presentation. A coding assistant helped implement the software, create artifacts and author the exploratory reference judgments. Full source data remain available from the original dataset publisher. The project does not upload the raw Electronics archive or cloud credentials. Local reproduction instructions distinguish the EC2 Spark run, the EC2 CPU NLP stage, the independent local audit and the local presentation build. An optional local backend provides semantic search without keeping EC2 running.
 
 # References
 
@@ -169,6 +175,7 @@ format:
     embed-resources: true
   pdf:
     pdf-engine: tectonic
+    keep-tex: false
     documentclass: article
     papersize: letter
     fontsize: 10pt

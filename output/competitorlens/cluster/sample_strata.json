@@ -1,0 +1,1906 @@
+[
+  {
+    "brand": "JBL",
+    "segment": "Wireless in-ear",
+    "year": 2019,
+    "rating": 1.0,
+    "population_n": 288
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless in-ear",
+    "year": 2019,
+    "rating": 2.0,
+    "population_n": 141
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless in-ear",
+    "year": 2019,
+    "rating": 3.0,
+    "population_n": 145
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless in-ear",
+    "year": 2019,
+    "rating": 4.0,
+    "population_n": 189
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless in-ear",
+    "year": 2019,
+    "rating": 5.0,
+    "population_n": 489
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless in-ear",
+    "year": 2020,
+    "rating": 1.0,
+    "population_n": 647
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless in-ear",
+    "year": 2020,
+    "rating": 2.0,
+    "population_n": 334
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless in-ear",
+    "year": 2020,
+    "rating": 3.0,
+    "population_n": 347
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless in-ear",
+    "year": 2020,
+    "rating": 4.0,
+    "population_n": 342
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless in-ear",
+    "year": 2020,
+    "rating": 5.0,
+    "population_n": 934
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless in-ear",
+    "year": 2021,
+    "rating": 1.0,
+    "population_n": 1083
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless in-ear",
+    "year": 2021,
+    "rating": 2.0,
+    "population_n": 588
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless in-ear",
+    "year": 2021,
+    "rating": 3.0,
+    "population_n": 576
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless in-ear",
+    "year": 2021,
+    "rating": 4.0,
+    "population_n": 514
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless in-ear",
+    "year": 2021,
+    "rating": 5.0,
+    "population_n": 1527
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless in-ear",
+    "year": 2022,
+    "rating": 1.0,
+    "population_n": 1993
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless in-ear",
+    "year": 2022,
+    "rating": 2.0,
+    "population_n": 1135
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless in-ear",
+    "year": 2022,
+    "rating": 3.0,
+    "population_n": 1168
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless in-ear",
+    "year": 2022,
+    "rating": 4.0,
+    "population_n": 961
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless in-ear",
+    "year": 2022,
+    "rating": 5.0,
+    "population_n": 2944
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless in-ear",
+    "year": 2023,
+    "rating": 1.0,
+    "population_n": 882
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless in-ear",
+    "year": 2023,
+    "rating": 2.0,
+    "population_n": 473
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless in-ear",
+    "year": 2023,
+    "rating": 3.0,
+    "population_n": 446
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless in-ear",
+    "year": 2023,
+    "rating": 4.0,
+    "population_n": 392
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless in-ear",
+    "year": 2023,
+    "rating": 5.0,
+    "population_n": 1304
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless over-ear",
+    "year": 2019,
+    "rating": 1.0,
+    "population_n": 66
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless over-ear",
+    "year": 2019,
+    "rating": 2.0,
+    "population_n": 44
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless over-ear",
+    "year": 2019,
+    "rating": 3.0,
+    "population_n": 42
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless over-ear",
+    "year": 2019,
+    "rating": 4.0,
+    "population_n": 81
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless over-ear",
+    "year": 2019,
+    "rating": 5.0,
+    "population_n": 334
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless over-ear",
+    "year": 2020,
+    "rating": 1.0,
+    "population_n": 93
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless over-ear",
+    "year": 2020,
+    "rating": 2.0,
+    "population_n": 54
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless over-ear",
+    "year": 2020,
+    "rating": 3.0,
+    "population_n": 62
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless over-ear",
+    "year": 2020,
+    "rating": 4.0,
+    "population_n": 101
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless over-ear",
+    "year": 2020,
+    "rating": 5.0,
+    "population_n": 275
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless over-ear",
+    "year": 2021,
+    "rating": 1.0,
+    "population_n": 103
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless over-ear",
+    "year": 2021,
+    "rating": 2.0,
+    "population_n": 70
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless over-ear",
+    "year": 2021,
+    "rating": 3.0,
+    "population_n": 85
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless over-ear",
+    "year": 2021,
+    "rating": 4.0,
+    "population_n": 88
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless over-ear",
+    "year": 2021,
+    "rating": 5.0,
+    "population_n": 277
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless over-ear",
+    "year": 2022,
+    "rating": 1.0,
+    "population_n": 135
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless over-ear",
+    "year": 2022,
+    "rating": 2.0,
+    "population_n": 103
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless over-ear",
+    "year": 2022,
+    "rating": 3.0,
+    "population_n": 139
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless over-ear",
+    "year": 2022,
+    "rating": 4.0,
+    "population_n": 156
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless over-ear",
+    "year": 2022,
+    "rating": 5.0,
+    "population_n": 525
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless over-ear",
+    "year": 2023,
+    "rating": 1.0,
+    "population_n": 73
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless over-ear",
+    "year": 2023,
+    "rating": 2.0,
+    "population_n": 62
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless over-ear",
+    "year": 2023,
+    "rating": 3.0,
+    "population_n": 72
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless over-ear",
+    "year": 2023,
+    "rating": 4.0,
+    "population_n": 70
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless over-ear",
+    "year": 2023,
+    "rating": 5.0,
+    "population_n": 267
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless in-ear",
+    "year": 2019,
+    "rating": 1.0,
+    "population_n": 777
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless in-ear",
+    "year": 2019,
+    "rating": 2.0,
+    "population_n": 485
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless in-ear",
+    "year": 2019,
+    "rating": 3.0,
+    "population_n": 471
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless in-ear",
+    "year": 2019,
+    "rating": 4.0,
+    "population_n": 648
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless in-ear",
+    "year": 2019,
+    "rating": 5.0,
+    "population_n": 2399
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless in-ear",
+    "year": 2020,
+    "rating": 1.0,
+    "population_n": 1407
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless in-ear",
+    "year": 2020,
+    "rating": 2.0,
+    "population_n": 750
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless in-ear",
+    "year": 2020,
+    "rating": 3.0,
+    "population_n": 810
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless in-ear",
+    "year": 2020,
+    "rating": 4.0,
+    "population_n": 1119
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless in-ear",
+    "year": 2020,
+    "rating": 5.0,
+    "population_n": 4904
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless in-ear",
+    "year": 2021,
+    "rating": 1.0,
+    "population_n": 1756
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless in-ear",
+    "year": 2021,
+    "rating": 2.0,
+    "population_n": 987
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless in-ear",
+    "year": 2021,
+    "rating": 3.0,
+    "population_n": 1136
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless in-ear",
+    "year": 2021,
+    "rating": 4.0,
+    "population_n": 1185
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless in-ear",
+    "year": 2021,
+    "rating": 5.0,
+    "population_n": 4897
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless in-ear",
+    "year": 2022,
+    "rating": 1.0,
+    "population_n": 1166
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless in-ear",
+    "year": 2022,
+    "rating": 2.0,
+    "population_n": 718
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless in-ear",
+    "year": 2022,
+    "rating": 3.0,
+    "population_n": 796
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless in-ear",
+    "year": 2022,
+    "rating": 4.0,
+    "population_n": 766
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless in-ear",
+    "year": 2022,
+    "rating": 5.0,
+    "population_n": 2456
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless in-ear",
+    "year": 2023,
+    "rating": 1.0,
+    "population_n": 293
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless in-ear",
+    "year": 2023,
+    "rating": 2.0,
+    "population_n": 200
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless in-ear",
+    "year": 2023,
+    "rating": 3.0,
+    "population_n": 205
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless in-ear",
+    "year": 2023,
+    "rating": 4.0,
+    "population_n": 199
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless in-ear",
+    "year": 2023,
+    "rating": 5.0,
+    "population_n": 660
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless over-ear",
+    "year": 2019,
+    "rating": 1.0,
+    "population_n": 19
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless over-ear",
+    "year": 2019,
+    "rating": 2.0,
+    "population_n": 11
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless over-ear",
+    "year": 2019,
+    "rating": 3.0,
+    "population_n": 12
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless over-ear",
+    "year": 2019,
+    "rating": 4.0,
+    "population_n": 27
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless over-ear",
+    "year": 2019,
+    "rating": 5.0,
+    "population_n": 52
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless over-ear",
+    "year": 2020,
+    "rating": 1.0,
+    "population_n": 33
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless over-ear",
+    "year": 2020,
+    "rating": 2.0,
+    "population_n": 21
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless over-ear",
+    "year": 2020,
+    "rating": 3.0,
+    "population_n": 18
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless over-ear",
+    "year": 2020,
+    "rating": 4.0,
+    "population_n": 33
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless over-ear",
+    "year": 2020,
+    "rating": 5.0,
+    "population_n": 107
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless over-ear",
+    "year": 2021,
+    "rating": 1.0,
+    "population_n": 7
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless over-ear",
+    "year": 2021,
+    "rating": 2.0,
+    "population_n": 7
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless over-ear",
+    "year": 2021,
+    "rating": 3.0,
+    "population_n": 17
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless over-ear",
+    "year": 2021,
+    "rating": 4.0,
+    "population_n": 10
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless over-ear",
+    "year": 2021,
+    "rating": 5.0,
+    "population_n": 38
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless over-ear",
+    "year": 2022,
+    "rating": 1.0,
+    "population_n": 3
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless over-ear",
+    "year": 2022,
+    "rating": 3.0,
+    "population_n": 2
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless over-ear",
+    "year": 2022,
+    "rating": 4.0,
+    "population_n": 5
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless over-ear",
+    "year": 2022,
+    "rating": 5.0,
+    "population_n": 25
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless over-ear",
+    "year": 2023,
+    "rating": 2.0,
+    "population_n": 2
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless over-ear",
+    "year": 2023,
+    "rating": 4.0,
+    "population_n": 1
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless over-ear",
+    "year": 2023,
+    "rating": 5.0,
+    "population_n": 3
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless in-ear",
+    "year": 2019,
+    "rating": 1.0,
+    "population_n": 321
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless in-ear",
+    "year": 2019,
+    "rating": 2.0,
+    "population_n": 198
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless in-ear",
+    "year": 2019,
+    "rating": 3.0,
+    "population_n": 174
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless in-ear",
+    "year": 2019,
+    "rating": 4.0,
+    "population_n": 224
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless in-ear",
+    "year": 2019,
+    "rating": 5.0,
+    "population_n": 530
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless in-ear",
+    "year": 2020,
+    "rating": 1.0,
+    "population_n": 1160
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless in-ear",
+    "year": 2020,
+    "rating": 2.0,
+    "population_n": 622
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless in-ear",
+    "year": 2020,
+    "rating": 3.0,
+    "population_n": 619
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless in-ear",
+    "year": 2020,
+    "rating": 4.0,
+    "population_n": 608
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless in-ear",
+    "year": 2020,
+    "rating": 5.0,
+    "population_n": 1415
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless in-ear",
+    "year": 2021,
+    "rating": 1.0,
+    "population_n": 2441
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless in-ear",
+    "year": 2021,
+    "rating": 2.0,
+    "population_n": 1203
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless in-ear",
+    "year": 2021,
+    "rating": 3.0,
+    "population_n": 1064
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless in-ear",
+    "year": 2021,
+    "rating": 4.0,
+    "population_n": 925
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless in-ear",
+    "year": 2021,
+    "rating": 5.0,
+    "population_n": 2959
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless in-ear",
+    "year": 2022,
+    "rating": 1.0,
+    "population_n": 2053
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless in-ear",
+    "year": 2022,
+    "rating": 2.0,
+    "population_n": 951
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless in-ear",
+    "year": 2022,
+    "rating": 3.0,
+    "population_n": 907
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless in-ear",
+    "year": 2022,
+    "rating": 4.0,
+    "population_n": 789
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless in-ear",
+    "year": 2022,
+    "rating": 5.0,
+    "population_n": 2332
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless in-ear",
+    "year": 2023,
+    "rating": 1.0,
+    "population_n": 681
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless in-ear",
+    "year": 2023,
+    "rating": 2.0,
+    "population_n": 277
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless in-ear",
+    "year": 2023,
+    "rating": 3.0,
+    "population_n": 243
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless in-ear",
+    "year": 2023,
+    "rating": 4.0,
+    "population_n": 232
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless in-ear",
+    "year": 2023,
+    "rating": 5.0,
+    "population_n": 670
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless over-ear",
+    "year": 2019,
+    "rating": 1.0,
+    "population_n": 300
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless over-ear",
+    "year": 2019,
+    "rating": 2.0,
+    "population_n": 167
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless over-ear",
+    "year": 2019,
+    "rating": 3.0,
+    "population_n": 152
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless over-ear",
+    "year": 2019,
+    "rating": 4.0,
+    "population_n": 268
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless over-ear",
+    "year": 2019,
+    "rating": 5.0,
+    "population_n": 1181
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless over-ear",
+    "year": 2020,
+    "rating": 1.0,
+    "population_n": 232
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless over-ear",
+    "year": 2020,
+    "rating": 2.0,
+    "population_n": 141
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless over-ear",
+    "year": 2020,
+    "rating": 3.0,
+    "population_n": 112
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless over-ear",
+    "year": 2020,
+    "rating": 4.0,
+    "population_n": 170
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless over-ear",
+    "year": 2020,
+    "rating": 5.0,
+    "population_n": 837
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless over-ear",
+    "year": 2021,
+    "rating": 1.0,
+    "population_n": 170
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless over-ear",
+    "year": 2021,
+    "rating": 2.0,
+    "population_n": 91
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless over-ear",
+    "year": 2021,
+    "rating": 3.0,
+    "population_n": 139
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless over-ear",
+    "year": 2021,
+    "rating": 4.0,
+    "population_n": 191
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless over-ear",
+    "year": 2021,
+    "rating": 5.0,
+    "population_n": 1067
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless over-ear",
+    "year": 2022,
+    "rating": 1.0,
+    "population_n": 218
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless over-ear",
+    "year": 2022,
+    "rating": 2.0,
+    "population_n": 112
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless over-ear",
+    "year": 2022,
+    "rating": 3.0,
+    "population_n": 150
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless over-ear",
+    "year": 2022,
+    "rating": 4.0,
+    "population_n": 234
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless over-ear",
+    "year": 2022,
+    "rating": 5.0,
+    "population_n": 1050
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless over-ear",
+    "year": 2023,
+    "rating": 1.0,
+    "population_n": 95
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless over-ear",
+    "year": 2023,
+    "rating": 2.0,
+    "population_n": 55
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless over-ear",
+    "year": 2023,
+    "rating": 3.0,
+    "population_n": 60
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless over-ear",
+    "year": 2023,
+    "rating": 4.0,
+    "population_n": 84
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless over-ear",
+    "year": 2023,
+    "rating": 5.0,
+    "population_n": 474
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless in-ear",
+    "year": 2019,
+    "rating": 1.0,
+    "population_n": 340
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless in-ear",
+    "year": 2019,
+    "rating": 2.0,
+    "population_n": 227
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless in-ear",
+    "year": 2019,
+    "rating": 3.0,
+    "population_n": 249
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless in-ear",
+    "year": 2019,
+    "rating": 4.0,
+    "population_n": 328
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless in-ear",
+    "year": 2019,
+    "rating": 5.0,
+    "population_n": 804
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless in-ear",
+    "year": 2020,
+    "rating": 1.0,
+    "population_n": 462
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless in-ear",
+    "year": 2020,
+    "rating": 2.0,
+    "population_n": 416
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless in-ear",
+    "year": 2020,
+    "rating": 3.0,
+    "population_n": 467
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless in-ear",
+    "year": 2020,
+    "rating": 4.0,
+    "population_n": 573
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless in-ear",
+    "year": 2020,
+    "rating": 5.0,
+    "population_n": 1473
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless in-ear",
+    "year": 2021,
+    "rating": 1.0,
+    "population_n": 623
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless in-ear",
+    "year": 2021,
+    "rating": 2.0,
+    "population_n": 501
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless in-ear",
+    "year": 2021,
+    "rating": 3.0,
+    "population_n": 620
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless in-ear",
+    "year": 2021,
+    "rating": 4.0,
+    "population_n": 684
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless in-ear",
+    "year": 2021,
+    "rating": 5.0,
+    "population_n": 2042
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless in-ear",
+    "year": 2022,
+    "rating": 1.0,
+    "population_n": 745
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless in-ear",
+    "year": 2022,
+    "rating": 2.0,
+    "population_n": 567
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless in-ear",
+    "year": 2022,
+    "rating": 3.0,
+    "population_n": 660
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless in-ear",
+    "year": 2022,
+    "rating": 4.0,
+    "population_n": 689
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless in-ear",
+    "year": 2022,
+    "rating": 5.0,
+    "population_n": 1862
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless in-ear",
+    "year": 2023,
+    "rating": 1.0,
+    "population_n": 295
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless in-ear",
+    "year": 2023,
+    "rating": 2.0,
+    "population_n": 160
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless in-ear",
+    "year": 2023,
+    "rating": 3.0,
+    "population_n": 193
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless in-ear",
+    "year": 2023,
+    "rating": 4.0,
+    "population_n": 185
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless in-ear",
+    "year": 2023,
+    "rating": 5.0,
+    "population_n": 477
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless over-ear",
+    "year": 2019,
+    "rating": 1.0,
+    "population_n": 422
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless over-ear",
+    "year": 2019,
+    "rating": 2.0,
+    "population_n": 239
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless over-ear",
+    "year": 2019,
+    "rating": 3.0,
+    "population_n": 348
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless over-ear",
+    "year": 2019,
+    "rating": 4.0,
+    "population_n": 596
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless over-ear",
+    "year": 2019,
+    "rating": 5.0,
+    "population_n": 2638
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless over-ear",
+    "year": 2020,
+    "rating": 1.0,
+    "population_n": 600
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless over-ear",
+    "year": 2020,
+    "rating": 2.0,
+    "population_n": 369
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless over-ear",
+    "year": 2020,
+    "rating": 3.0,
+    "population_n": 512
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless over-ear",
+    "year": 2020,
+    "rating": 4.0,
+    "population_n": 692
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless over-ear",
+    "year": 2020,
+    "rating": 5.0,
+    "population_n": 3200
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless over-ear",
+    "year": 2021,
+    "rating": 1.0,
+    "population_n": 691
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless over-ear",
+    "year": 2021,
+    "rating": 2.0,
+    "population_n": 419
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless over-ear",
+    "year": 2021,
+    "rating": 3.0,
+    "population_n": 462
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless over-ear",
+    "year": 2021,
+    "rating": 4.0,
+    "population_n": 591
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless over-ear",
+    "year": 2021,
+    "rating": 5.0,
+    "population_n": 2493
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless over-ear",
+    "year": 2022,
+    "rating": 1.0,
+    "population_n": 622
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless over-ear",
+    "year": 2022,
+    "rating": 2.0,
+    "population_n": 365
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless over-ear",
+    "year": 2022,
+    "rating": 3.0,
+    "population_n": 423
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless over-ear",
+    "year": 2022,
+    "rating": 4.0,
+    "population_n": 473
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless over-ear",
+    "year": 2022,
+    "rating": 5.0,
+    "population_n": 1963
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless over-ear",
+    "year": 2023,
+    "rating": 1.0,
+    "population_n": 179
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless over-ear",
+    "year": 2023,
+    "rating": 2.0,
+    "population_n": 95
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless over-ear",
+    "year": 2023,
+    "rating": 3.0,
+    "population_n": 140
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless over-ear",
+    "year": 2023,
+    "rating": 4.0,
+    "population_n": 150
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless over-ear",
+    "year": 2023,
+    "rating": 5.0,
+    "population_n": 556
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless in-ear",
+    "year": 2019,
+    "rating": 1.0,
+    "population_n": 1195
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless in-ear",
+    "year": 2019,
+    "rating": 2.0,
+    "population_n": 859
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless in-ear",
+    "year": 2019,
+    "rating": 3.0,
+    "population_n": 954
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless in-ear",
+    "year": 2019,
+    "rating": 4.0,
+    "population_n": 1776
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless in-ear",
+    "year": 2019,
+    "rating": 5.0,
+    "population_n": 4520
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless in-ear",
+    "year": 2020,
+    "rating": 1.0,
+    "population_n": 1226
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless in-ear",
+    "year": 2020,
+    "rating": 2.0,
+    "population_n": 1009
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless in-ear",
+    "year": 2020,
+    "rating": 3.0,
+    "population_n": 1159
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless in-ear",
+    "year": 2020,
+    "rating": 4.0,
+    "population_n": 2181
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless in-ear",
+    "year": 2020,
+    "rating": 5.0,
+    "population_n": 7148
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless in-ear",
+    "year": 2021,
+    "rating": 1.0,
+    "population_n": 1381
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless in-ear",
+    "year": 2021,
+    "rating": 2.0,
+    "population_n": 1063
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless in-ear",
+    "year": 2021,
+    "rating": 3.0,
+    "population_n": 1212
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless in-ear",
+    "year": 2021,
+    "rating": 4.0,
+    "population_n": 1660
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless in-ear",
+    "year": 2021,
+    "rating": 5.0,
+    "population_n": 5265
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless in-ear",
+    "year": 2022,
+    "rating": 1.0,
+    "population_n": 1085
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless in-ear",
+    "year": 2022,
+    "rating": 2.0,
+    "population_n": 871
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless in-ear",
+    "year": 2022,
+    "rating": 3.0,
+    "population_n": 1035
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless in-ear",
+    "year": 2022,
+    "rating": 4.0,
+    "population_n": 1287
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless in-ear",
+    "year": 2022,
+    "rating": 5.0,
+    "population_n": 4244
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless in-ear",
+    "year": 2023,
+    "rating": 1.0,
+    "population_n": 357
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless in-ear",
+    "year": 2023,
+    "rating": 2.0,
+    "population_n": 279
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless in-ear",
+    "year": 2023,
+    "rating": 3.0,
+    "population_n": 336
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless in-ear",
+    "year": 2023,
+    "rating": 4.0,
+    "population_n": 474
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless in-ear",
+    "year": 2023,
+    "rating": 5.0,
+    "population_n": 1517
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless over-ear",
+    "year": 2019,
+    "rating": 1.0,
+    "population_n": 48
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless over-ear",
+    "year": 2019,
+    "rating": 2.0,
+    "population_n": 60
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless over-ear",
+    "year": 2019,
+    "rating": 3.0,
+    "population_n": 88
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless over-ear",
+    "year": 2019,
+    "rating": 4.0,
+    "population_n": 196
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless over-ear",
+    "year": 2019,
+    "rating": 5.0,
+    "population_n": 506
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless over-ear",
+    "year": 2020,
+    "rating": 1.0,
+    "population_n": 248
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless over-ear",
+    "year": 2020,
+    "rating": 2.0,
+    "population_n": 198
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless over-ear",
+    "year": 2020,
+    "rating": 3.0,
+    "population_n": 295
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless over-ear",
+    "year": 2020,
+    "rating": 4.0,
+    "population_n": 698
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless over-ear",
+    "year": 2020,
+    "rating": 5.0,
+    "population_n": 2425
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless over-ear",
+    "year": 2021,
+    "rating": 1.0,
+    "population_n": 435
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless over-ear",
+    "year": 2021,
+    "rating": 2.0,
+    "population_n": 323
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless over-ear",
+    "year": 2021,
+    "rating": 3.0,
+    "population_n": 513
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless over-ear",
+    "year": 2021,
+    "rating": 4.0,
+    "population_n": 888
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless over-ear",
+    "year": 2021,
+    "rating": 5.0,
+    "population_n": 3448
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless over-ear",
+    "year": 2022,
+    "rating": 1.0,
+    "population_n": 584
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless over-ear",
+    "year": 2022,
+    "rating": 2.0,
+    "population_n": 457
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless over-ear",
+    "year": 2022,
+    "rating": 3.0,
+    "population_n": 596
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless over-ear",
+    "year": 2022,
+    "rating": 4.0,
+    "population_n": 897
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless over-ear",
+    "year": 2022,
+    "rating": 5.0,
+    "population_n": 3573
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless over-ear",
+    "year": 2023,
+    "rating": 1.0,
+    "population_n": 187
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless over-ear",
+    "year": 2023,
+    "rating": 2.0,
+    "population_n": 156
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless over-ear",
+    "year": 2023,
+    "rating": 3.0,
+    "population_n": 223
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless over-ear",
+    "year": 2023,
+    "rating": 4.0,
+    "population_n": 351
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless over-ear",
+    "year": 2023,
+    "rating": 5.0,
+    "population_n": 1547
+  },
+  {
+    "brand": "TOZO",
+    "segment": "Wireless in-ear",
+    "year": 2019,
+    "rating": 1.0,
+    "population_n": 1082
+  },
+  {
+    "brand": "TOZO",
+    "segment": "Wireless in-ear",
+    "year": 2019,
+    "rating": 2.0,
+    "population_n": 805
+  },
+  {
+    "brand": "TOZO",
+    "segment": "Wireless in-ear",
+    "year": 2019,
+    "rating": 3.0,
+    "population_n": 880
+  },
+  {
+    "brand": "TOZO",
+    "segment": "Wireless in-ear",
+    "year": 2019,
+    "rating": 4.0,
+    "population_n": 1808
+  },
+  {
+    "brand": "TOZO",
+    "segment": "Wireless in-ear",
+    "year": 2019,
+    "rating": 5.0,
+    "population_n": 10682
+  },
+  {
+    "brand": "TOZO",
+    "segment": "Wireless in-ear",
+    "year": 2020,
+    "rating": 1.0,
+    "population_n": 2818
+  },
+  {
+    "brand": "TOZO",
+    "segment": "Wireless in-ear",
+    "year": 2020,
+    "rating": 2.0,
+    "population_n": 1905
+  },
+  {
+    "brand": "TOZO",
+    "segment": "Wireless in-ear",
+    "year": 2020,
+    "rating": 3.0,
+    "population_n": 2171
+  },
+  {
+    "brand": "TOZO",
+    "segment": "Wireless in-ear",
+    "year": 2020,
+    "rating": 4.0,
+    "population_n": 6053
+  },
+  {
+    "brand": "TOZO",
+    "segment": "Wireless in-ear",
+    "year": 2020,
+    "rating": 5.0,
+    "population_n": 33588
+  },
+  {
+    "brand": "TOZO",
+    "segment": "Wireless in-ear",
+    "year": 2021,
+    "rating": 1.0,
+    "population_n": 4039
+  },
+  {
+    "brand": "TOZO",
+    "segment": "Wireless in-ear",
+    "year": 2021,
+    "rating": 2.0,
+    "population_n": 2833
+  },
+  {
+    "brand": "TOZO",
+    "segment": "Wireless in-ear",
+    "year": 2021,
+    "rating": 3.0,
+    "population_n": 3349
+  },
+  {
+    "brand": "TOZO",
+    "segment": "Wireless in-ear",
+    "year": 2021,
+    "rating": 4.0,
+    "population_n": 6570
+  },
+  {
+    "brand": "TOZO",
+    "segment": "Wireless in-ear",
+    "year": 2021,
+    "rating": 5.0,
+    "population_n": 34614
+  },
+  {
+    "brand": "TOZO",
+    "segment": "Wireless in-ear",
+    "year": 2022,
+    "rating": 1.0,
+    "population_n": 3539
+  },
+  {
+    "brand": "TOZO",
+    "segment": "Wireless in-ear",
+    "year": 2022,
+    "rating": 2.0,
+    "population_n": 2361
+  },
+  {
+    "brand": "TOZO",
+    "segment": "Wireless in-ear",
+    "year": 2022,
+    "rating": 3.0,
+    "population_n": 2625
+  },
+  {
+    "brand": "TOZO",
+    "segment": "Wireless in-ear",
+    "year": 2022,
+    "rating": 4.0,
+    "population_n": 3940
+  },
+  {
+    "brand": "TOZO",
+    "segment": "Wireless in-ear",
+    "year": 2022,
+    "rating": 5.0,
+    "population_n": 15066
+  },
+  {
+    "brand": "TOZO",
+    "segment": "Wireless in-ear",
+    "year": 2023,
+    "rating": 1.0,
+    "population_n": 1005
+  },
+  {
+    "brand": "TOZO",
+    "segment": "Wireless in-ear",
+    "year": 2023,
+    "rating": 2.0,
+    "population_n": 728
+  },
+  {
+    "brand": "TOZO",
+    "segment": "Wireless in-ear",
+    "year": 2023,
+    "rating": 3.0,
+    "population_n": 771
+  },
+  {
+    "brand": "TOZO",
+    "segment": "Wireless in-ear",
+    "year": 2023,
+    "rating": 4.0,
+    "population_n": 1345
+  },
+  {
+    "brand": "TOZO",
+    "segment": "Wireless in-ear",
+    "year": 2023,
+    "rating": 5.0,
+    "population_n": 6157
+  }
+]

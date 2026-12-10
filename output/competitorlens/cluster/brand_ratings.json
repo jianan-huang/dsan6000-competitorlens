@@ -1,0 +1,332 @@
+[
+  {
+    "brand": "JBL",
+    "segment": "Wireless in-ear",
+    "rating": 1.0,
+    "count": 5392
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless in-ear",
+    "rating": 2.0,
+    "count": 2827
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless in-ear",
+    "rating": 3.0,
+    "count": 2882
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless in-ear",
+    "rating": 4.0,
+    "count": 2663
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless in-ear",
+    "rating": 5.0,
+    "count": 8346
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless in-ear",
+    "rating": 1.0,
+    "count": 5771
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless in-ear",
+    "rating": 2.0,
+    "count": 3270
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless in-ear",
+    "rating": 3.0,
+    "count": 3570
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless in-ear",
+    "rating": 4.0,
+    "count": 4172
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless in-ear",
+    "rating": 5.0,
+    "count": 16853
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless in-ear",
+    "rating": 1.0,
+    "count": 7151
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless in-ear",
+    "rating": 2.0,
+    "count": 3382
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless in-ear",
+    "rating": 3.0,
+    "count": 3136
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless in-ear",
+    "rating": 4.0,
+    "count": 2926
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless in-ear",
+    "rating": 5.0,
+    "count": 8637
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless in-ear",
+    "rating": 1.0,
+    "count": 2655
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless in-ear",
+    "rating": 2.0,
+    "count": 1930
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless in-ear",
+    "rating": 3.0,
+    "count": 2268
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless in-ear",
+    "rating": 4.0,
+    "count": 2575
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless in-ear",
+    "rating": 5.0,
+    "count": 7246
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless in-ear",
+    "rating": 1.0,
+    "count": 5550
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless in-ear",
+    "rating": 2.0,
+    "count": 4180
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless in-ear",
+    "rating": 3.0,
+    "count": 4825
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless in-ear",
+    "rating": 4.0,
+    "count": 7612
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless in-ear",
+    "rating": 5.0,
+    "count": 23861
+  },
+  {
+    "brand": "TOZO",
+    "segment": "Wireless in-ear",
+    "rating": 1.0,
+    "count": 13264
+  },
+  {
+    "brand": "TOZO",
+    "segment": "Wireless in-ear",
+    "rating": 2.0,
+    "count": 8884
+  },
+  {
+    "brand": "TOZO",
+    "segment": "Wireless in-ear",
+    "rating": 3.0,
+    "count": 10151
+  },
+  {
+    "brand": "TOZO",
+    "segment": "Wireless in-ear",
+    "rating": 4.0,
+    "count": 20443
+  },
+  {
+    "brand": "TOZO",
+    "segment": "Wireless in-ear",
+    "rating": 5.0,
+    "count": 104228
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless over-ear",
+    "rating": 1.0,
+    "count": 509
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless over-ear",
+    "rating": 2.0,
+    "count": 344
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless over-ear",
+    "rating": 3.0,
+    "count": 413
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless over-ear",
+    "rating": 4.0,
+    "count": 517
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless over-ear",
+    "rating": 5.0,
+    "count": 1834
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless over-ear",
+    "rating": 1.0,
+    "count": 64
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless over-ear",
+    "rating": 2.0,
+    "count": 42
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless over-ear",
+    "rating": 3.0,
+    "count": 49
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless over-ear",
+    "rating": 4.0,
+    "count": 77
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless over-ear",
+    "rating": 5.0,
+    "count": 236
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless over-ear",
+    "rating": 1.0,
+    "count": 1068
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless over-ear",
+    "rating": 2.0,
+    "count": 583
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless over-ear",
+    "rating": 3.0,
+    "count": 628
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless over-ear",
+    "rating": 4.0,
+    "count": 987
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless over-ear",
+    "rating": 5.0,
+    "count": 4900
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless over-ear",
+    "rating": 1.0,
+    "count": 2621
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless over-ear",
+    "rating": 2.0,
+    "count": 1536
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless over-ear",
+    "rating": 3.0,
+    "count": 1924
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless over-ear",
+    "rating": 4.0,
+    "count": 2601
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless over-ear",
+    "rating": 5.0,
+    "count": 11527
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless over-ear",
+    "rating": 1.0,
+    "count": 1558
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless over-ear",
+    "rating": 2.0,
+    "count": 1226
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless over-ear",
+    "rating": 3.0,
+    "count": 1753
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless over-ear",
+    "rating": 4.0,
+    "count": 3130
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless over-ear",
+    "rating": 5.0,
+    "count": 12064
+  }
+]

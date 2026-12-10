@@ -1,0 +1,122 @@
+[
+  {
+    "brand": "JBL",
+    "segment": "Wireless in-ear",
+    "year_standardized_mean_rating": 3.2614836729230823,
+    "common_years": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ]
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless in-ear",
+    "year_standardized_mean_rating": 3.6722960961125075,
+    "common_years": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ]
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless in-ear",
+    "year_standardized_mean_rating": 3.118933390633357,
+    "common_years": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ]
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless in-ear",
+    "year_standardized_mean_rating": 3.6018906931721166,
+    "common_years": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ]
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless in-ear",
+    "year_standardized_mean_rating": 3.865724573756486,
+    "common_years": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ]
+  },
+  {
+    "brand": "TOZO",
+    "segment": "Wireless in-ear",
+    "year_standardized_mean_rating": 4.215075952485302,
+    "common_years": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ]
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless over-ear",
+    "year_standardized_mean_rating": 3.763205186340631,
+    "common_years": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ]
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless over-ear",
+    "year_standardized_mean_rating": 3.997237988699874,
+    "common_years": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ]
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless over-ear",
+    "year_standardized_mean_rating": 3.8957177378395995,
+    "common_years": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ]
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless over-ear",
+    "year_standardized_mean_rating": 4.169917485013012,
+    "common_years": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ]
+  }
+]

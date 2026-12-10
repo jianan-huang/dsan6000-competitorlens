@@ -1,0 +1,7 @@
+{
+  "engine": "DuckDB independent local check",
+  "clean_headphone_rows": 3009990,
+  "brand_resolved_nonconflicting_rows": 2927792,
+  "core_rows": 352841,
+  "elapsed_seconds": 19.614
+}

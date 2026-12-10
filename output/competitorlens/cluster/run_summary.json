@@ -1,0 +1,37 @@
+{
+  "status": "complete",
+  "execution_mode": "ec2_cluster",
+  "completed_utc": "2026-12-10T04:04:13.030275+00:00",
+  "application_id": "app-20261210035714-0000",
+  "spark_version": "4.3.0",
+  "source_review_rows": 43886944,
+  "headphone_metadata_rows": 56048,
+  "headphone_raw_joined_rows": 3123938,
+  "headphone_clean_rows": 3009990,
+  "brand_resolved_nonconflicting_rows": 2927792,
+  "core_rows": 352841,
+  "sample_rows": 4760,
+  "sample_population_rows": 334857,
+  "sample_per_stratum_cap": 18,
+  "sample_seed": 6000,
+  "brands": [
+    "TOZO",
+    "Soundcore",
+    "Samsung",
+    "Skullcandy",
+    "Sony",
+    "JBL"
+  ],
+  "segments": [
+    "Wireless in-ear",
+    "Wireless over-ear"
+  ],
+  "period": "2019–2023; available observations only",
+  "elapsed_seconds": 412.69,
+  "executor_hosts_with_tasks": [
+    "172.31.32.224",
+    "172.31.32.84",
+    "172.31.47.239"
+  ],
+  "interpretation": "Full rating statistics cover the cleaned core. NLP results use a weighted English-heuristic sample; they are model-derived and are not measured failure rates."
+}

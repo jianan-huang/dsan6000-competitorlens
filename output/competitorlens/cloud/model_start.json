@@ -1,0 +1,1 @@
+{"workers": {"stop_requested_utc": "2026-12-10T04:05:35.093404+00:00", "instances": [{"id": "i-010f2c1ef1f85f104", "state": "stopping"}, {"id": "i-070f7f381a6279160", "state": "stopping"}, {"id": "i-00ef05c0c4cb76da7", "state": "stopping"}]}, "nlp_pid": 3176}

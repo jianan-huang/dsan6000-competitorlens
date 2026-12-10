@@ -1,0 +1,346 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+:: loading settings :: url = jar:file:/home/ubuntu/spark-4.3.0-bin-hadoop3/jars/ivy-2.5.3.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /home/ubuntu/.ivy2.5.2/cache
+The jars for the packages stored in: /home/ubuntu/.ivy2.5.2/jars
+org.apache.hadoop#hadoop-aws added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-5e0968f6-80ce-4a36-bee6-f42721aaeb7e;1.0
+	confs: [default]
+	found org.apache.hadoop#hadoop-aws;3.5.0 in central
+	found software.amazon.awssdk#bundle;2.35.4 in central
+	found software.amazon.s3.analyticsaccelerator#analyticsaccelerator-s3;1.3.1 in central
+	found org.wildfly.openssl#wildfly-openssl;2.2.5.Final in central
+:: resolution report :: resolve 550ms :: artifacts dl 19ms
+	:: modules in use:
+	org.apache.hadoop#hadoop-aws;3.5.0 from central in [default]
+	org.wildfly.openssl#wildfly-openssl;2.2.5.Final from central in [default]
+	software.amazon.awssdk#bundle;2.35.4 from central in [default]
+	software.amazon.s3.analyticsaccelerator#analyticsaccelerator-s3;1.3.1 from central in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   4   |   0   |   0   |   0   ||   4   |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-5e0968f6-80ce-4a36-bee6-f42721aaeb7e
+	confs: [default]
+	0 artifacts copied, 4 already retrieved (0kB/18ms)
+26/12/10 03:57:05 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/10 03:57:08 INFO SparkContext: Running Spark version 4.3.0
+26/12/10 03:57:08 INFO SparkContext: OS info Linux, 7.0.0-1014-aws, amd64
+26/12/10 03:57:08 INFO SparkContext: Java version 21.0.13.0.3+1-1-26.04.1-Ubuntu
+26/12/10 03:57:08 INFO ResourceUtils: ==============================================================
+26/12/10 03:57:08 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/10 03:57:08 INFO ResourceUtils: ==============================================================
+26/12/10 03:57:08 INFO SparkContext: Submitted application: CompetitorLens-brand-comparison
+26/12/10 03:57:08 INFO SecurityManager: Changing view acls to: ubuntu
+26/12/10 03:57:08 INFO SecurityManager: Changing modify acls to: ubuntu
+26/12/10 03:57:08 INFO SecurityManager: Changing view acls groups to: ubuntu
+26/12/10 03:57:08 INFO SecurityManager: Changing modify acls groups to: ubuntu
+26/12/10 03:57:08 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: ubuntu groups with view permissions: EMPTY; users with modify permissions: ubuntu; groups with modify permissions: EMPTY; RPC SSL disabled
+26/12/10 03:57:08 INFO Utils: Successfully started service 'sparkDriver' on port 34497.
+26/12/10 03:57:08 INFO SparkEnv: Registering MapOutputTracker
+26/12/10 03:57:08 INFO SparkEnv: Registering BlockManagerMaster
+26/12/10 03:57:09 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/10 03:57:09 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/10 03:57:09 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/10 03:57:09 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-a43a61b3-3f37-435e-83a8-d96687b7aa81
+26/12/10 03:57:09 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/10 03:57:09 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/10 03:57:09 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/10 03:57:09 INFO SparkContext: Added JAR file:///home/ubuntu/.ivy2.5.2/jars/org.apache.hadoop_hadoop-aws-3.5.0.jar at spark://172.31.37.222:34497/jars/org.apache.hadoop_hadoop-aws-3.5.0.jar with timestamp 1796875028154
+26/12/10 03:57:09 INFO SparkContext: Added JAR file:///home/ubuntu/.ivy2.5.2/jars/software.amazon.awssdk_bundle-2.35.4.jar at spark://172.31.37.222:34497/jars/software.amazon.awssdk_bundle-2.35.4.jar with timestamp 1796875028154
+26/12/10 03:57:09 INFO SparkContext: Added JAR file:///home/ubuntu/.ivy2.5.2/jars/software.amazon.s3.analyticsaccelerator_analyticsaccelerator-s3-1.3.1.jar at spark://172.31.37.222:34497/jars/software.amazon.s3.analyticsaccelerator_analyticsaccelerator-s3-1.3.1.jar with timestamp 1796875028154
+26/12/10 03:57:09 INFO SparkContext: Added JAR file:///home/ubuntu/.ivy2.5.2/jars/org.wildfly.openssl_wildfly-openssl-2.2.5.Final.jar at spark://172.31.37.222:34497/jars/org.wildfly.openssl_wildfly-openssl-2.2.5.Final.jar with timestamp 1796875028154
+26/12/10 03:57:09 INFO SparkContext: Added file file:///home/ubuntu/.ivy2.5.2/jars/org.apache.hadoop_hadoop-aws-3.5.0.jar at spark://172.31.37.222:34497/files/org.apache.hadoop_hadoop-aws-3.5.0.jar with timestamp 1796875028154
+26/12/10 03:57:09 INFO Utils: Copying /home/ubuntu/.ivy2.5.2/jars/org.apache.hadoop_hadoop-aws-3.5.0.jar to /tmp/spark-e72ee7e5-3c25-421e-85ec-e233228b61a2/userFiles-485890ff-352e-4bc0-9bd8-5897561ff6ad/org.apache.hadoop_hadoop-aws-3.5.0.jar
+26/12/10 03:57:09 INFO SparkContext: Added file file:///home/ubuntu/.ivy2.5.2/jars/software.amazon.awssdk_bundle-2.35.4.jar at spark://172.31.37.222:34497/files/software.amazon.awssdk_bundle-2.35.4.jar with timestamp 1796875028154
+26/12/10 03:57:09 INFO Utils: Copying /home/ubuntu/.ivy2.5.2/jars/software.amazon.awssdk_bundle-2.35.4.jar to /tmp/spark-e72ee7e5-3c25-421e-85ec-e233228b61a2/userFiles-485890ff-352e-4bc0-9bd8-5897561ff6ad/software.amazon.awssdk_bundle-2.35.4.jar
+26/12/10 03:57:13 INFO SparkContext: Added file file:///home/ubuntu/.ivy2.5.2/jars/software.amazon.s3.analyticsaccelerator_analyticsaccelerator-s3-1.3.1.jar at spark://172.31.37.222:34497/files/software.amazon.s3.analyticsaccelerator_analyticsaccelerator-s3-1.3.1.jar with timestamp 1796875028154
+26/12/10 03:57:13 INFO Utils: Copying /home/ubuntu/.ivy2.5.2/jars/software.amazon.s3.analyticsaccelerator_analyticsaccelerator-s3-1.3.1.jar to /tmp/spark-e72ee7e5-3c25-421e-85ec-e233228b61a2/userFiles-485890ff-352e-4bc0-9bd8-5897561ff6ad/software.amazon.s3.analyticsaccelerator_analyticsaccelerator-s3-1.3.1.jar
+26/12/10 03:57:13 INFO SparkContext: Added file file:///home/ubuntu/.ivy2.5.2/jars/org.wildfly.openssl_wildfly-openssl-2.2.5.Final.jar at spark://172.31.37.222:34497/files/org.wildfly.openssl_wildfly-openssl-2.2.5.Final.jar with timestamp 1796875028154
+26/12/10 03:57:13 INFO Utils: Copying /home/ubuntu/.ivy2.5.2/jars/org.wildfly.openssl_wildfly-openssl-2.2.5.Final.jar to /tmp/spark-e72ee7e5-3c25-421e-85ec-e233228b61a2/userFiles-485890ff-352e-4bc0-9bd8-5897561ff6ad/org.wildfly.openssl_wildfly-openssl-2.2.5.Final.jar
+26/12/10 03:57:13 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 2, script: , vendor: , memory -> name: memory, amount: 4096, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/10 03:57:13 INFO ResourceProfile: Limiting resource is cpus at 2 tasks per executor
+26/12/10 03:57:13 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/10 03:57:13 INFO SecurityManager: Changing view acls to: ubuntu
+26/12/10 03:57:13 INFO SecurityManager: Changing modify acls to: ubuntu
+26/12/10 03:57:13 INFO SecurityManager: Changing view acls groups to: ubuntu
+26/12/10 03:57:13 INFO SecurityManager: Changing modify acls groups to: ubuntu
+26/12/10 03:57:13 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: ubuntu groups with view permissions: EMPTY; users with modify permissions: ubuntu; groups with modify permissions: EMPTY; RPC SSL disabled
+26/12/10 03:57:13 INFO StreamingShuffleManager: Using StreamingShuffleManager
+26/12/10 03:57:13 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://172.31.37.222:7077...
+26/12/10 03:57:14 INFO TransportClientFactory: Successfully created connection to /172.31.37.222:7077 after 49 ms (0 ms spent in bootstraps)
+26/12/10 03:57:14 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261210035714-0000
+26/12/10 03:57:14 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 44595.
+26/12/10 03:57:14 INFO NettyBlockTransferService: Server created on 172.31.37.222:44595
+26/12/10 03:57:14 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/10 03:57:14 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 172.31.37.222, 44595, None)
+26/12/10 03:57:14 INFO BlockManagerMasterEndpoint: Registering block manager 172.31.37.222:44595 with 1663.2 MiB RAM, BlockManagerId(driver, 172.31.37.222, 44595, None)
+26/12/10 03:57:14 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261210035714-0000/0 on worker-20261210035702-172.31.47.239-46823 (172.31.47.239:46823) with 2 core(s)
+26/12/10 03:57:14 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 172.31.37.222, 44595, None)
+26/12/10 03:57:14 INFO StandaloneSchedulerBackend: Granted executor ID app-20261210035714-0000/0 on hostPort 172.31.47.239:46823 with 2 core(s), 4.0 GiB RAM
+26/12/10 03:57:14 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261210035714-0000/1 on worker-20261210035702-172.31.32.84-40525 (172.31.32.84:40525) with 2 core(s)
+26/12/10 03:57:14 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 172.31.37.222, 44595, None)
+26/12/10 03:57:14 INFO StandaloneSchedulerBackend: Granted executor ID app-20261210035714-0000/1 on hostPort 172.31.32.84:40525 with 2 core(s), 4.0 GiB RAM
+26/12/10 03:57:14 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261210035714-0000/2 on worker-20261210035701-172.31.32.224-46461 (172.31.32.224:46461) with 2 core(s)
+26/12/10 03:57:14 INFO StandaloneSchedulerBackend: Granted executor ID app-20261210035714-0000/2 on hostPort 172.31.32.224:46461 with 2 core(s), 4.0 GiB RAM
+26/12/10 03:57:14 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261210035714-0000/2 is now RUNNING
+26/12/10 03:57:14 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261210035714-0000/1 is now RUNNING
+26/12/10 03:57:14 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261210035714-0000/0 is now RUNNING
+26/12/10 03:57:14 INFO RollingEventLogFilesWriter: Logging events to file:/home/ubuntu/dsan6000-final/events/eventlog_v2_app-20261210035714-0000/events_1_app-20261210035714-0000
+26/12/10 03:57:15 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0
+26/12/10 03:57:19 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.31.32.224:35588) with ID 2, ResourceProfileId 0
+26/12/10 03:57:19 INFO BlockManagerMasterEndpoint: Registering block manager 172.31.32.224:36913 with 2.2 GiB RAM, BlockManagerId(2, 172.31.32.224, 36913, None)
+26/12/10 03:57:19 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.31.47.239:59066) with ID 0, ResourceProfileId 0
+26/12/10 03:57:20 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.31.32.84:54102) with ID 1, ResourceProfileId 0
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+26/12/10 03:57:27 WARN FileStreamSink: Assume no metadata directory. Error while looking for metadata directory in the path: s3a://dsan6000-jh2629/final-project/amazon-electronics/input/v1/reviews/*.parquet.
+java.io.FileNotFoundException: No such file or directory: s3a://dsan6000-jh2629/final-project/amazon-electronics/input/v1/reviews/*.parquet
+	at org.apache.hadoop.fs.s3a.S3AFileSystem.s3GetFileStatus(S3AFileSystem.java:4118)
+	at org.apache.hadoop.fs.s3a.S3AFileSystem.innerGetFileStatus(S3AFileSystem.java:3976)
+	at org.apache.hadoop.fs.s3a.S3AFileSystem.lambda$getFileStatus$21(S3AFileSystem.java:3953)
+	at org.apache.hadoop.fs.statistics.impl.IOStatisticsBinding.invokeTrackingDuration(IOStatisticsBinding.java:546)
+	at org.apache.hadoop.fs.statistics.impl.IOStatisticsBinding.lambda$trackDurationOfOperation$5(IOStatisticsBinding.java:527)
+	at org.apache.hadoop.fs.statistics.impl.IOStatisticsBinding.trackDuration(IOStatisticsBinding.java:448)
+	at org.apache.hadoop.fs.s3a.S3AFileSystem.trackDurationAndSpan(S3AFileSystem.java:2882)
+	at org.apache.hadoop.fs.s3a.S3AFileSystem.trackDurationAndSpan(S3AFileSystem.java:2901)
+	at org.apache.hadoop.fs.s3a.S3AFileSystem.getFileStatus(S3AFileSystem.java:3951)
+	at org.apache.spark.sql.execution.streaming.sinks.FileStreamSink$.hasMetadata(FileStreamSink.scala:58)
+	at org.apache.spark.sql.execution.datasources.DataSource.resolveRelation(DataSource.scala:401)
+	at org.apache.spark.sql.catalyst.analysis.ResolveDataSource.org$apache$spark$sql$catalyst$analysis$ResolveDataSource$$loadV1BatchSource(ResolveDataSource.scala:209)
+	at org.apache.spark.sql.catalyst.analysis.ResolveDataSource$$anonfun$apply$1.$anonfun$applyOrElse$2(ResolveDataSource.scala:61)
+	at scala.Option.getOrElse(Option.scala:201)
+	at org.apache.spark.sql.catalyst.analysis.ResolveDataSource$$anonfun$apply$1.applyOrElse(ResolveDataSource.scala:61)
+	at org.apache.spark.sql.catalyst.analysis.ResolveDataSource$$anonfun$apply$1.applyOrElse(ResolveDataSource.scala:45)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$3(AnalysisHelper.scala:139)
+	at org.apache.spark.sql.catalyst.trees.CurrentOrigin$.withOrigin(origin.scala:107)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$1(AnalysisHelper.scala:139)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.allowInvokingTransformsInAnalyzer(AnalysisHelper.scala:416)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning(AnalysisHelper.scala:135)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning$(AnalysisHelper.scala:131)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.resolveOperatorsUpWithPruning(LogicalPlan.scala:38)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUp(AnalysisHelper.scala:112)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUp$(AnalysisHelper.scala:111)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.resolveOperatorsUp(LogicalPlan.scala:38)
+	at org.apache.spark.sql.catalyst.analysis.ResolveDataSource.apply(ResolveDataSource.scala:45)
+	at org.apache.spark.sql.catalyst.analysis.ResolveDataSource.apply(ResolveDataSource.scala:43)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$2(RuleExecutor.scala:248)
+	at scala.collection.LinearSeqOps.foldLeft(LinearSeq.scala:183)
+	at scala.collection.LinearSeqOps.foldLeft$(LinearSeq.scala:179)
+	at scala.collection.immutable.List.foldLeft(List.scala:79)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$1(RuleExecutor.scala:245)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$1$adapted(RuleExecutor.scala:237)
+	at scala.collection.immutable.List.foreach(List.scala:323)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.execute(RuleExecutor.scala:237)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.super$execute(Analyzer.scala:504)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeSameContext$1(Analyzer.scala:504)
+	at org.apache.spark.sql.internal.SQLConf$.withExistingConf(SQLConf.scala:211)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.runWithSessionConf(Analyzer.scala:466)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.org$apache$spark$sql$catalyst$analysis$Analyzer$$executeSameContext(Analyzer.scala:504)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$execute$1(Analyzer.scala:499)
+	at org.apache.spark.sql.catalyst.analysis.AnalysisContext$.withNewAnalysisContext(Analyzer.scala:286)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.execute(Analyzer.scala:499)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.execute(Analyzer.scala:372)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$executeAndTrack$1(RuleExecutor.scala:207)
+	at org.apache.spark.sql.catalyst.QueryPlanningTracker$.withTracker(QueryPlanningTracker.scala:92)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.executeAndTrack(RuleExecutor.scala:207)
+	at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.resolveInFixedPoint(HybridAnalyzer.scala:281)
+	at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.$anonfun$apply$1(HybridAnalyzer.scala:90)
+	at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.withTrackedAnalyzerBridgeState(HybridAnalyzer.scala:125)
+	at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.apply(HybridAnalyzer.scala:82)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.runAnalysis$1(Analyzer.scala:434)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeAndCheck$2(Analyzer.scala:439)
+	at org.apache.spark.sql.internal.SQLConf$.withExistingConf(SQLConf.scala:211)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.runWithSessionConf(Analyzer.scala:466)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeAndCheck$1(Analyzer.scala:439)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.markInAnalyzer(AnalysisHelper.scala:423)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.executeAndCheck(Analyzer.scala:439)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyAnalyzed$2(QueryExecution.scala:216)
+	at org.apache.spark.sql.catalyst.QueryPlanningTracker.measurePhase(QueryPlanningTracker.scala:151)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$3(QueryExecution.scala:431)
+	at org.apache.spark.sql.execution.QueryExecution.withQueryExecutionId(QueryExecution.scala:450)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$2(QueryExecution.scala:431)
+	at org.apache.spark.sql.execution.QueryExecution$.withInternalError(QueryExecution.scala:927)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$1(QueryExecution.scala:430)
+	at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:810)
+	at org.apache.spark.sql.execution.QueryExecution.executePhase(QueryExecution.scala:429)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyAnalyzed$1(QueryExecution.scala:216)
+	at scala.util.Try$.apply(Try.scala:217)
+	at org.apache.spark.util.Utils$.doTryWithCallerStacktrace(Utils.scala:1407)
+	at org.apache.spark.util.LazyTry.tryT$lzycompute(LazyTry.scala:46)
+	at org.apache.spark.util.LazyTry.tryT(LazyTry.scala:46)
+	at org.apache.spark.util.LazyTry.get(LazyTry.scala:61)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$analyzed$1(QueryExecution.scala:228)
+	at org.apache.spark.sql.execution.QueryExecution.withAbortTransactionOnFailure(QueryExecution.scala:653)
+	at org.apache.spark.sql.execution.QueryExecution.analyzed(QueryExecution.scala:228)
+	at org.apache.spark.sql.execution.QueryExecution.assertAnalyzed(QueryExecution.scala:167)
+	at org.apache.spark.sql.classic.Dataset$.$anonfun$ofRows$1(Dataset.scala:113)
+	at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:810)
+	at org.apache.spark.sql.classic.Dataset$.ofRows(Dataset.scala:111)
+	at org.apache.spark.sql.classic.DataFrameReader.load(DataFrameReader.scala:110)
+	at org.apache.spark.sql.classic.DataFrameReader.load(DataFrameReader.scala:59)
+	at org.apache.spark.sql.DataFrameReader.parquet(DataFrameReader.scala:457)
+	at org.apache.spark.sql.classic.DataFrameReader.parquet(DataFrameReader.scala:313)
+	at org.apache.spark.sql.classic.DataFrameReader.parquet(DataFrameReader.scala:59)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)
+	at py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)
+	at py4j.Gateway.invoke(Gateway.java:282)
+	at py4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)
+	at py4j.commands.CallCommand.execute(CallCommand.java:79)
+	at py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:184)
+	at py4j.ClientServerConnection.run(ClientServerConnection.java:108)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+26/12/10 03:58:36 WARN SparkStringUtils: Truncated the string representation of a plan since it was too large. This behavior can be adjusted by setting 'spark.sql.debug.maxToStringFields'.
+{"phase": "cleaned", "reviews": 3009990, "seconds": 362.36214034700004}
+/home/ubuntu/spark-4.3.0-bin-hadoop3/python/lib/pyspark.zip/pyspark/sql/classic/dataframe.py:179: UserWarning: The return type of DataFrame.toJSON will be changed from RDD to DataFrame in future releases.
+  warnings.warn(
+{
+  "status": "complete",
+  "execution_mode": "ec2_cluster",
+  "completed_utc": "2026-12-10T04:04:13.030275+00:00",
+  "application_id": "app-20261210035714-0000",
+  "spark_version": "4.3.0",
+  "source_review_rows": 43886944,
+  "headphone_metadata_rows": 56048,
+  "headphone_raw_joined_rows": 3123938,
+  "headphone_clean_rows": 3009990,
+  "brand_resolved_nonconflicting_rows": 2927792,
+  "core_rows": 352841,
+  "sample_rows": 4760,
+  "sample_population_rows": 334857,
+  "sample_per_stratum_cap": 18,
+  "sample_seed": 6000,
+  "brands": [
+    "TOZO",
+    "Soundcore",
+    "Samsung",
+    "Skullcandy",
+    "Sony",
+    "JBL"
+  ],
+  "segments": [
+    "Wireless in-ear",
+    "Wireless over-ear"
+  ],
+  "period": "2019\u20132023; available observations only",
+  "elapsed_seconds": 412.69,
+  "executor_hosts_with_tasks": [
+    "172.31.32.224",
+    "172.31.32.84",
+    "172.31.47.239"
+  ],
+  "interpretation": "Full rating statistics cover the cleaned core. NLP results use a weighted English-heuristic sample; they are model-derived and are not measured failure rates."
+}
+java.util.concurrent.RejectedExecutionException: Task Future(<not completed>) rejected from java.util.concurrent.ThreadPoolExecutor@7058e263[Terminated, pool size = 31, active threads = 0, queued tasks = 0, completed tasks = 778]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$AbortPolicy.rejectedExecution(ThreadPoolExecutor.java:2081)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.reject(ThreadPoolExecutor.java:841)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.execute(ThreadPoolExecutor.java:1376)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$Transformation.handleFailure(Promise.scala:477)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:468)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:537)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:537)
+	at scala.concurrent.ExecutionContext$parasitic$.execute(ExecutionContext.scala:222)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:368)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete(Promise.scala:288)
+	at scala.concurrent.Promise.trySuccess(Promise.scala:99)
+	at scala.concurrent.Promise.trySuccess$(Promise.scala:99)
+	at scala.concurrent.impl.Promise$DefaultPromise.trySuccess(Promise.scala:104)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.onSuccess$1(NettyRpcEnv.scala:228)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$7(NettyRpcEnv.scala:249)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$7$adapted(NettyRpcEnv.scala:249)
+	at org.apache.spark.rpc.netty.RpcOutboxMessage.onSuccess(Outbox.scala:90)
+	at org.apache.spark.network.client.TransportResponseHandler.handle(TransportResponseHandler.java:202)
+	at org.apache.spark.network.server.TransportChannelHandler.channelRead0(TransportChannelHandler.java:145)
+	at org.apache.spark.network.server.TransportChannelHandler.channelRead0(TransportChannelHandler.java:55)
+	at io.netty.channel.SimpleChannelInboundHandler.channelRead(SimpleChannelInboundHandler.java:99)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:357)
+	at io.netty.handler.timeout.IdleStateHandler.channelRead(IdleStateHandler.java:288)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:355)
+	at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:107)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:357)
+	at org.apache.spark.network.util.TransportFrameDecoder.channelRead(TransportFrameDecoder.java:101)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:357)
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1429)
+	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:918)
+	at io.netty.channel.epoll.AbstractEpollStreamChannel$EpollStreamUnsafe.epollInReady(AbstractEpollStreamChannel.java:804)
+	at io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.handle(AbstractEpollChannel.java:487)
+	at io.netty.channel.epoll.EpollIoHandler$DefaultEpollIoRegistration.handle(EpollIoHandler.java:349)
+	at io.netty.channel.epoll.EpollIoHandler.processReady(EpollIoHandler.java:546)
+	at io.netty.channel.epoll.EpollIoHandler.run(EpollIoHandler.java:491)
+	at io.netty.channel.SingleThreadIoEventLoop.runIo(SingleThreadIoEventLoop.java:225)
+	at io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:196)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1195)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+26/12/10 04:04:13 ERROR TransportResponseHandler: Still have 1 requests outstanding when connection from /172.31.47.239:59066 is closed
+java.util.concurrent.RejectedExecutionException: Task Future(<not completed>) rejected from java.util.concurrent.ThreadPoolExecutor@7058e263[Terminated, pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 778]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$AbortPolicy.rejectedExecution(ThreadPoolExecutor.java:2081)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.reject(ThreadPoolExecutor.java:841)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.execute(ThreadPoolExecutor.java:1376)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$Transformation.handleFailure(Promise.scala:477)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:468)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:537)
+	at org.apache.spark.util.ThreadUtils$$anon$1.execute(ThreadUtils.scala:99)
+	at scala.concurrent.impl.ExecutionContextImpl.execute(ExecutionContextImpl.scala:21)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:371)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:537)
+	at scala.concurrent.ExecutionContext$parasitic$.execute(ExecutionContext.scala:222)
+	at scala.concurrent.impl.Promise$Transformation.submitWithValue(Promise.scala:462)
+	at scala.concurrent.impl.Promise$DefaultPromise.submitWithValue(Promise.scala:368)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete0(Promise.scala:295)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete(Promise.scala:288)
+	at scala.concurrent.Promise.tryFailure(Promise.scala:117)
+	at scala.concurrent.Promise.tryFailure$(Promise.scala:117)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryFailure(Promise.scala:104)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.org$apache$spark$rpc$netty$NettyRpcEnv$$onFailure$1(NettyRpcEnv.scala:217)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$6(NettyRpcEnv.scala:248)
+	at org.apache.spark.rpc.netty.NettyRpcEnv.$anonfun$askAbortable$6$adapted(NettyRpcEnv.scala:248)
+	at org.apache.spark.rpc.netty.RpcOutboxMessage.onFailure(Outbox.scala:86)
+	at org.apache.spark.network.client.TransportResponseHandler.failOutstandingRequests(TransportResponseHandler.java:120)
+	at org.apache.spark.network.client.TransportResponseHandler.channelInactive(TransportResponseHandler.java:150)
+	at org.apache.spark.network.server.TransportChannelHandler.channelInactive(TransportChannelHandler.java:120)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelInactive(AbstractChannelHandlerContext.java:251)
+	at io.netty.channel.ChannelInboundHandlerAdapter.channelInactive(ChannelInboundHandlerAdapter.java:81)
+	at io.netty.handler.timeout.IdleStateHandler.channelInactive(IdleStateHandler.java:279)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelInactive(AbstractChannelHandlerContext.java:251)
+	at io.netty.channel.ChannelInboundHandlerAdapter.channelInactive(ChannelInboundHandlerAdapter.java:81)
+	at org.apache.spark.network.util.TransportFrameDecoder.channelInactive(TransportFrameDecoder.java:224)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelInactive(AbstractChannelHandlerContext.java:251)
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelInactive(DefaultChannelPipeline.java:1424)
+	at io.netty.channel.DefaultChannelPipeline.fireChannelInactive(DefaultChannelPipeline.java:876)
+	at io.netty.channel.AbstractChannel$AbstractUnsafe$6.run(AbstractChannel.java:676)
+	at io.netty.util.concurrent.AbstractEventExecutor.runTask(AbstractEventExecutor.java:148)
+	at io.netty.util.concurrent.AbstractEventExecutor.safeExecute(AbstractEventExecutor.java:141)
+	at io.netty.util.concurrent.SingleThreadEventExecutor.runAllTasks(SingleThreadEventExecutor.java:535)
+	at io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:201)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1195)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:1583)

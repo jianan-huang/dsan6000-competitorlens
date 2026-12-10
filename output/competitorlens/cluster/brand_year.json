@@ -1,0 +1,497 @@
+[
+  {
+    "brand": "JBL",
+    "segment": "Wireless in-ear",
+    "year": 2019,
+    "reviews": 1360,
+    "products": 91,
+    "low_star_reviews": 453,
+    "mean_rating": 3.3933823529411766
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless in-ear",
+    "year": 2020,
+    "reviews": 2860,
+    "products": 99,
+    "low_star_reviews": 1050,
+    "mean_rating": 3.265034965034965
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless in-ear",
+    "year": 2021,
+    "reviews": 4788,
+    "products": 100,
+    "low_star_reviews": 1849,
+    "mean_rating": 3.20718462823726
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless in-ear",
+    "year": 2022,
+    "reviews": 9143,
+    "products": 91,
+    "low_star_reviews": 3386,
+    "mean_rating": 3.257792846986766
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless in-ear",
+    "year": 2023,
+    "reviews": 3959,
+    "products": 64,
+    "low_star_reviews": 1481,
+    "mean_rating": 3.2783531194746147
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless in-ear",
+    "year": 2019,
+    "reviews": 5187,
+    "products": 46,
+    "low_star_reviews": 1344,
+    "mean_rating": 3.7341430499325234
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless in-ear",
+    "year": 2020,
+    "reviews": 9625,
+    "products": 59,
+    "low_star_reviews": 2274,
+    "mean_rating": 3.838753246753247
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless in-ear",
+    "year": 2021,
+    "reviews": 10718,
+    "products": 75,
+    "low_star_reviews": 2913,
+    "mean_rating": 3.6708341108415747
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless in-ear",
+    "year": 2022,
+    "reviews": 6349,
+    "products": 65,
+    "low_star_reviews": 1984,
+    "mean_rating": 3.4759804693652545
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless in-ear",
+    "year": 2023,
+    "reviews": 1757,
+    "products": 54,
+    "low_star_reviews": 526,
+    "mean_rating": 3.553784860557769
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless in-ear",
+    "year": 2019,
+    "reviews": 1529,
+    "products": 19,
+    "low_star_reviews": 541,
+    "mean_rating": 3.326357096141269
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless in-ear",
+    "year": 2020,
+    "reviews": 4704,
+    "products": 31,
+    "low_star_reviews": 1881,
+    "mean_rating": 3.1256377551020407
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless in-ear",
+    "year": 2021,
+    "reviews": 9148,
+    "products": 39,
+    "low_star_reviews": 3867,
+    "mean_rating": 3.09871010056843
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless in-ear",
+    "year": 2022,
+    "reviews": 7539,
+    "products": 43,
+    "low_star_reviews": 3215,
+    "mean_rating": 3.064995357474466
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless in-ear",
+    "year": 2023,
+    "reviews": 2312,
+    "products": 37,
+    "low_star_reviews": 1029,
+    "mean_rating": 3.014273356401384
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless in-ear",
+    "year": 2019,
+    "reviews": 2084,
+    "products": 92,
+    "low_star_reviews": 598,
+    "mean_rating": 3.550383877159309
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless in-ear",
+    "year": 2020,
+    "reviews": 3595,
+    "products": 94,
+    "low_star_reviews": 923,
+    "mean_rating": 3.6570236439499304
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless in-ear",
+    "year": 2021,
+    "reviews": 4773,
+    "products": 83,
+    "low_star_reviews": 1193,
+    "mean_rating": 3.6903415042949925
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless in-ear",
+    "year": 2022,
+    "reviews": 4817,
+    "products": 81,
+    "low_star_reviews": 1391,
+    "mean_rating": 3.5345650820012455
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless in-ear",
+    "year": 2023,
+    "reviews": 1405,
+    "products": 41,
+    "low_star_reviews": 480,
+    "mean_rating": 3.318861209964413
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless in-ear",
+    "year": 2019,
+    "reviews": 9589,
+    "products": 41,
+    "low_star_reviews": 2118,
+    "mean_rating": 3.8158306392741683
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless in-ear",
+    "year": 2020,
+    "reviews": 13185,
+    "products": 49,
+    "low_star_reviews": 2329,
+    "mean_rating": 4.0228289723170265
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless in-ear",
+    "year": 2021,
+    "reviews": 11108,
+    "products": 52,
+    "low_star_reviews": 2570,
+    "mean_rating": 3.792311847317249
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless in-ear",
+    "year": 2022,
+    "reviews": 8956,
+    "products": 54,
+    "low_star_reviews": 2045,
+    "mean_rating": 3.799129075480125
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless in-ear",
+    "year": 2023,
+    "reviews": 3190,
+    "products": 47,
+    "low_star_reviews": 668,
+    "mean_rating": 3.873667711598746
+  },
+  {
+    "brand": "TOZO",
+    "segment": "Wireless in-ear",
+    "year": 2019,
+    "reviews": 15650,
+    "products": 6,
+    "low_star_reviews": 1961,
+    "mean_rating": 4.318530351437699
+  },
+  {
+    "brand": "TOZO",
+    "segment": "Wireless in-ear",
+    "year": 2020,
+    "reviews": 48012,
+    "products": 12,
+    "low_star_reviews": 4940,
+    "mean_rating": 4.406606681662917
+  },
+  {
+    "brand": "TOZO",
+    "segment": "Wireless in-ear",
+    "year": 2021,
+    "reviews": 53557,
+    "products": 24,
+    "low_star_reviews": 7185,
+    "mean_rating": 4.260227421252124
+  },
+  {
+    "brand": "TOZO",
+    "segment": "Wireless in-ear",
+    "year": 2022,
+    "reviews": 29124,
+    "products": 35,
+    "low_star_reviews": 6211,
+    "mean_rating": 3.9020395550061804
+  },
+  {
+    "brand": "TOZO",
+    "segment": "Wireless in-ear",
+    "year": 2023,
+    "reviews": 10627,
+    "products": 37,
+    "low_star_reviews": 1851,
+    "mean_rating": 4.0871365390044225
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless over-ear",
+    "year": 2019,
+    "reviews": 617,
+    "products": 30,
+    "low_star_reviews": 115,
+    "mean_rating": 4.048622366288493
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless over-ear",
+    "year": 2020,
+    "reviews": 625,
+    "products": 37,
+    "low_star_reviews": 157,
+    "mean_rating": 3.7088
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless over-ear",
+    "year": 2021,
+    "reviews": 665,
+    "products": 40,
+    "low_star_reviews": 182,
+    "mean_rating": 3.6150375939849626
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless over-ear",
+    "year": 2022,
+    "reviews": 1116,
+    "products": 40,
+    "low_star_reviews": 252,
+    "mean_rating": 3.793906810035842
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless over-ear",
+    "year": 2023,
+    "reviews": 594,
+    "products": 26,
+    "low_star_reviews": 147,
+    "mean_rating": 3.7373737373737375
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless over-ear",
+    "year": 2019,
+    "reviews": 122,
+    "products": 7,
+    "low_star_reviews": 30,
+    "mean_rating": 3.6885245901639343
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless over-ear",
+    "year": 2020,
+    "reviews": 220,
+    "products": 5,
+    "low_star_reviews": 55,
+    "mean_rating": 3.7818181818181817
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless over-ear",
+    "year": 2021,
+    "reviews": 82,
+    "products": 5,
+    "low_star_reviews": 15,
+    "mean_rating": 3.817073170731707
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless over-ear",
+    "year": 2022,
+    "reviews": 38,
+    "products": 4,
+    "low_star_reviews": 4,
+    "mean_rating": 4.342105263157895
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless over-ear",
+    "year": 2023,
+    "reviews": 6,
+    "products": 3,
+    "low_star_reviews": 2,
+    "mean_rating": 3.8333333333333335
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless over-ear",
+    "year": 2019,
+    "reviews": 2180,
+    "products": 21,
+    "low_star_reviews": 483,
+    "mean_rating": 3.9206422018348626
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless over-ear",
+    "year": 2020,
+    "reviews": 1573,
+    "products": 25,
+    "low_star_reviews": 392,
+    "mean_rating": 3.834710743801653
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless over-ear",
+    "year": 2021,
+    "reviews": 1760,
+    "products": 25,
+    "low_star_reviews": 279,
+    "mean_rating": 4.1454545454545455
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless over-ear",
+    "year": 2022,
+    "reviews": 1842,
+    "products": 29,
+    "low_star_reviews": 341,
+    "mean_rating": 4.023344191096634
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless over-ear",
+    "year": 2023,
+    "reviews": 811,
+    "products": 26,
+    "low_star_reviews": 156,
+    "mean_rating": 4.044389642416769
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless over-ear",
+    "year": 2019,
+    "reviews": 4426,
+    "products": 67,
+    "low_star_reviews": 678,
+    "mean_rating": 4.142114776321735
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless over-ear",
+    "year": 2020,
+    "reviews": 5650,
+    "products": 92,
+    "low_star_reviews": 1012,
+    "mean_rating": 4.03858407079646
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless over-ear",
+    "year": 2021,
+    "reviews": 4908,
+    "products": 74,
+    "low_star_reviews": 1154,
+    "mean_rating": 3.8314995925020376
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless over-ear",
+    "year": 2022,
+    "reviews": 4041,
+    "products": 69,
+    "low_star_reviews": 1029,
+    "mean_rating": 3.738431081415491
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless over-ear",
+    "year": 2023,
+    "reviews": 1184,
+    "products": 43,
+    "low_star_reviews": 284,
+    "mean_rating": 3.7508445945945947
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless over-ear",
+    "year": 2019,
+    "reviews": 919,
+    "products": 6,
+    "low_star_reviews": 110,
+    "mean_rating": 4.176278563656148
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless over-ear",
+    "year": 2020,
+    "reviews": 3999,
+    "products": 8,
+    "low_star_reviews": 459,
+    "mean_rating": 4.260315078769692
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless over-ear",
+    "year": 2021,
+    "reviews": 5865,
+    "products": 10,
+    "low_star_reviews": 790,
+    "mean_rating": 4.180903665814152
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless over-ear",
+    "year": 2022,
+    "reviews": 6356,
+    "products": 11,
+    "low_star_reviews": 1074,
+    "mean_rating": 4.062932662051605
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless over-ear",
+    "year": 2023,
+    "reviews": 2592,
+    "products": 10,
+    "low_star_reviews": 351,
+    "mean_rating": 4.201003086419753
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "target_flow": "Select segment and brands -> choose aspect -> inspect original evidence -> search -> export brief.",
+  "browser": "Chrome Work via CUA; native AX and supported DOM locators; no external Playwright fallback.",
+  "desktop_viewport": [
+    1470,
+    742
+  ],
+  "mobile_viewport": [
+    390,
+    844
+  ],
+  "page_identity": "pass",
+  "meaningful_render": "pass",
+  "framework_overlay": "none",
+  "app_console_errors": "none observed; unrelated Zotero extension connection errors appeared during one mobile check.",
+  "product_type_filter": {
+    "overear_default_reviews": 48106,
+    "with_JBL_reviews": 51723,
+    "excluded_brands": [
+      "Samsung",
+      "TOZO"
+    ]
+  },
+  "aspect_selection": "Soundcore Battery evidence and matching scope updated.",
+  "arbitrary_semantic_query": "Bluetooth will not reconnect to a laptop; Live local E5 retrieval returned 8 selected-brand results.",
+  "export_download": "Verified actual downloaded CompetitorLens-evidence-brief.html, scope and model-quality disclosure present.",
+  "opportunity_flow": "Mobile Connection opportunity opened Skullcandy/Samsung/JBL in-ear evidence, 80978 core reviews.",
+  "responsive": "Page width remained 390px; 520px matrix scrolls inside its own container.",
+  "report": "8 PDF pages rendered and visually inspected; all four HTML figures loaded; PDF link present.",
+  "slides": "7 HTML pages navigated; content stays above footers; Notes and Home keyboard control tested; 7 PDF backup pages visually inspected.",
+  "timing": {
+    "slides": 7,
+    "target_seconds": 255,
+    "english_script_words": 308,
+    "estimated_100_wpm_with_45s_demo_seconds": 229.8,
+    "slide_time_budgets": [
+      20,
+      30,
+      35,
+      55,
+      50,
+      35,
+      30
+    ]
+  },
+  "remaining_risk": "Physical mobile devices, Safari and Firefox were not tested. NLP pilot labels are assistant-authored and need human validation."
+}

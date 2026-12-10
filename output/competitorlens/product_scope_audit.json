@@ -1,0 +1,74 @@
+{
+  "method": "Non-exhaustive title audit of nominal headphone category. Flag only explicit standalone charging-case and single-side replacement titles; bundles including headphones retained. Main recorded cohort is unchanged; exclusion effects are a sensitivity check.",
+  "flagged_families": [
+    {
+      "brand": "TOZO",
+      "segment": "Wireless in-ear",
+      "parent_asin": "B07RXS2YSL",
+      "product_title": "TOZO T10-R and Dual USB Charging for T10 True Bluetooth Earbuds [Black] Part R",
+      "reviews": 9,
+      "mean_rating": 4.111111111111111
+    },
+    {
+      "brand": "JBL",
+      "segment": "Wireless in-ear",
+      "parent_asin": "B076F9VNK5",
+      "product_title": "JBL Headphone Charging Case for Wireless Bluetooth in-Ear Headphones - Black",
+      "reviews": 9,
+      "mean_rating": 3.3333333333333335
+    },
+    {
+      "brand": "Soundcore",
+      "segment": "Wireless in-ear",
+      "parent_asin": "B083HT8K8R",
+      "product_title": "Soundcore Anker Charging Case for Liberty Neo True Wireless Earbuds",
+      "reviews": 10,
+      "mean_rating": 2.5
+    },
+    {
+      "brand": "TOZO",
+      "segment": "Wireless in-ear",
+      "parent_asin": "B07RWGY26W",
+      "product_title": "TOZO T10-L and Dual USB Charging for T10 True Bluetooth Earbuds [Black] Part L",
+      "reviews": 11,
+      "mean_rating": 4.363636363636363
+    },
+    {
+      "brand": "JBL",
+      "segment": "Wireless in-ear",
+      "parent_asin": "B07VT8CJMM",
+      "product_title": "JBL Charging Case for Wireless Earbuds",
+      "reviews": 3,
+      "mean_rating": 3.0
+    }
+  ],
+  "flagged_reviews": 42,
+  "core_share": 0.00011903378575619047,
+  "sampled_reviews": 0,
+  "rating_sensitivity": [
+    {
+      "brand": "JBL",
+      "segment": "Wireless in-ear",
+      "original_review_weighted_rating": 3.259791949344188,
+      "excluding_flagged_review_weighted_rating": 3.25979726672097,
+      "original_product_equal_rating": 3.3026804758192227,
+      "excluding_flagged_product_equal_rating": 3.3043913413431545
+    },
+    {
+      "brand": "Soundcore",
+      "segment": "Wireless in-ear",
+      "original_review_weighted_rating": 3.8702094377335534,
+      "excluding_flagged_review_weighted_rating": 3.8705071928375854,
+      "original_product_equal_rating": 3.7190017163274125,
+      "excluding_flagged_product_equal_rating": 3.7330132303081878
+    },
+    {
+      "brand": "TOZO",
+      "segment": "Wireless in-ear",
+      "original_review_weighted_rating": 4.232636809581448,
+      "excluding_flagged_review_weighted_rating": 4.232634597005416,
+      "original_product_equal_rating": 4.342765889723414,
+      "excluding_flagged_product_equal_rating": 4.347348157216878
+    }
+  ]
+}

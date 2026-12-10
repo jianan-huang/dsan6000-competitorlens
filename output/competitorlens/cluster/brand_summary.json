@@ -1,0 +1,90 @@
+[
+  {
+    "brand": "JBL",
+    "segment": "Wireless in-ear",
+    "reviews": 22110,
+    "products": 161,
+    "low_star_reviews": 8219,
+    "mean_rating": 3.259791949344188
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless in-ear",
+    "reviews": 33636,
+    "products": 128,
+    "low_star_reviews": 9041,
+    "mean_rating": 3.6857533594957785
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless in-ear",
+    "reviews": 25232,
+    "products": 56,
+    "low_star_reviews": 10533,
+    "mean_rating": 3.099714648065948
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless in-ear",
+    "reviews": 16674,
+    "products": 162,
+    "low_star_reviews": 4585,
+    "mean_rating": 3.589360681300228
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless in-ear",
+    "reviews": 46028,
+    "products": 88,
+    "low_star_reviews": 9730,
+    "mean_rating": 3.8702094377335534
+  },
+  {
+    "brand": "TOZO",
+    "segment": "Wireless in-ear",
+    "reviews": 156970,
+    "products": 48,
+    "low_star_reviews": 22148,
+    "mean_rating": 4.232636809581448
+  },
+  {
+    "brand": "JBL",
+    "segment": "Wireless over-ear",
+    "reviews": 3617,
+    "products": 60,
+    "low_star_reviews": 853,
+    "mean_rating": 3.7804810616533038
+  },
+  {
+    "brand": "Samsung",
+    "segment": "Wireless over-ear",
+    "reviews": 468,
+    "products": 8,
+    "low_star_reviews": 106,
+    "mean_rating": 3.8098290598290596
+  },
+  {
+    "brand": "Skullcandy",
+    "segment": "Wireless over-ear",
+    "reviews": 8166,
+    "products": 39,
+    "low_star_reviews": 1651,
+    "mean_rating": 3.98799902032819
+  },
+  {
+    "brand": "Sony",
+    "segment": "Wireless over-ear",
+    "reviews": 20209,
+    "products": 137,
+    "low_star_reviews": 4157,
+    "mean_rating": 3.93408877232916
+  },
+  {
+    "brand": "Soundcore",
+    "segment": "Wireless over-ear",
+    "reviews": 19731,
+    "products": 14,
+    "low_star_reviews": 2784,
+    "mean_rating": 4.161421113983073
+  }
+]
